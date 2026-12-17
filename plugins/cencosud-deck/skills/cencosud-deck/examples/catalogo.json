@@ -1,0 +1,704 @@
+{
+ "lang": "es",
+ "brand": "cencosud",
+ "slides": [
+  {
+   "type": "cover",
+   "title": "Catálogo de slides",
+   "date": "cencosud-deck v1.3"
+  },
+  {
+   "type": "cover",
+   "variant": "simple",
+   "title": "Portada simple",
+   "date": "Noviembre 2026"
+  },
+  {
+   "type": "cover",
+   "variant": "compose",
+   "title": "Portada compuesta con fotos propias",
+   "date": "Noviembre 2026",
+   "photos": [
+    "tiendas-02",
+    "colaboradores-03",
+    "mall-02"
+   ]
+  },
+  {
+   "type": "agenda",
+   "items": [
+    "Dos",
+    "Ítems"
+   ]
+  },
+  {
+   "type": "agenda",
+   "items": [
+    "Uno",
+    "Dos",
+    "Tres",
+    "Cuatro",
+    "Cinco",
+    "Seis"
+   ]
+  },
+  {
+   "type": "chapter",
+   "title": "Capítulo variante 1",
+   "variant": 1
+  },
+  {
+   "type": "chapter",
+   "title": "Capítulo variante 2",
+   "variant": 2
+  },
+  {
+   "type": "chapter",
+   "title": "Capítulo variante 8",
+   "variant": 8
+  },
+  {
+   "type": "chapter",
+   "title": "Capítulo variante 9",
+   "variant": 9
+  },
+  {
+   "type": "chapter",
+   "title": "Capítulo variante 11",
+   "variant": 11
+  },
+  {
+   "type": "chapter",
+   "title": "Capítulo variante 10",
+   "variant": 10
+  },
+  {
+   "type": "cards",
+   "title": "cards · 2 tarjetas",
+   "items": [
+    {
+     "icon": "carrito",
+     "head": "Título tarjeta 1",
+     "body": "Texto de apoyo de la tarjeta, dos o tres líneas como máximo."
+    },
+    {
+     "icon": "datos",
+     "head": "Título tarjeta 2",
+     "body": "Texto de apoyo de la tarjeta, dos o tres líneas como máximo."
+    }
+   ]
+  },
+  {
+   "type": "cards",
+   "title": "cards · 3 tarjetas",
+   "items": [
+    {
+     "icon": "carrito",
+     "head": "Título tarjeta 1",
+     "body": "Texto de apoyo de la tarjeta, dos o tres líneas como máximo."
+    },
+    {
+     "icon": "datos",
+     "head": "Título tarjeta 2",
+     "body": "Texto de apoyo de la tarjeta, dos o tres líneas como máximo."
+    },
+    {
+     "icon": "equipo",
+     "head": "Título tarjeta 3",
+     "body": "Texto de apoyo de la tarjeta, dos o tres líneas como máximo."
+    }
+   ]
+  },
+  {
+   "type": "cards",
+   "title": "cards · 5 tarjetas",
+   "items": [
+    {
+     "icon": "carrito",
+     "head": "Título tarjeta 1",
+     "body": "Texto de apoyo de la tarjeta, dos o tres líneas como máximo."
+    },
+    {
+     "icon": "datos",
+     "head": "Título tarjeta 2",
+     "body": "Texto de apoyo de la tarjeta, dos o tres líneas como máximo."
+    },
+    {
+     "icon": "equipo",
+     "head": "Título tarjeta 3",
+     "body": "Texto de apoyo de la tarjeta, dos o tres líneas como máximo."
+    },
+    {
+     "icon": "velocidad",
+     "head": "Título tarjeta 4",
+     "body": "Texto de apoyo de la tarjeta, dos o tres líneas como máximo."
+    },
+    {
+     "icon": "beneficio",
+     "head": "Título tarjeta 5",
+     "body": "Texto de apoyo de la tarjeta, dos o tres líneas como máximo."
+    }
+   ]
+  },
+  {
+   "type": "cards",
+   "title": "cards · 3 tarjetas · band",
+   "items": [
+    {
+     "icon": "carrito",
+     "head": "Título tarjeta 1",
+     "body": "Texto de apoyo de la tarjeta, dos o tres líneas como máximo."
+    },
+    {
+     "icon": "datos",
+     "head": "Título tarjeta 2",
+     "body": "Texto de apoyo de la tarjeta, dos o tres líneas como máximo."
+    },
+    {
+     "icon": "equipo",
+     "head": "Título tarjeta 3",
+     "body": "Texto de apoyo de la tarjeta, dos o tres líneas como máximo."
+    }
+   ],
+   "variant": "band"
+  },
+  {
+   "type": "cards",
+   "title": "cards · 2 tarjetas · foto",
+   "items": [
+    {
+     "icon": "carrito",
+     "head": "Título tarjeta 1",
+     "body": "Texto de apoyo de la tarjeta, dos o tres líneas como máximo."
+    },
+    {
+     "icon": "datos",
+     "head": "Título tarjeta 2",
+     "body": "Texto de apoyo de la tarjeta, dos o tres líneas como máximo."
+    }
+   ],
+   "photo": "apps-02",
+   "note": "Nota bajo la foto."
+  },
+  {
+   "type": "icon-list",
+   "title": "icon-list · 4 items",
+   "items": [
+    {
+     "icon": "carrito",
+     "head": "Feature 1"
+    },
+    {
+     "icon": "datos",
+     "head": "Feature 2"
+    },
+    {
+     "icon": "equipo",
+     "head": "Feature 3"
+    },
+    {
+     "icon": "velocidad",
+     "head": "Feature 4"
+    }
+   ]
+  },
+  {
+   "type": "icon-list",
+   "title": "icon-list · 10 items",
+   "items": [
+    {
+     "icon": "carrito",
+     "head": "Feature 1"
+    },
+    {
+     "icon": "datos",
+     "head": "Feature 2"
+    },
+    {
+     "icon": "equipo",
+     "head": "Feature 3"
+    },
+    {
+     "icon": "velocidad",
+     "head": "Feature 4"
+    },
+    {
+     "icon": "beneficio",
+     "head": "Feature 5"
+    },
+    {
+     "icon": "estrategia",
+     "head": "Feature 6"
+    },
+    {
+     "icon": "notificacion",
+     "head": "Feature 7"
+    },
+    {
+     "icon": "link",
+     "head": "Feature 8"
+    },
+    {
+     "icon": "app",
+     "head": "Feature 9"
+    },
+    {
+     "icon": "ajustes",
+     "head": "Feature 10"
+    }
+   ]
+  },
+  {
+   "type": "icon-list",
+   "title": "icon-list · 6 items",
+   "items": [
+    {
+     "icon": "carrito",
+     "head": "Feature 1"
+    },
+    {
+     "icon": "datos",
+     "head": "Feature 2"
+    },
+    {
+     "icon": "equipo",
+     "head": "Feature 3"
+    },
+    {
+     "icon": "velocidad",
+     "head": "Feature 4"
+    },
+    {
+     "icon": "beneficio",
+     "head": "Feature 5"
+    },
+    {
+     "icon": "estrategia",
+     "head": "Feature 6"
+    }
+   ],
+   "intro": {
+    "head": "Intro opcional",
+    "body": "Columna izquierda con texto y foto."
+   },
+   "photo": "clientes-04"
+  },
+  {
+   "type": "numbered",
+   "title": "numbered · 2 items",
+   "items": [
+    {
+     "head": "Paso 1:",
+     "text": "descripción breve del paso.",
+     "status": "done"
+    },
+    {
+     "head": "Paso 2:",
+     "text": "descripción breve del paso.",
+     "status": "in_progress"
+    }
+   ]
+  },
+  {
+   "type": "numbered",
+   "title": "numbered · 5 items",
+   "items": [
+    {
+     "head": "Paso 1:",
+     "text": "descripción breve del paso.",
+     "status": "done"
+    },
+    {
+     "head": "Paso 2:",
+     "text": "descripción breve del paso.",
+     "status": "in_progress"
+    },
+    {
+     "head": "Paso 3:",
+     "text": "descripción breve del paso.",
+     "status": "todo"
+    },
+    {
+     "head": "Paso 4:",
+     "text": "descripción breve del paso.",
+     "status": "late"
+    },
+    {
+     "head": "Paso 5:",
+     "text": "descripción breve del paso.",
+     "status": "discovery"
+    }
+   ]
+  },
+  {
+   "type": "numbered",
+   "title": "numbered · 3 items",
+   "items": [
+    {
+     "head": "Paso 1:",
+     "text": "descripción breve del paso.",
+     "status": "done"
+    },
+    {
+     "head": "Paso 2:",
+     "text": "descripción breve del paso.",
+     "status": "in_progress"
+    },
+    {
+     "head": "Paso 3:",
+     "text": "descripción breve del paso.",
+     "status": "todo"
+    }
+   ],
+   "pill": "Próximos pasos",
+   "photo": "colaboradores-05"
+  },
+  {
+   "type": "kpis",
+   "title": "kpis · 3",
+   "items": [
+    {
+     "value": "11.111",
+     "label": "Métrica 1",
+     "delta": "+12% vs mes anterior",
+     "icon": "carrito"
+    },
+    {
+     "value": "4,6%",
+     "label": "Métrica 2",
+     "delta": "+12% vs mes anterior",
+     "icon": "datos"
+    },
+    {
+     "value": "$ 38.200",
+     "label": "Métrica 3",
+     "delta": "+12% vs mes anterior",
+     "icon": "equipo"
+    }
+   ]
+  },
+  {
+   "type": "kpis",
+   "title": "kpis · 8",
+   "items": [
+    {
+     "value": "11.111",
+     "label": "Métrica 1",
+     "delta": "+12% vs mes anterior",
+     "icon": "carrito"
+    },
+    {
+     "value": "4,6%",
+     "label": "Métrica 2",
+     "delta": "+12% vs mes anterior",
+     "icon": "datos"
+    },
+    {
+     "value": "$ 38.200",
+     "label": "Métrica 3",
+     "delta": "+12% vs mes anterior",
+     "icon": "equipo"
+    },
+    {
+     "value": "205",
+     "label": "Métrica 4",
+     "delta": "+12% vs mes anterior",
+     "icon": "velocidad"
+    },
+    {
+     "value": "92%",
+     "label": "Métrica 5",
+     "delta": "+12% vs mes anterior",
+     "icon": "beneficio"
+    },
+    {
+     "value": "1,2 M",
+     "label": "Métrica 6",
+     "delta": "+12% vs mes anterior",
+     "icon": "estrategia"
+    },
+    {
+     "value": "15,2",
+     "label": "Métrica 7",
+     "delta": "+12% vs mes anterior",
+     "icon": "notificacion"
+    },
+    {
+     "value": "3",
+     "label": "Métrica 8",
+     "delta": "+12% vs mes anterior",
+     "icon": "link"
+    }
+   ]
+  },
+  {
+   "type": "kpis",
+   "title": "kpis · 4 · gráfico · conclusión",
+   "items": [
+    {
+     "value": "11.111",
+     "label": "Métrica 1",
+     "delta": "+12% vs mes anterior",
+     "icon": "carrito"
+    },
+    {
+     "value": "4,6%",
+     "label": "Métrica 2",
+     "delta": "+12% vs mes anterior",
+     "icon": "datos"
+    },
+    {
+     "value": "$ 38.200",
+     "label": "Métrica 3",
+     "delta": "+12% vs mes anterior",
+     "icon": "equipo"
+    },
+    {
+     "value": "205",
+     "label": "Métrica 4",
+     "delta": "+12% vs mes anterior",
+     "icon": "velocidad"
+    }
+   ],
+   "chart": {
+    "type": "donut",
+    "categories": [
+     "iOS",
+     "Android",
+     "Web"
+    ],
+    "series": [
+     {
+      "name": "Share",
+      "values": [
+       0.42,
+       0.48,
+       0.1
+      ]
+     }
+    ]
+   },
+   "conclusion": {
+    "body": "Conclusión de ejemplo."
+   }
+  },
+  {
+   "type": "chart",
+   "title": "chart · columnas + insights",
+   "chart": {
+    "type": "column",
+    "categories": [
+     "Ene",
+     "Feb",
+     "Mar",
+     "Abr"
+    ],
+    "series": [
+     {
+      "name": "2025",
+      "values": [
+       10,
+       12,
+       14,
+       13
+      ]
+     },
+     {
+      "name": "2026",
+      "values": [
+       12,
+       15,
+       18,
+       20
+      ]
+     }
+    ]
+   },
+   "insights": [
+    "Lectura 1.",
+    "Lectura 2.",
+    "Lectura 3."
+   ],
+   "source": "Fuente: ejemplo."
+  },
+  {
+   "type": "chart",
+   "title": "chart · línea",
+   "chart": {
+    "type": "line",
+    "categories": [
+     "Ene",
+     "Feb",
+     "Mar",
+     "Abr",
+     "May"
+    ],
+    "series": [
+     {
+      "name": "Conversión",
+      "values": [
+       0.02,
+       0.025,
+       0.03,
+       0.028,
+       0.035
+      ]
+     }
+    ],
+    "format": "0.0%"
+   }
+  },
+  {
+   "type": "text-photo",
+   "title": "text-photo",
+   "lead": "Frase destacada opcional.",
+   "body": "Párrafo de contexto.\nSegundo párrafo con **cifra clave**.",
+   "photo": "ecommerce-02"
+  },
+  {
+   "type": "callout",
+   "title": "callout",
+   "icon": "objetivo-1",
+   "head": "Una sola idea destacada",
+   "body": "Texto de apoyo del destacado.",
+   "photo": "tiendas-03"
+  },
+  {
+   "type": "timeline",
+   "title": "timeline · 3",
+   "items": [
+    {
+     "label": "2024",
+     "text": "Hito del año."
+    },
+    {
+     "label": "2025",
+     "text": "Hito del año."
+    },
+    {
+     "label": "2026",
+     "text": "Hito del año."
+    }
+   ]
+  },
+  {
+   "type": "timeline",
+   "title": "timeline · 7",
+   "items": [
+    {
+     "label": "Q1",
+     "text": "Hito."
+    },
+    {
+     "label": "Q2",
+     "text": "Hito."
+    },
+    {
+     "label": "Q3",
+     "text": "Hito."
+    },
+    {
+     "label": "Q4",
+     "text": "Hito."
+    },
+    {
+     "label": "Q1",
+     "text": "Hito."
+    },
+    {
+     "label": "Q2",
+     "text": "Hito."
+    },
+    {
+     "label": "Q3",
+     "text": "Hito."
+    }
+   ]
+  },
+  {
+   "type": "table",
+   "title": "table",
+   "columns": [
+    "Riesgo",
+    "Descripción",
+    "Owner",
+    "Estado"
+   ],
+   "status_columns": [
+    3
+   ],
+   "rows": [
+    [
+     "Riesgo A",
+     "Descripción larga que puede ocupar varias líneas sin problema.",
+     "Cencosud",
+     "in_progress"
+    ],
+    [
+     "Riesgo B",
+     "Otra descripción.",
+     "TFM",
+     "done"
+    ]
+   ]
+  },
+  {
+   "type": "roadmap",
+   "title": "roadmap",
+   "periods": [
+    "Q1",
+    "Q2",
+    "Q3",
+    "Q4"
+   ],
+   "today": 1.5,
+   "rows": [
+    {
+     "label": "Iniciativa A",
+     "bars": [
+      {
+       "start": 0,
+       "end": 2,
+       "label": "Discovery",
+       "status": "done"
+      }
+     ]
+    },
+    {
+     "label": "Iniciativa B",
+     "bars": [
+      {
+       "start": 1,
+       "end": 3.5,
+       "label": "Desarrollo",
+       "status": "in_progress"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "type": "two-column",
+   "title": "two-column",
+   "columns": [
+    {
+     "head": "As-is",
+     "bullets": [
+      "Punto 1",
+      "Punto 2"
+     ]
+    },
+    {
+     "head": "To-be",
+     "bullets": [
+      "Punto 1",
+      "Punto 2"
+     ]
+    }
+   ]
+  },
+  {
+   "type": "closing"
+  }
+ ]
+}

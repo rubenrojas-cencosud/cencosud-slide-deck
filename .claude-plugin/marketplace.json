@@ -1,0 +1,11 @@
+{
+  "name": "cencosud-deck-marketplace",
+  "owner": { "name": "Cencosud UX - White Label" },
+  "plugins": [
+    {
+      "name": "cencosud-deck",
+      "source": "./plugins/cencosud-deck",
+      "description": "Arma presentaciones PowerPoint con el template corporativo Cencosud 2026 (es/en/pt, por bandera) de forma determinística."
+    }
+  ]
+}

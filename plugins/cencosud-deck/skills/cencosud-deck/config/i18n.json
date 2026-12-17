@@ -1,0 +1,25 @@
+{
+  "labels": {
+    "todo":        {"es": "Por hacer", "en": "To do", "pt": "A fazer"},
+    "in_progress": {"es": "En curso", "en": "In progress", "pt": "Em andamento"},
+    "done":        {"es": "Hecho", "en": "Done", "pt": "Concluído"},
+    "late":        {"es": "Atrasado", "en": "Late", "pt": "Atrasado"},
+    "discovery":   {"es": "Discovery", "en": "Discovery", "pt": "Discovery"},
+    "agenda":      {"es": "Agenda", "en": "Agenda", "pt": "Pauta"},
+    "objective":   {"es": "Objetivo", "en": "Objective", "pt": "Objetivo"},
+    "key_dates":   {"es": "Fechas relevantes", "en": "Key dates", "pt": "Datas relevantes"},
+    "risks":       {"es": "Riesgos y dependencias", "en": "Risks & dependencies", "pt": "Riscos e dependências"},
+    "next_steps":  {"es": "Próximos pasos", "en": "Next steps", "pt": "Próximos passos"},
+    "conclusion":  {"es": "Conclusión / observaciones", "en": "Conclusion / notes", "pt": "Conclusão / observações"},
+    "thanks":      {"es": "Gracias", "en": "Thank you", "pt": "Obrigado"},
+    "today":       {"es": "Hoy", "en": "Today", "pt": "Hoje"},
+    "date":        {"es": "Fecha", "en": "Date", "pt": "Data"}
+  },
+  "status_color": {"todo": "status-todo", "in_progress": "status-warn", "done": "status-ok", "late": "status-danger", "discovery": "violet"},
+  "months": {
+    "es": ["Ene","Feb","Mar","Abr","May","Jun","Jul","Ago","Sep","Oct","Nov","Dic"],
+    "en": ["Jan","Feb","Mar","Apr","May","Jun","Jul","Aug","Sep","Oct","Nov","Dec"],
+    "pt": ["Jan","Fev","Mar","Abr","Mai","Jun","Jul","Ago","Set","Out","Nov","Dez"]
+  },
+  "number": {"es": {"dec": ",", "thou": "."}, "pt": {"dec": ",", "thou": "."}, "en": {"dec": ".", "thou": ","}}
+}

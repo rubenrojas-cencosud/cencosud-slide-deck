@@ -1,0 +1,1272 @@
+{
+ "_doc": "Icon index. id -> file. Use the id in deck specs. Keywords (es/en/pt) help pick a relevant icon. Variants: <id>@circle (disc already drawn), negocio-* = business categories.",
+ "icons": {
+  "busqueda": {
+   "file": "icons/busqueda.svg",
+   "label": "Búsqueda",
+   "family": "general",
+   "keywords": "search buscar pesquisa"
+  },
+  "alerta": {
+   "file": "icons/alerta.svg",
+   "label": "Alerta",
+   "family": "general",
+   "keywords": "warning riesgo risk aviso"
+  },
+  "check": {
+   "file": "icons/check.svg",
+   "label": "Check",
+   "family": "general",
+   "keywords": "ok done hecho listo concluido"
+  },
+  "me-gusta": {
+   "file": "icons/me-gusta.svg",
+   "label": "Me gusta",
+   "family": "general",
+   "keywords": "like favorito"
+  },
+  "cerrar-pestana": {
+   "file": "icons/cerrar-pestana.svg",
+   "label": "Cerrar pestaña",
+   "family": "general",
+   "keywords": "cerrar error x"
+  },
+  "favorito": {
+   "file": "icons/favorito.svg",
+   "label": "Favorito",
+   "family": "general",
+   "keywords": "favoritos wishlist estrella rating"
+  },
+  "play": {
+   "file": "icons/play.svg",
+   "label": "Play",
+   "family": "general",
+   "keywords": "video lanzamiento start"
+  },
+  "home": {
+   "file": "icons/home.svg",
+   "label": "Home",
+   "family": "general",
+   "keywords": "home inicio"
+  },
+  "informacion": {
+   "file": "icons/informacion.svg",
+   "label": "Información",
+   "family": "general",
+   "keywords": "info información ayuda"
+  },
+  "calendario": {
+   "file": "icons/calendario.svg",
+   "label": "Calendario",
+   "family": "general",
+   "keywords": "date fecha schedule data plazo"
+  },
+  "laptop": {
+   "file": "icons/laptop.svg",
+   "label": "Laptop",
+   "family": "general",
+   "keywords": "desktop web"
+  },
+  "smartphone": {
+   "file": "icons/smartphone.svg",
+   "label": "Smartphone",
+   "family": "general",
+   "keywords": "mobile app celular móvil"
+  },
+  "mail": {
+   "file": "icons/mail.svg",
+   "label": "Mail",
+   "family": "general",
+   "keywords": "email correo"
+  },
+  "internet": {
+   "file": "icons/internet.svg",
+   "label": "Internet",
+   "family": "general",
+   "keywords": "web global"
+  },
+  "seguridad-1": {
+   "file": "icons/seguridad-1.svg",
+   "label": "Seguridad 1",
+   "family": "general",
+   "keywords": "login cuenta bloqueo"
+  },
+  "seguridad-3": {
+   "file": "icons/seguridad-3.svg",
+   "label": "Seguridad 3",
+   "family": "general",
+   "keywords": ""
+  },
+  "descarga": {
+   "file": "icons/descarga.svg",
+   "label": "Descarga",
+   "family": "general",
+   "keywords": "download descargar"
+  },
+  "notificacion": {
+   "file": "icons/notificacion.svg",
+   "label": "Alerta",
+   "family": "general",
+   "keywords": "push notification campana bell"
+  },
+  "compras": {
+   "file": "icons/compras.svg",
+   "label": "Compras",
+   "family": "general",
+   "keywords": ""
+  },
+  "carrito": {
+   "file": "icons/carrito.svg",
+   "label": "Carrito",
+   "family": "general",
+   "keywords": "cart compra checkout carrinho"
+  },
+  "tienda": {
+   "file": "icons/tienda.svg",
+   "label": "Tienda",
+   "family": "general",
+   "keywords": "store sucursal loja local"
+  },
+  "e-commerce": {
+   "file": "icons/e-commerce.svg",
+   "label": "E-Commerce",
+   "family": "general",
+   "keywords": "online ecommerce tienda online"
+  },
+  "distribucion": {
+   "file": "icons/distribucion.svg",
+   "label": "Distribución",
+   "family": "general",
+   "keywords": "logística entrega delivery transporte"
+  },
+  "auto-electrico": {
+   "file": "icons/auto-electrico.svg",
+   "label": "Auto eléctrico",
+   "family": "general",
+   "keywords": ""
+  },
+  "cd": {
+   "file": "icons/cd.svg",
+   "label": "CD",
+   "family": "general",
+   "keywords": ""
+  },
+  "vestuario": {
+   "file": "icons/vestuario.svg",
+   "label": "Vestuario",
+   "family": "general",
+   "keywords": ""
+  },
+  "pincel": {
+   "file": "icons/pincel.svg",
+   "label": "Herramientas",
+   "family": "general",
+   "keywords": ""
+  },
+  "grocery": {
+   "file": "icons/grocery.svg",
+   "label": "Grocery",
+   "family": "general",
+   "keywords": "supermercado alimentos mercado"
+  },
+  "touch": {
+   "file": "icons/touch.svg",
+   "label": "Touch",
+   "family": "general",
+   "keywords": "tap interacción ux"
+  },
+  "servicio-global": {
+   "file": "icons/servicio-global.svg",
+   "label": "Servicio global",
+   "family": "general",
+   "keywords": "global regional países"
+  },
+  "vpn": {
+   "file": "icons/vpn.svg",
+   "label": "VPN",
+   "family": "general",
+   "keywords": "red network"
+  },
+  "link": {
+   "file": "icons/link.svg",
+   "label": "Link",
+   "family": "general",
+   "keywords": "deeplink enlace link"
+  },
+  "app": {
+   "file": "icons/app.svg",
+   "label": "App",
+   "family": "general",
+   "keywords": "aplicación apps módulos"
+  },
+  "ajustes": {
+   "file": "icons/ajustes.svg",
+   "label": "Ajustes",
+   "family": "general",
+   "keywords": "settings configuración"
+  },
+  "controles": {
+   "file": "icons/controles.svg",
+   "label": "Controles",
+   "family": "general",
+   "keywords": "controles filtros"
+  },
+  "codigo": {
+   "file": "icons/codigo.svg",
+   "label": "Código",
+   "family": "general",
+   "keywords": "desarrollo code dev tech"
+  },
+  "informe": {
+   "file": "icons/informe.svg",
+   "label": "Informe",
+   "family": "general",
+   "keywords": "report dashboard reporte"
+  },
+  "ciberseguridad": {
+   "file": "icons/ciberseguridad.svg",
+   "label": "Ciberseguridad",
+   "family": "general",
+   "keywords": "security seguridad"
+  },
+  "ticket": {
+   "file": "icons/ticket.svg",
+   "label": "Ticket",
+   "family": "general",
+   "keywords": "cupón coupon voucher"
+  },
+  "suministros": {
+   "file": "icons/suministros.svg",
+   "label": "Suministros",
+   "family": "general",
+   "keywords": ""
+  },
+  "pos-2": {
+   "file": "icons/pos-2.svg",
+   "label": "POS 2",
+   "family": "general",
+   "keywords": "caja pos checkout físico"
+  },
+  "pos-1": {
+   "file": "icons/pos-1.svg",
+   "label": "POS 1",
+   "family": "general",
+   "keywords": ""
+  },
+  "cyber": {
+   "file": "icons/cyber.svg",
+   "label": "Cyber",
+   "family": "general",
+   "keywords": ""
+  },
+  "balanza": {
+   "file": "icons/balanza.svg",
+   "label": "Balanza",
+   "family": "general",
+   "keywords": "peso"
+  },
+  "ciclo": {
+   "file": "icons/ciclo.svg",
+   "label": "Ciclo",
+   "family": "general",
+   "keywords": ""
+  },
+  "centro-distribucion": {
+   "file": "icons/centro-distribucion.svg",
+   "label": "Centro",
+   "family": "general",
+   "keywords": ""
+  },
+  "moto-delivery": {
+   "file": "icons/moto-delivery.svg",
+   "label": "Delivery 2",
+   "family": "general",
+   "keywords": "última milla despacho entrega"
+  },
+  "caja": {
+   "file": "icons/caja.svg",
+   "label": "Delivery 1",
+   "family": "general",
+   "keywords": "paquete pedido order package"
+  },
+  "etiqueta": {
+   "file": "icons/etiqueta.svg",
+   "label": "Ticket",
+   "family": "general",
+   "keywords": "precio price tag oferta"
+  },
+  "cursor": {
+   "file": "icons/cursor.svg",
+   "label": "Cursor",
+   "family": "general",
+   "keywords": "click navegación ux"
+  },
+  "herramientas": {
+   "file": "icons/herramientas.svg",
+   "label": "Ajustes",
+   "family": "general",
+   "keywords": ""
+  },
+  "cargando": {
+   "file": "icons/cargando.svg",
+   "label": "Cargando",
+   "family": "general",
+   "keywords": "loading carga proceso"
+  },
+  "subiendo": {
+   "file": "icons/subiendo.svg",
+   "label": "Subiendo",
+   "family": "general",
+   "keywords": "upload crecimiento alza"
+  },
+  "grafico": {
+   "file": "icons/grafico.svg",
+   "label": "Gráfico",
+   "family": "general",
+   "keywords": "chart métricas share"
+  },
+  "datos": {
+   "file": "icons/datos.svg",
+   "label": "Datos",
+   "family": "general",
+   "keywords": "data analytics métricas tendencia"
+  },
+  "aprobado": {
+   "file": "icons/aprobado.svg",
+   "label": "Aprobado",
+   "family": "general",
+   "keywords": ""
+  },
+  "analisis": {
+   "file": "icons/analisis.svg",
+   "label": "Búsqueda",
+   "family": "general",
+   "keywords": "análisis investigación research"
+  },
+  "calculo": {
+   "file": "icons/calculo.svg",
+   "label": "Cálculo",
+   "family": "general",
+   "keywords": "cálculo calculadora roi"
+  },
+  "ahorro": {
+   "file": "icons/ahorro.svg",
+   "label": "Ahorro",
+   "family": "general",
+   "keywords": "ahorro descuento savings"
+  },
+  "atencion": {
+   "file": "icons/atencion.svg",
+   "label": "Atención",
+   "family": "general",
+   "keywords": "visibilidad vista observar"
+  },
+  "objetivo-1": {
+   "file": "icons/objetivo-1.svg",
+   "label": "Objetivo 1",
+   "family": "general",
+   "keywords": "meta goal okr objetivo"
+  },
+  "objetivo-2": {
+   "file": "icons/objetivo-2.svg",
+   "label": "Objetivo 2",
+   "family": "general",
+   "keywords": "target meta foco"
+  },
+  "triunfo": {
+   "file": "icons/triunfo.svg",
+   "label": "Triunfo",
+   "family": "general",
+   "keywords": "premio award ganador"
+  },
+  "ecosistema": {
+   "file": "icons/ecosistema.svg",
+   "label": "Ecosistema",
+   "family": "general",
+   "keywords": "ecosistema plataforma"
+  },
+  "velocidad": {
+   "file": "icons/velocidad.svg",
+   "label": "Velocidad",
+   "family": "general",
+   "keywords": "performance rapidez speed"
+  },
+  "equilibrio": {
+   "file": "icons/equilibrio.svg",
+   "label": "Equilibrio",
+   "family": "general",
+   "keywords": ""
+  },
+  "presentacion": {
+   "file": "icons/presentacion.svg",
+   "label": "Presentación",
+   "family": "general",
+   "keywords": "presentación comité review"
+  },
+  "noticias": {
+   "file": "icons/noticias.svg",
+   "label": "Noticias",
+   "family": "general",
+   "keywords": "news novedades"
+  },
+  "balance-positivo": {
+   "file": "icons/balance-positivo.svg",
+   "label": "Balance positivo",
+   "family": "general",
+   "keywords": ""
+  },
+  "encuesta": {
+   "file": "icons/encuesta.svg",
+   "label": "Encuesta",
+   "family": "general",
+   "keywords": "encuesta nps feedback"
+  },
+  "estrategia": {
+   "file": "icons/estrategia.svg",
+   "label": "Estrategia",
+   "family": "general",
+   "keywords": "strategy plan estrategia"
+  },
+  "journey": {
+   "file": "icons/journey.svg",
+   "label": "Journey",
+   "family": "general",
+   "keywords": "flujo customer journey recorrido"
+  },
+  "check-list": {
+   "file": "icons/check-list.svg",
+   "label": "Check list",
+   "family": "general",
+   "keywords": "checklist tareas backlog"
+  },
+  "foco": {
+   "file": "icons/foco.svg",
+   "label": "Foco",
+   "family": "general",
+   "keywords": "foco prioridad"
+  },
+  "beneficio": {
+   "file": "icons/beneficio.svg",
+   "label": "Beneficio",
+   "family": "general",
+   "keywords": "beneficio loyalty recompensa"
+  },
+  "pizarra": {
+   "file": "icons/pizarra.svg",
+   "label": "Estrategia",
+   "family": "general",
+   "keywords": ""
+  },
+  "factura": {
+   "file": "icons/factura.svg",
+   "label": "Factura",
+   "family": "general",
+   "keywords": "pago payment factura wallet"
+  },
+  "exito": {
+   "file": "icons/exito.svg",
+   "label": "Éxito",
+   "family": "general",
+   "keywords": "éxito success logro calidad"
+  },
+  "exito-equipo": {
+   "file": "icons/exito-equipo.svg",
+   "label": "Éxito equipo",
+   "family": "general",
+   "keywords": ""
+  },
+  "colaboracion": {
+   "file": "icons/colaboracion.svg",
+   "label": "Colaboración",
+   "family": "general",
+   "keywords": "integración partners"
+  },
+  "colaborador": {
+   "file": "icons/colaborador.svg",
+   "label": "Colaborador",
+   "family": "general",
+   "keywords": ""
+  },
+  "colaboradora": {
+   "file": "icons/colaboradora.svg",
+   "label": "Colaboradora",
+   "family": "general",
+   "keywords": ""
+  },
+  "union": {
+   "file": "icons/union.svg",
+   "label": "Unión",
+   "family": "general",
+   "keywords": "unión equipo"
+  },
+  "equipo": {
+   "file": "icons/equipo.svg",
+   "label": "Equipo",
+   "family": "general",
+   "keywords": "team personas squad"
+  },
+  "acuerdo": {
+   "file": "icons/acuerdo.svg",
+   "label": "Acuerdo",
+   "family": "general",
+   "keywords": "acuerdo alianza partner"
+  },
+  "encantar": {
+   "file": "icons/encantar.svg",
+   "label": "Encantar",
+   "family": "general",
+   "keywords": ""
+  },
+  "experiencia-positiva": {
+   "file": "icons/experiencia-positiva.svg",
+   "label": "Experiencia",
+   "family": "general",
+   "keywords": "rating reviews satisfacción"
+  },
+  "paridad": {
+   "file": "icons/paridad.svg",
+   "label": "Paridad",
+   "family": "general",
+   "keywords": ""
+  },
+  "conversacion": {
+   "file": "icons/conversacion.svg",
+   "label": "Conversación",
+   "family": "general",
+   "keywords": "chat soporte atención"
+  },
+  "triunfo-2": {
+   "file": "icons/triunfo-2.svg",
+   "label": "Triunfo",
+   "family": "general",
+   "keywords": ""
+  },
+  "certificado": {
+   "file": "icons/certificado.svg",
+   "label": "Triunfo 2",
+   "family": "general",
+   "keywords": ""
+  },
+  "ecologia": {
+   "file": "icons/ecologia.svg",
+   "label": "Ecología",
+   "family": "general",
+   "keywords": ""
+  },
+  "ahorro-agua": {
+   "file": "icons/ahorro-agua.svg",
+   "label": "Ahorro agua",
+   "family": "general",
+   "keywords": ""
+  },
+  "electricidad": {
+   "file": "icons/electricidad.svg",
+   "label": "Electricidad",
+   "family": "general",
+   "keywords": ""
+  },
+  "ahorro-energetico": {
+   "file": "icons/ahorro-energetico.svg",
+   "label": "Ahorro",
+   "family": "general",
+   "keywords": ""
+  },
+  "ubicacion": {
+   "file": "icons/ubicacion.svg",
+   "label": "Ubicación",
+   "family": "general",
+   "keywords": "location mapa dirección"
+  },
+  "escalabilidad": {
+   "file": "icons/escalabilidad.svg",
+   "label": "Escalabilidad",
+   "family": "general",
+   "keywords": "escala crecimiento growth"
+  },
+  "organigrama": {
+   "file": "icons/organigrama.svg",
+   "label": "Organigrama",
+   "family": "general",
+   "keywords": "estructura organización"
+  },
+  "discapacidad-fisica": {
+   "file": "icons/discapacidad-fisica.svg",
+   "label": "Discapacidad física",
+   "family": "general",
+   "keywords": ""
+  },
+  "comunidad-lgtbq": {
+   "file": "icons/comunidad-lgtbq.svg",
+   "label": "Comunidad",
+   "family": "general",
+   "keywords": ""
+  },
+  "equipos-diversos": {
+   "file": "icons/equipos-diversos.svg",
+   "label": "Equipos",
+   "family": "general",
+   "keywords": ""
+  },
+  "discapacidad-visual": {
+   "file": "icons/discapacidad-visual.svg",
+   "label": "Discapacidad",
+   "family": "general",
+   "keywords": ""
+  },
+  "discapacidad-auditiva": {
+   "file": "icons/discapacidad-auditiva.svg",
+   "label": "Discapacidad",
+   "family": "general",
+   "keywords": ""
+  },
+  "team": {
+   "file": "icons/team.svg",
+   "label": "Team",
+   "family": "general",
+   "keywords": "equipo team"
+  },
+  "interculturalidad": {
+   "file": "icons/interculturalidad.svg",
+   "label": "Interculturalidad",
+   "family": "general",
+   "keywords": ""
+  },
+  "negocio-plantas": {
+   "file": "icons-negocio/negocio-plantas.svg",
+   "label": "Plantas",
+   "family": "negocio",
+   "keywords": ""
+  },
+  "negocio-pintura": {
+   "file": "icons-negocio/negocio-pintura.svg",
+   "label": "Pintura",
+   "family": "negocio",
+   "keywords": ""
+  },
+  "negocio-iluminacion": {
+   "file": "icons-negocio/negocio-iluminacion.svg",
+   "label": "Iluminación",
+   "family": "negocio",
+   "keywords": ""
+  },
+  "negocio-muebles": {
+   "file": "icons-negocio/negocio-muebles.svg",
+   "label": "Muebles",
+   "family": "negocio",
+   "keywords": ""
+  },
+  "negocio-pintura-2": {
+   "file": "icons-negocio/negocio-pintura-2.svg",
+   "label": "Pintura",
+   "family": "negocio",
+   "keywords": ""
+  },
+  "negocio-herramientas": {
+   "file": "icons-negocio/negocio-herramientas.svg",
+   "label": "Herramientas",
+   "family": "negocio",
+   "keywords": ""
+  },
+  "negocio-reciclaje": {
+   "file": "icons-negocio/negocio-reciclaje.svg",
+   "label": "Reciclaje",
+   "family": "negocio",
+   "keywords": ""
+  },
+  "negocio-jardineria": {
+   "file": "icons-negocio/negocio-jardineria.svg",
+   "label": "Jardinería",
+   "family": "negocio",
+   "keywords": ""
+  },
+  "negocio-mascotas": {
+   "file": "icons-negocio/negocio-mascotas.svg",
+   "label": "Mascotas",
+   "family": "negocio",
+   "keywords": ""
+  },
+  "negocio-griferia": {
+   "file": "icons-negocio/negocio-griferia.svg",
+   "label": "Grifería",
+   "family": "negocio",
+   "keywords": ""
+  },
+  "negocio-pintura-3": {
+   "file": "icons-negocio/negocio-pintura-3.svg",
+   "label": "Pintura",
+   "family": "negocio",
+   "keywords": ""
+  },
+  "negocio-electro": {
+   "file": "icons-negocio/negocio-electro.svg",
+   "label": "Electro",
+   "family": "negocio",
+   "keywords": ""
+  },
+  "negocio-frutas": {
+   "file": "icons-negocio/negocio-frutas.svg",
+   "label": "Frutas",
+   "family": "negocio",
+   "keywords": ""
+  },
+  "negocio-pescaderia": {
+   "file": "icons-negocio/negocio-pescaderia.svg",
+   "label": "Pescadería",
+   "family": "negocio",
+   "keywords": ""
+  },
+  "negocio-mascotas-2": {
+   "file": "icons-negocio/negocio-mascotas-2.svg",
+   "label": "Mascotas",
+   "family": "negocio",
+   "keywords": ""
+  },
+  "negocio-bebe": {
+   "file": "icons-negocio/negocio-bebe.svg",
+   "label": "Bebé",
+   "family": "negocio",
+   "keywords": ""
+  },
+  "negocio-cuenta": {
+   "file": "icons-negocio/negocio-cuenta.svg",
+   "label": "Cuenta",
+   "family": "negocio",
+   "keywords": ""
+  },
+  "negocio-deco": {
+   "file": "icons-negocio/negocio-deco.svg",
+   "label": "Deco",
+   "family": "negocio",
+   "keywords": ""
+  },
+  "negocio-despensa": {
+   "file": "icons-negocio/negocio-despensa.svg",
+   "label": "Despensa",
+   "family": "negocio",
+   "keywords": ""
+  },
+  "negocio-bebe-2": {
+   "file": "icons-negocio/negocio-bebe-2.svg",
+   "label": "Bebé",
+   "family": "negocio",
+   "keywords": ""
+  },
+  "negocio-conservas": {
+   "file": "icons-negocio/negocio-conservas.svg",
+   "label": "Conservas",
+   "family": "negocio",
+   "keywords": ""
+  },
+  "negocio-lacteos": {
+   "file": "icons-negocio/negocio-lacteos.svg",
+   "label": "Lácteos",
+   "family": "negocio",
+   "keywords": ""
+  },
+  "negocio-carnes": {
+   "file": "icons-negocio/negocio-carnes.svg",
+   "label": "Carnes",
+   "family": "negocio",
+   "keywords": ""
+  },
+  "negocio-escolares": {
+   "file": "icons-negocio/negocio-escolares.svg",
+   "label": "Escolares",
+   "family": "negocio",
+   "keywords": ""
+  },
+  "negocio-colaciones": {
+   "file": "icons-negocio/negocio-colaciones.svg",
+   "label": "Colaciones",
+   "family": "negocio",
+   "keywords": ""
+  },
+  "negocio-descuentos": {
+   "file": "icons-negocio/negocio-descuentos.svg",
+   "label": "Descuentos",
+   "family": "negocio",
+   "keywords": ""
+  },
+  "negocio-verduras": {
+   "file": "icons-negocio/negocio-verduras.svg",
+   "label": "Verduras",
+   "family": "negocio",
+   "keywords": ""
+  },
+  "negocio-verduras-2": {
+   "file": "icons-negocio/negocio-verduras-2.svg",
+   "label": "Verduras",
+   "family": "negocio",
+   "keywords": ""
+  },
+  "negocio-aseo": {
+   "file": "icons-negocio/negocio-aseo.svg",
+   "label": "Aseo",
+   "family": "negocio",
+   "keywords": ""
+  },
+  "negocio-lacteos-2": {
+   "file": "icons-negocio/negocio-lacteos-2.svg",
+   "label": "Lácteos",
+   "family": "negocio",
+   "keywords": ""
+  },
+  "negocio-quesos": {
+   "file": "icons-negocio/negocio-quesos.svg",
+   "label": "Quesos",
+   "family": "negocio",
+   "keywords": ""
+  },
+  "negocio-panaderia": {
+   "file": "icons-negocio/negocio-panaderia.svg",
+   "label": "Panadería",
+   "family": "negocio",
+   "keywords": ""
+  },
+  "negocio-pasteleria": {
+   "file": "icons-negocio/negocio-pasteleria.svg",
+   "label": "Pastelería",
+   "family": "negocio",
+   "keywords": ""
+  },
+  "negocio-frutas-2": {
+   "file": "icons-negocio/negocio-frutas-2.svg",
+   "label": "Frutas",
+   "family": "negocio",
+   "keywords": ""
+  },
+  "negocio-bebestibles": {
+   "file": "icons-negocio/negocio-bebestibles.svg",
+   "label": "Bebestibles",
+   "family": "negocio",
+   "keywords": ""
+  },
+  "negocio-outdoor": {
+   "file": "icons-negocio/negocio-outdoor.svg",
+   "label": "Outdoor",
+   "family": "negocio",
+   "keywords": ""
+  },
+  "negocio-jugueteria": {
+   "file": "icons-negocio/negocio-jugueteria.svg",
+   "label": "Juguetería",
+   "family": "negocio",
+   "keywords": ""
+  },
+  "negocio-perfumeria": {
+   "file": "icons-negocio/negocio-perfumeria.svg",
+   "label": "Perfumería",
+   "family": "negocio",
+   "keywords": ""
+  },
+  "negocio-accesorios": {
+   "file": "icons-negocio/negocio-accesorios.svg",
+   "label": "Accesorios",
+   "family": "negocio",
+   "keywords": ""
+  },
+  "negocio-maquillaje": {
+   "file": "icons-negocio/negocio-maquillaje.svg",
+   "label": "Maquillaje",
+   "family": "negocio",
+   "keywords": ""
+  },
+  "negocio-maquillaje-2": {
+   "file": "icons-negocio/negocio-maquillaje-2.svg",
+   "label": "Maquillaje",
+   "family": "negocio",
+   "keywords": ""
+  },
+  "negocio-maquillaje-3": {
+   "file": "icons-negocio/negocio-maquillaje-3.svg",
+   "label": "Maquillaje",
+   "family": "negocio",
+   "keywords": ""
+  },
+  "negocio-mujer": {
+   "file": "icons-negocio/negocio-mujer.svg",
+   "label": "Mujer",
+   "family": "negocio",
+   "keywords": ""
+  },
+  "negocio-zapatos": {
+   "file": "icons-negocio/negocio-zapatos.svg",
+   "label": "Zapatos",
+   "family": "negocio",
+   "keywords": ""
+  },
+  "negocio-hombre": {
+   "file": "icons-negocio/negocio-hombre.svg",
+   "label": "Hombre",
+   "family": "negocio",
+   "keywords": ""
+  },
+  "negocio-deco-2": {
+   "file": "icons-negocio/negocio-deco-2.svg",
+   "label": "Deco 2",
+   "family": "negocio",
+   "keywords": ""
+  },
+  "negocio-deco-1": {
+   "file": "icons-negocio/negocio-deco-1.svg",
+   "label": "Deco 1",
+   "family": "negocio",
+   "keywords": ""
+  },
+  "negocio-perfumeria-2": {
+   "file": "icons-negocio/negocio-perfumeria-2.svg",
+   "label": "Perfumería",
+   "family": "negocio",
+   "keywords": ""
+  },
+  "negocio-accesorios-2": {
+   "file": "icons-negocio/negocio-accesorios-2.svg",
+   "label": "Accesorios",
+   "family": "negocio",
+   "keywords": ""
+  },
+  "negocio-zapatillas": {
+   "file": "icons-negocio/negocio-zapatillas.svg",
+   "label": "Zapatillas",
+   "family": "negocio",
+   "keywords": ""
+  },
+  "negocio-jeans": {
+   "file": "icons-negocio/negocio-jeans.svg",
+   "label": "Jeans",
+   "family": "negocio",
+   "keywords": ""
+  },
+  "negocio-deportes": {
+   "file": "icons-negocio/negocio-deportes.svg",
+   "label": "Deportes",
+   "family": "negocio",
+   "keywords": ""
+  },
+  "negocio-cocina": {
+   "file": "icons-negocio/negocio-cocina.svg",
+   "label": "Cocina",
+   "family": "negocio",
+   "keywords": ""
+  },
+  "negocio-ropa-de-cama": {
+   "file": "icons-negocio/negocio-ropa-de-cama.svg",
+   "label": "Ropa de cama",
+   "family": "negocio",
+   "keywords": ""
+  },
+  "moto-delivery@circle": {
+   "file": "icons-circle/moto-delivery_circle.svg",
+   "label": "Delivery 2",
+   "family": "circle",
+   "keywords": "última milla despacho entrega"
+  },
+  "herramientas@circle": {
+   "file": "icons-circle/herramientas_circle.svg",
+   "label": "Ajustes",
+   "family": "circle",
+   "keywords": ""
+  },
+  "cargando@circle": {
+   "file": "icons-circle/cargando_circle.svg",
+   "label": "Cargando",
+   "family": "circle",
+   "keywords": "loading carga proceso"
+  },
+  "subiendo@circle": {
+   "file": "icons-circle/subiendo_circle.svg",
+   "label": "Subiendo",
+   "family": "circle",
+   "keywords": "upload crecimiento alza"
+  },
+  "grafico@circle": {
+   "file": "icons-circle/grafico_circle.svg",
+   "label": "Gráfico",
+   "family": "circle",
+   "keywords": "chart métricas share"
+  },
+  "datos@circle": {
+   "file": "icons-circle/datos_circle.svg",
+   "label": "Datos",
+   "family": "circle",
+   "keywords": "data analytics métricas tendencia"
+  },
+  "aprobado@circle": {
+   "file": "icons-circle/aprobado_circle.svg",
+   "label": "Aprobado",
+   "family": "circle",
+   "keywords": ""
+  },
+  "analisis@circle": {
+   "file": "icons-circle/analisis_circle.svg",
+   "label": "Búsqueda",
+   "family": "circle",
+   "keywords": "análisis investigación research"
+  },
+  "calculo@circle": {
+   "file": "icons-circle/calculo_circle.svg",
+   "label": "Cálculo",
+   "family": "circle",
+   "keywords": "cálculo calculadora roi"
+  },
+  "ahorro@circle": {
+   "file": "icons-circle/ahorro_circle.svg",
+   "label": "Ahorro",
+   "family": "circle",
+   "keywords": "ahorro descuento savings"
+  },
+  "atencion@circle": {
+   "file": "icons-circle/atencion_circle.svg",
+   "label": "Atención",
+   "family": "circle",
+   "keywords": "visibilidad vista observar"
+  },
+  "objetivo-1@circle": {
+   "file": "icons-circle/objetivo-1_circle.svg",
+   "label": "Objetivo 1",
+   "family": "circle",
+   "keywords": "meta goal okr objetivo"
+  },
+  "objetivo-2@circle": {
+   "file": "icons-circle/objetivo-2_circle.svg",
+   "label": "Objetivo 2",
+   "family": "circle",
+   "keywords": "target meta foco"
+  },
+  "triunfo@circle": {
+   "file": "icons-circle/triunfo_circle.svg",
+   "label": "Triunfo",
+   "family": "circle",
+   "keywords": "premio award ganador"
+  },
+  "ecosistema@circle": {
+   "file": "icons-circle/ecosistema_circle.svg",
+   "label": "Ecosistema",
+   "family": "circle",
+   "keywords": "ecosistema plataforma"
+  },
+  "velocidad@circle": {
+   "file": "icons-circle/velocidad_circle.svg",
+   "label": "Velocidad",
+   "family": "circle",
+   "keywords": "performance rapidez speed"
+  },
+  "equilibrio@circle": {
+   "file": "icons-circle/equilibrio_circle.svg",
+   "label": "Equilibrio",
+   "family": "circle",
+   "keywords": ""
+  },
+  "presentacion@circle": {
+   "file": "icons-circle/presentacion_circle.svg",
+   "label": "Presentación",
+   "family": "circle",
+   "keywords": "presentación comité review"
+  },
+  "noticias@circle": {
+   "file": "icons-circle/noticias_circle.svg",
+   "label": "Noticias",
+   "family": "circle",
+   "keywords": "news novedades"
+  },
+  "balance-positivo@circle": {
+   "file": "icons-circle/balance-positivo_circle.svg",
+   "label": "Balance positivo",
+   "family": "circle",
+   "keywords": ""
+  },
+  "encuesta@circle": {
+   "file": "icons-circle/encuesta_circle.svg",
+   "label": "Encuesta",
+   "family": "circle",
+   "keywords": "encuesta nps feedback"
+  },
+  "estrategia@circle": {
+   "file": "icons-circle/estrategia_circle.svg",
+   "label": "Estrategia",
+   "family": "circle",
+   "keywords": "strategy plan estrategia"
+  },
+  "journey@circle": {
+   "file": "icons-circle/journey_circle.svg",
+   "label": "Journey",
+   "family": "circle",
+   "keywords": "flujo customer journey recorrido"
+  },
+  "check-list@circle": {
+   "file": "icons-circle/check-list_circle.svg",
+   "label": "Check list",
+   "family": "circle",
+   "keywords": "checklist tareas backlog"
+  },
+  "foco@circle": {
+   "file": "icons-circle/foco_circle.svg",
+   "label": "Foco",
+   "family": "circle",
+   "keywords": "foco prioridad"
+  },
+  "beneficio@circle": {
+   "file": "icons-circle/beneficio_circle.svg",
+   "label": "Beneficio",
+   "family": "circle",
+   "keywords": "beneficio loyalty recompensa"
+  },
+  "pizarra@circle": {
+   "file": "icons-circle/pizarra_circle.svg",
+   "label": "Estrategia",
+   "family": "circle",
+   "keywords": ""
+  },
+  "factura@circle": {
+   "file": "icons-circle/factura_circle.svg",
+   "label": "Factura",
+   "family": "circle",
+   "keywords": "pago payment factura wallet"
+  },
+  "exito@circle": {
+   "file": "icons-circle/exito_circle.svg",
+   "label": "Éxito",
+   "family": "circle",
+   "keywords": "éxito success logro calidad"
+  },
+  "exito-equipo@circle": {
+   "file": "icons-circle/exito-equipo_circle.svg",
+   "label": "Éxito equipo",
+   "family": "circle",
+   "keywords": ""
+  },
+  "colaboracion@circle": {
+   "file": "icons-circle/colaboracion_circle.svg",
+   "label": "Colaboración",
+   "family": "circle",
+   "keywords": "integración partners"
+  },
+  "colaborador@circle": {
+   "file": "icons-circle/colaborador_circle.svg",
+   "label": "Colaborador",
+   "family": "circle",
+   "keywords": ""
+  },
+  "colaboradora@circle": {
+   "file": "icons-circle/colaboradora_circle.svg",
+   "label": "Colaboradora",
+   "family": "circle",
+   "keywords": ""
+  },
+  "union@circle": {
+   "file": "icons-circle/union_circle.svg",
+   "label": "Unión",
+   "family": "circle",
+   "keywords": "unión equipo"
+  },
+  "equipo@circle": {
+   "file": "icons-circle/equipo_circle.svg",
+   "label": "Equipo",
+   "family": "circle",
+   "keywords": "team personas squad"
+  },
+  "acuerdo@circle": {
+   "file": "icons-circle/acuerdo_circle.svg",
+   "label": "Acuerdo",
+   "family": "circle",
+   "keywords": "acuerdo alianza partner"
+  },
+  "encantar@circle": {
+   "file": "icons-circle/encantar_circle.svg",
+   "label": "Encantar",
+   "family": "circle",
+   "keywords": ""
+  },
+  "experiencia-positiva@circle": {
+   "file": "icons-circle/experiencia-positiva_circle.svg",
+   "label": "Experiencia",
+   "family": "circle",
+   "keywords": "rating reviews satisfacción"
+  },
+  "paridad@circle": {
+   "file": "icons-circle/paridad_circle.svg",
+   "label": "Paridad",
+   "family": "circle",
+   "keywords": ""
+  },
+  "conversacion@circle": {
+   "file": "icons-circle/conversacion_circle.svg",
+   "label": "Conversación",
+   "family": "circle",
+   "keywords": "chat soporte atención"
+  },
+  "triunfo-2@circle": {
+   "file": "icons-circle/triunfo-2_circle.svg",
+   "label": "Triunfo",
+   "family": "circle",
+   "keywords": ""
+  },
+  "certificado@circle": {
+   "file": "icons-circle/certificado_circle.svg",
+   "label": "Triunfo 2",
+   "family": "circle",
+   "keywords": ""
+  },
+  "ecologia@circle": {
+   "file": "icons-circle/ecologia_circle.svg",
+   "label": "Ecología",
+   "family": "circle",
+   "keywords": ""
+  },
+  "ahorro-agua@circle": {
+   "file": "icons-circle/ahorro-agua_circle.svg",
+   "label": "Ahorro agua",
+   "family": "circle",
+   "keywords": ""
+  },
+  "electricidad@circle": {
+   "file": "icons-circle/electricidad_circle.svg",
+   "label": "Electricidad",
+   "family": "circle",
+   "keywords": ""
+  },
+  "ahorro-energetico@circle": {
+   "file": "icons-circle/ahorro-energetico_circle.svg",
+   "label": "Ahorro",
+   "family": "circle",
+   "keywords": ""
+  },
+  "ubicacion@circle": {
+   "file": "icons-circle/ubicacion_circle.svg",
+   "label": "Ubicación",
+   "family": "circle",
+   "keywords": "location mapa dirección"
+  },
+  "escalabilidad@circle": {
+   "file": "icons-circle/escalabilidad_circle.svg",
+   "label": "Escalabilidad",
+   "family": "circle",
+   "keywords": "escala crecimiento growth"
+  },
+  "organigrama@circle": {
+   "file": "icons-circle/organigrama_circle.svg",
+   "label": "Organigrama",
+   "family": "circle",
+   "keywords": "estructura organización"
+  }
+ },
+ "aliases": {
+  "centro": "centro-distribucion",
+  "herramientas": "pincel",
+  "comunidad": "comunidad-lgtbq",
+  "equipos": "equipos-diversos",
+  "experiencia": "experiencia-positiva",
+  "discapacidad": "discapacidad-visual",
+  "discapacidad-2": "discapacidad-auditiva",
+  "discapacidad-fisic": "discapacidad-fisica",
+  "delivery-1": "caja",
+  "delivery-2": "moto-delivery",
+  "ahorro-2": "ahorro-energetico",
+  "alerta-2": "notificacion",
+  "busqueda-2": "analisis",
+  "ticket-2": "etiqueta",
+  "ajustes-2": "herramientas",
+  "triunfo-2-2": "certificado",
+  "estrategia-2": "pizarra"
+ }
+}

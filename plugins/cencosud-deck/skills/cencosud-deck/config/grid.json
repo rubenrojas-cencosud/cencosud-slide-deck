@@ -1,0 +1,97 @@
+{
+  "_doc": "Fixed geometry (pt, slide 960x540) measured from 01-Template-Corporativo-Cencosud-2026. Builders read these numbers; never place content outside 'content'.",
+  "slide": {
+    "w": 960,
+    "h": 540
+  },
+  "header": {
+    "number": {
+      "x": 10,
+      "y": 21,
+      "w": 72,
+      "h": 36,
+      "style": "slide-title",
+      "weight": 700,
+      "color": "blue-600",
+      "align": "r"
+    },
+    "rule": {
+      "x": 89,
+      "y": 19,
+      "h": 43,
+      "color": "blue-500"
+    },
+    "title": {
+      "x": 95,
+      "y": 21,
+      "w": 760,
+      "h": 36,
+      "style": "slide-title",
+      "color": "text"
+    },
+    "subtitle": {
+      "x": 97,
+      "y": 55,
+      "w": 760,
+      "h": 20,
+      "style": "caption",
+      "color": "muted"
+    },
+    "_rule": "Número y título comparten y/alto/tamaño (misma línea base). Número siempre bold. Ambos en una línea (no wrap)."
+  },
+  "seal": {
+    "interior": {
+      "x": 878,
+      "y": 17,
+      "h": 34,
+      "anchor": "right",
+      "right": 944,
+      "kind": "mark",
+      "tone": "gris"
+    },
+    "chapter": {
+      "x": 878,
+      "y": 17,
+      "h": 34,
+      "anchor": "right",
+      "right": 944,
+      "kind": "mark",
+      "tone": "blanco"
+    },
+    "cover-photo": {
+      "x": 114,
+      "y": 454,
+      "h": 54,
+      "kind": "full",
+      "tone": "gris"
+    },
+    "cover-simple": {
+      "x": 340,
+      "y": 380,
+      "h": 54,
+      "kind": "full",
+      "tone": "gris"
+    },
+    "closing": {
+      "cx": 480,
+      "cy": 262,
+      "h": 92,
+      "kind": "full",
+      "tone": "blanco"
+    }
+  },
+  "content": {
+    "x": 48,
+    "y": 86,
+    "w": 864,
+    "h": 404,
+    "bottom": 490
+  },
+  "gutter": 24,
+  "card_gap": 24,
+  "photo_col": {
+    "w": 290,
+    "gap": 24
+  },
+  "footer_bar": "comes from the slide layout (tricolor bar, bottom center); never draw it"
+}

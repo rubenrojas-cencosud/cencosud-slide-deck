@@ -1,0 +1,11 @@
+{
+  "name": "cencosud-deck-kit",
+  "version": "1.7.0",
+  "for_skill": "cencosud-deck >= 1.5",
+  "_doc": "Librería binaria del skill cencosud-deck: template maestro, assets y fuentes. No se empaqueta en el .skill (pesa ~36 MB). Vive en la carpeta del proyecto (OneDrive) y el skill la encuentra por este archivo.",
+  "contents": {
+    "master/master.pptx": "arte fijo del corporativo",
+    "assets/": "icons (+icons.json), photos, brand-photos, masks, seals, logos, units, flags; brand-assets/<bandera>/ (TFM: 337 assets en 12 categorías + index.json)",
+    "fonts/": "Montserrat para medir y renderizar"
+  }
+}

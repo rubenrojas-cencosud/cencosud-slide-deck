@@ -1,0 +1,152 @@
+{
+ "_doc": "Brand profiles. Brand = commercial banner/country. Visual palette is ALWAYS the Cencosud corporate one; a brand changes language default, unit logo, country flag and photography only.",
+ "cencosud": {
+  "name": "Cencosud",
+  "lang": "es",
+  "unit": null,
+  "flag": null,
+  "photos": "corporate"
+ },
+ "prisma": {
+  "name": "Prisma · App White Label",
+  "lang": "es",
+  "unit": null,
+  "product_logo": "prisma",
+  "flag": null,
+  "photos": "corporate"
+ },
+ "tfm": {
+  "name": "The Fresh Market",
+  "lang": "en",
+  "unit": "the-fresh-market-eeuu",
+  "flag": "usa",
+  "cover_photos": [
+   "tfm-produce",
+   "tfm-colaborador-produce",
+   "tfm-tienda-exterior"
+  ],
+  "chapter_photos": [
+   "tfm-floral",
+   "tfm-colaborador-produce",
+   "tfm-tienda-exterior"
+  ],
+  "assets": "tfm"
+ },
+ "jumbo-cl": {
+  "name": "Jumbo Chile",
+  "lang": "es",
+  "unit": "jumbo-chile",
+  "flag": "chile",
+  "family": "jumbo"
+ },
+ "jumbo-ar": {
+  "name": "Jumbo Argentina",
+  "lang": "es",
+  "unit": "jumbo-argentina",
+  "flag": "argentina",
+  "family": "jumbo"
+ },
+ "jumbo-co": {
+  "name": "Jumbo Colombia",
+  "lang": "es",
+  "unit": "jumbo-colombia",
+  "flag": "colombia",
+  "family": "jumbo"
+ },
+ "disco-ar": {
+  "name": "Disco",
+  "lang": "es",
+  "unit": "disco-argentina",
+  "flag": "argentina"
+ },
+ "vea-ar": {
+  "name": "Vea",
+  "lang": "es",
+  "unit": "vea-argentina",
+  "flag": "argentina"
+ },
+ "santa-isabel-cl": {
+  "name": "Santa Isabel",
+  "lang": "es",
+  "unit": "santa-isabel-chile",
+  "flag": "chile",
+  "family": "santa-isabel"
+ },
+ "paris-cl": {
+  "name": "Paris",
+  "lang": "es",
+  "unit": "paris-chile",
+  "flag": "chile",
+  "family": "paris"
+ },
+ "easy-cl": {
+  "name": "Easy Chile",
+  "lang": "es",
+  "unit": "easy-chile",
+  "flag": "chile",
+  "family": "easy"
+ },
+ "easy-ar": {
+  "name": "Easy Argentina",
+  "lang": "es",
+  "unit": "easy-argentina",
+  "flag": "argentina",
+  "family": "easy"
+ },
+ "easy-co": {
+  "name": "Easy Colombia",
+  "lang": "es",
+  "unit": "easy-colombia",
+  "flag": "colombia",
+  "family": "easy"
+ },
+ "metro-co": {
+  "name": "Metro Colombia",
+  "lang": "es",
+  "unit": "metro-colombia",
+  "flag": "colombia"
+ },
+ "metro-pe": {
+  "name": "Metro Perú",
+  "lang": "es",
+  "unit": "metro-peru",
+  "flag": "peru"
+ },
+ "wong-pe": {
+  "name": "Wong",
+  "lang": "es",
+  "unit": "wong-peru",
+  "flag": "peru"
+ },
+ "prezunic-br": {
+  "name": "Prezunic",
+  "lang": "pt",
+  "unit": "prezunic-brasil",
+  "flag": "brasil"
+ },
+ "gbarbosa-br": {
+  "name": "GBarbosa",
+  "lang": "pt",
+  "unit": "gbarbosa-brasil",
+  "flag": "brasil"
+ },
+ "bretas-br": {
+  "name": "Bretas",
+  "lang": "pt",
+  "unit": "bretas-brasil",
+  "flag": "brasil"
+ },
+ "perini-br": {
+  "name": "Perini",
+  "lang": "pt",
+  "unit": "perini-brasil",
+  "flag": "brasil"
+ },
+ "spid-cl": {
+  "name": "Spid Chile",
+  "lang": "es",
+  "unit": "spid-chile",
+  "flag": "chile",
+  "family": "spid"
+ }
+}

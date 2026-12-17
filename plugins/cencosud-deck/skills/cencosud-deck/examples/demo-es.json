@@ -1,0 +1,448 @@
+{
+ "lang": "es",
+ "brand": "prisma",
+ "slides": [
+  {
+   "id": "portada",
+   "type": "cover",
+   "title": "Comité Producto App White Label",
+   "date": "Noviembre 2026"
+  },
+  {
+   "id": "agenda",
+   "type": "agenda",
+   "items": [
+    "Roadmap regional",
+    "Métricas",
+    "Status TFM",
+    "Próximos pasos",
+    "Riesgos"
+   ]
+  },
+  {
+   "id": "cap1",
+   "type": "chapter",
+   "title": "Roadmap regional"
+  },
+  {
+   "id": "pilares",
+   "type": "cards",
+   "title": "Pilares 2026",
+   "items": [
+    {
+     "icon": "estrategia",
+     "head": "Experiencia omnicanal",
+     "body": "Un solo flujo de compra entre app, web y tienda, con carrito y favoritos sincronizados."
+    },
+    {
+     "icon": "datos",
+     "head": "Decisiones con datos",
+     "body": "Tableros por bandera con conversión, ticket promedio y retención semanal."
+    },
+    {
+     "icon": "equipo",
+     "head": "Equipos autónomos",
+     "body": "Squads por dominio con objetivos trimestrales y ownership de punta a punta."
+    },
+    {
+     "icon": "velocidad",
+     "head": "Performance",
+     "body": "Tiempo de carga de home bajo 2 s en el percentil 75 en todas las banderas."
+    }
+   ]
+  },
+  {
+   "id": "pilares-foto",
+   "type": "cards",
+   "title": "Iniciativas con foto",
+   "photo": "apps-02",
+   "note": "Fuente: discovery S1–S6, octubre 2026.",
+   "items": [
+    {
+     "icon": "carrito",
+     "head": "Checkout en un paso",
+     "body": "Reducir pasos de 5 a 2 con dirección y pago recordados."
+    },
+    {
+     "icon": "beneficio",
+     "head": "Wallet y cashback",
+     "body": "Saldo visible en home y en el checkout."
+    }
+   ]
+  },
+  {
+   "id": "features",
+   "type": "icon-list",
+   "title": "Marketing features",
+   "intro": {
+    "head": "Capacidades para CRM",
+    "body": "Herramientas que el equipo de marketing opera sin depender de un release."
+   },
+   "photo": "clientes-04",
+   "items": [
+    {
+     "icon": "notificacion",
+     "head": "Push segmentadas"
+    },
+    {
+     "icon": "link",
+     "head": "Deep linking"
+    },
+    {
+     "icon": "experiencia-positiva",
+     "head": "Ratings & reviews"
+    },
+    {
+     "icon": "app",
+     "head": "Pop-ups"
+    },
+    {
+     "icon": "ajustes",
+     "head": "Force updates"
+    },
+    {
+     "icon": "etiqueta",
+     "head": "Cortinas promocionales"
+    },
+    {
+     "icon": "colaboracion",
+     "head": "Integración proveedores"
+    }
+   ]
+  },
+  {
+   "id": "cap2",
+   "type": "chapter",
+   "title": "Métricas"
+  },
+  {
+   "id": "kpis",
+   "type": "kpis",
+   "title": "Resultado envío push segmentadas",
+   "lead": "Campaña Black Friday · 3 banderas",
+   "items": [
+    {
+     "value": 11111,
+     "label": "Sesiones",
+     "delta": "+197% vs Abr",
+     "icon": "datos"
+    },
+    {
+     "value": "4,6%",
+     "label": "Conversión",
+     "delta": "+0,8 pp",
+     "icon": "carrito"
+    },
+    {
+     "value": "$ 38.200",
+     "label": "Ticket promedio",
+     "delta": "-3% vs Abr",
+     "icon": "factura"
+    },
+    {
+     "value": 205,
+     "label": "Reviews nuevas",
+     "delta": "+20%",
+     "icon": "favorito"
+    }
+   ],
+   "chart": {
+    "type": "donut",
+    "categories": [
+     "iOS",
+     "Android",
+     "Web"
+    ],
+    "series": [
+     {
+      "name": "Share",
+      "values": [
+       0.42,
+       0.48,
+       0.1
+      ]
+     }
+    ]
+   },
+   "conclusion": {
+    "body": "La segmentación por historial de compra duplicó las sesiones sin aumentar el opt-out. Escalar a Jumbo AR en diciembre."
+   }
+  },
+  {
+   "id": "grafico",
+   "type": "chart",
+   "title": "Peso de los 5 problemas, mes a mes",
+   "chart": {
+    "type": "line",
+    "categories": [
+     "Ene",
+     "Feb",
+     "Mar",
+     "Abr",
+     "May",
+     "Jun",
+     "Jul"
+    ],
+    "series": [
+     {
+      "name": "Lentitud",
+      "values": [
+       0.34,
+       0.33,
+       0.32,
+       0.31,
+       0.3,
+       0.29,
+       0.28
+      ]
+     },
+     {
+      "name": "Sesión",
+      "values": [
+       0.22,
+       0.21,
+       0.2,
+       0.18,
+       0.18,
+       0.17,
+       0.15
+      ]
+     },
+     {
+      "name": "Checkout",
+      "values": [
+       0.12,
+       0.12,
+       0.11,
+       0.11,
+       0.1,
+       0.09,
+       0.09
+      ]
+     }
+    ],
+    "format": "0%"
+   },
+   "insights": [
+    "Lentitud lidera (~32%) pero baja 6 pp desde enero.",
+    "Inconvenientes de sesión caen tras el login biométrico.",
+    "Checkout estable: foco en pagos en Q1."
+   ],
+   "source": "Fuente: App Store + Google Play, Android + iOS."
+  },
+  {
+   "id": "hitos",
+   "type": "timeline",
+   "title": "Evolución de la plataforma",
+   "items": [
+    {
+     "label": "2022",
+     "text": "Primera app white label en Jumbo CL."
+    },
+    {
+     "label": "2023",
+     "text": "Llegada a Argentina y Colombia."
+    },
+    {
+     "label": "2024",
+     "text": "Wallet y cashback."
+    },
+    {
+     "label": "2025",
+     "text": "Prisma DS y squads por dominio."
+    },
+    {
+     "label": "2026",
+     "text": "Brasil y The Fresh Market."
+    }
+   ]
+  },
+  {
+   "id": "cap3",
+   "type": "chapter",
+   "title": "Status The Fresh Market"
+  },
+  {
+   "id": "roadmap",
+   "type": "roadmap",
+   "title": "Roadmap incrementales 2026",
+   "periods": [
+    "Jul",
+    "Ago",
+    "Sep",
+    "Oct",
+    "Nov",
+    "Dic"
+   ],
+   "today": 4.4,
+   "rows": [
+    {
+     "label": "Home",
+     "bars": [
+      {
+       "start": 0,
+       "end": 2,
+       "label": "Discovery",
+       "status": "done"
+      },
+      {
+       "start": 2,
+       "end": 4.5,
+       "label": "Desarrollo",
+       "status": "in_progress"
+      }
+     ]
+    },
+    {
+     "label": "Checkout",
+     "bars": [
+      {
+       "start": 1,
+       "end": 3,
+       "label": "UX",
+       "status": "done"
+      },
+      {
+       "start": 3.5,
+       "end": 6,
+       "label": "Pagos",
+       "status": "todo"
+      }
+     ]
+    },
+    {
+     "label": "Perfil",
+     "bars": [
+      {
+       "start": 0,
+       "end": 3.2,
+       "label": "Login social",
+       "status": "late"
+      }
+     ]
+    },
+    {
+     "label": "Wallet",
+     "bars": [
+      {
+       "start": 2,
+       "end": 5,
+       "label": "Cashback",
+       "status": "discovery"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "riesgos",
+   "type": "table",
+   "title": "Riesgos y dependencias",
+   "columns": [
+    "Riesgo",
+    "Descripción",
+    "Criticidad",
+    "Owner",
+    "Mitigación",
+    "Estado"
+   ],
+   "status_columns": [
+    5
+   ],
+   "rows": [
+    [
+     "Storyly",
+     "Negociación entre TFM, Procurement y Storyly.",
+     "Baja",
+     "TFM",
+     "Desarrollo previo en WL Colombia.",
+     "in_progress"
+    ],
+    [
+     "Instacart",
+     "Entender el flujo de handoff que afecta la experiencia.",
+     "Alta",
+     "Cencosud",
+     "Validación de email en el primer checkout.",
+     "late"
+    ],
+    [
+     "Magazine",
+     "Habilitar reconocimiento de redirección a Instacart.",
+     "Media",
+     "TFM",
+     "URL enviada a Instacart.",
+     "done"
+    ]
+   ]
+  },
+  {
+   "id": "pasos",
+   "type": "numbered",
+   "title": "Próximos pasos",
+   "pill": "Próximos pasos",
+   "photo": "colaboradores-05",
+   "items": [
+    {
+     "head": "Wallet/Cashback:",
+     "text": "desarrollo de las dos siguientes sesiones referidas a la promoción y entrega de cashback.",
+     "status": "in_progress"
+    },
+    {
+     "head": "Iniciativas 2026:",
+     "text": "análisis de factibilidad con el equipo de pagos.",
+     "status": "in_progress"
+    },
+    {
+     "head": "Flujo omnicanal:",
+     "text": "inicio de discovery del flujo transaccional de TFM.",
+     "status": "discovery"
+    }
+   ]
+  },
+  {
+   "id": "foco",
+   "type": "callout",
+   "icon": "objetivo-1",
+   "title": "Objetivo del trimestre",
+   "head": "Duplicar la conversión de la app en The Fresh Market",
+   "body": "Medido como transacciones sobre sesiones únicas, con línea base de octubre 2026 (2,1%). Incluye app iOS y Android; excluye web.",
+   "photo": "tiendas-03"
+  },
+  {
+   "id": "contexto",
+   "type": "text-photo",
+   "title": "Contexto",
+   "lead": "La app es el canal de mayor crecimiento de la compañía.",
+   "body": "En 2026 la app representa **38%** de las ventas digitales.\nEl roadmap prioriza experiencia de compra y fidelización.",
+   "photo": "ecommerce-02"
+  },
+  {
+   "id": "comparacion",
+   "type": "two-column",
+   "title": "Antes y después",
+   "columns": [
+    {
+     "head": "As-is",
+     "bullets": [
+      "5 pasos de checkout",
+      "Sin wallet",
+      "Login con contraseña"
+     ]
+    },
+    {
+     "head": "To-be",
+     "bullets": [
+      "2 pasos",
+      "Wallet con cashback",
+      "Login biométrico"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "cierre",
+   "type": "closing"
+  }
+ ]
+}

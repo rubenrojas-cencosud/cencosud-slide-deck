@@ -1,0 +1,11 @@
+{
+  "_doc": "Dónde buscar la librería binaria (cencosud-deck-kit/, marcada por kit.json). Primero CENCOSUD_DECK_KIT, luego kit_paths, luego búsqueda en search_roots.",
+  "kit_folder": "cencosud-deck-kit",
+  "kit_paths": [],
+  "search_roots": [
+    "/sessions/*/mnt",
+    "~"
+  ],
+  "default_brand": "cencosud",
+  "default_lang": "es"
+}

@@ -1,0 +1,39 @@
+{
+  "_doc": "Allowed text-on-background pairs. The builder checks every text it draws against this table (lint ERROR if the pair is not listed). min_pt = smallest text size allowed for that pair. Brand decisions from the DS are marked.",
+  "allowed": {
+    "white":       {"text": 10, "muted": 9, "ink": 9, "blue-600": 9, "navy-900": 9, "navy-700": 9, "slate-500": 10, "blue-500": 14},
+    "surface-alt": {"text": 10, "ink": 9, "muted": 9, "blue-600": 9, "navy-900": 9},
+    "panel":       {"text": 10, "ink": 9, "ink-soft": 9, "navy-900": 9, "blue-600": 10, "muted": 10},
+    "blue-600":    {"white": 9},
+    "blue-500":    {"white": 14, "_note": "white below 24pt only bold (brand decision: template uses 16pt medium on agenda)"},
+    "navy-900":    {"white": 9},
+    "navy-800":    {"white": 9},
+    "navy-700":    {"white": 9},
+    "slate-500":   {"white": 10},
+    "teal":        {"white": 12, "ink": 9},
+    "violet":      {"white": 12, "ink": 12},
+    "mint":        {"white": 10, "navy-900": 9, "_note": "white = brand decision (KPI tags, subtitle pills)"},
+    "orange":      {"white": 10, "navy-900": 9},
+    "pink":        {"white": 12},
+    "status-ok":   {"white": 9, "_note": "brand decision, always with the status word"},
+    "status-warn": {"ink": 9, "navy-900": 9},
+    "status-danger": {"white": 9},
+    "status-todo": {"white": 9},
+    "green":       {"white": 36, "ink": 10},
+    "red":         {"white": 14},
+    "blue-300":    {"white": 36, "ink": 10}
+  },
+  "forbidden": [
+    "Text over photographs (photos are used whole, never as text backgrounds).",
+    "Status shown by color only: every chip/bar carries the status word from i18n.json.",
+    "status-ok next to status-danger without labels (red/green confusion).",
+    "More than 5 series in one chart; series colors outside tokens.chart_series order.",
+    "Two contiguous chapter covers with the same color.",
+    "blue-500 or blue-600 text on navy/violet/teal backgrounds (low contrast, off-brand).",
+    "Gradients, drop shadows other than the template's, emoji as decoration.",
+    "Seal in a language different from the deck language; Spanish seal on an en/pt deck.",
+    "Recoloring logos or unit marks; placing unit logos on colored fields (white/panel only)."
+  ],
+  "chapter_sequence": ["blue-500", "mint", "green", "red", "pink", "blue-500", "red", "orange", "blue-300", "blue-500", "slate-500"],
+  "accent_rotation": ["blue-500", "mint", "violet", "teal", "navy-800", "orange"]
+}

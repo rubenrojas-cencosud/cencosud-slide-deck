@@ -1,0 +1,75 @@
+{
+ "brand": "tfm",
+ "slides": [
+  {
+   "type": "cover",
+   "title": "Status The Fresh Market",
+   "date": "November 2026"
+  },
+  {
+   "type": "chapter",
+   "title": "App performance"
+  },
+  {
+   "type": "kpis",
+   "title": "Key metrics",
+   "items": [
+    {
+     "value": 11111,
+     "label": "Sessions",
+     "delta": "+197% vs Apr"
+    },
+    {
+     "value": 0.046,
+     "label": "Conversion",
+     "delta": "+0.8 pp"
+    },
+    {
+     "value": "4.62",
+     "label": "App Store rating",
+     "delta": "+0.07 vs Oct"
+    }
+   ]
+  },
+  {
+   "type": "cards",
+   "variant": "band",
+   "title": "Q1 priorities",
+   "items": [
+    {
+     "icon": "carrito",
+     "head": "One-step checkout",
+     "body": "Remembered address and payment to cut checkout from five steps to two."
+    },
+    {
+     "icon": "beneficio",
+     "head": "Rewards wallet",
+     "body": "Balance visible on home and in checkout, with cashback per order."
+    },
+    {
+     "icon": "negocio-frutas",
+     "head": "Fresh assortment",
+     "body": "Produce and floral browsing by season, with store availability."
+    }
+   ]
+  },
+  {
+   "type": "numbered",
+   "title": "Next steps",
+   "pill": "Next steps",
+   "items": [
+    {
+     "text": "Close Instacart handoff validation.",
+     "status": "late"
+    },
+    {
+     "text": "Kick off checkout discovery.",
+     "status": "discovery"
+    }
+   ]
+  },
+  {
+   "type": "closing"
+  }
+ ]
+}

@@ -1,0 +1,3365 @@
+{
+ "_doc": "TFM brand assets from the DS (App White Label, group TFM). Use ONLY in brand=tfm decks. category: stores, people, produce-floral, meat-seafood, bakery-deli-sweets, drinks, dishes, product (packaged / private label), magazines (Taste of Fresh / TFM Magazine covers), digital (app/web screens), brand-misc (awards, testimonials, icons: check before using), cover (curated for compose cover). cutout=true: PNG with transparency (product/packshots).",
+ "assets": {
+  "tfm-1000005013": {
+   "file": "tfm/stores/tfm-1000005013.jpg",
+   "category": "stores",
+   "source": "1000005013.jpg",
+   "w": 1400,
+   "h": 933,
+   "aspect": 1.5,
+   "cutout": false,
+   "keywords": ""
+  },
+  "tfm-2024-coffee-3-images-0000-found-and-ground-coffee-group-07-11-2415294-copy": {
+   "file": "tfm/drinks/tfm-2024-coffee-3-images-0000-found-and-ground-coffee-group-07-11-2415294-copy.jpg",
+   "category": "drinks",
+   "source": "2024_coffee-3_images_0000_FOUND_AND_GROUND_COFFEE_GROUP_07_11_2415294_copy.jpg",
+   "w": 1400,
+   "h": 788,
+   "aspect": 1.78,
+   "cutout": false,
+   "keywords": "coffee images found and ground coffee group copy"
+  },
+  "tfm-2024-coffee-3-images-0001": {
+   "file": "tfm/drinks/tfm-2024-coffee-3-images-0001.jpg",
+   "category": "drinks",
+   "source": "2024_coffee-3_images_0001_iStock-466732980.jpg",
+   "w": 1400,
+   "h": 788,
+   "aspect": 1.78,
+   "cutout": false,
+   "keywords": "coffee images"
+  },
+  "tfm-2024-pr-tfm-hot-fresh-pizza-01": {
+   "file": "tfm/dishes/tfm-2024-pr-tfm-hot-fresh-pizza-01.jpg",
+   "category": "dishes",
+   "source": "2024_PR_TFM_Hot_Fresh_Pizza_01.jpg",
+   "w": 1400,
+   "h": 788,
+   "aspect": 1.78,
+   "cutout": false,
+   "keywords": "tfm hot fresh pizza"
+  },
+  "tfm-5-1": {
+   "file": "tfm/stores/tfm-5-1.jpg",
+   "category": "stores",
+   "source": "5__1_.png",
+   "w": 1400,
+   "h": 788,
+   "aspect": 1.78,
+   "cutout": false,
+   "keywords": ""
+  },
+  "tfm-al-fresco-delivered": {
+   "file": "tfm/bakery-deli-sweets/tfm-al-fresco-delivered.jpg",
+   "category": "bakery-deli-sweets",
+   "source": "al_fresco_delivered.png",
+   "w": 960,
+   "h": 540,
+   "aspect": 1.78,
+   "cutout": false,
+   "keywords": "fresco delivered"
+  },
+  "tfm-alfredo-lbm": {
+   "file": "tfm/dishes/tfm-alfredo-lbm.jpg",
+   "category": "dishes",
+   "source": "alfredo-lbm.jpg",
+   "w": 1400,
+   "h": 788,
+   "aspect": 1.78,
+   "cutout": false,
+   "keywords": "alfredo lbm"
+  },
+  "tfm-alz-carla-promo": {
+   "file": "tfm/people/tfm-alz-carla-promo.jpg",
+   "category": "people",
+   "source": "ALZ_Carla_Promo.png",
+   "w": 1400,
+   "h": 788,
+   "aspect": 1.78,
+   "cutout": false,
+   "keywords": "alz carla promo"
+  },
+  "tfm-apples-and-grapes": {
+   "file": "tfm/produce-floral/tfm-apples-and-grapes.jpg",
+   "category": "produce-floral",
+   "source": "apples-and-grapes.jpg",
+   "w": 1400,
+   "h": 788,
+   "aspect": 1.78,
+   "cutout": false,
+   "keywords": "apples and grapes"
+  },
+  "tfm-backyard-grilling": {
+   "file": "tfm/dishes/tfm-backyard-grilling.jpg",
+   "category": "dishes",
+   "source": "Backyard_Grilling_iStock-1318037809.jpg",
+   "w": 1400,
+   "h": 788,
+   "aspect": 1.78,
+   "cutout": false,
+   "keywords": "backyard grilling"
+  },
+  "tfm-bakery-dept": {
+   "file": "tfm/stores/tfm-bakery-dept.jpg",
+   "category": "stores",
+   "source": "bakery-dept.png",
+   "w": 1400,
+   "h": 788,
+   "aspect": 1.78,
+   "cutout": false,
+   "keywords": "bakery dept"
+  },
+  "tfm-bakery": {
+   "file": "tfm/bakery-deli-sweets/tfm-bakery.jpg",
+   "category": "bakery-deli-sweets",
+   "source": "bakery.jpg",
+   "w": 1400,
+   "h": 788,
+   "aspect": 1.78,
+   "cutout": false,
+   "keywords": "bakery"
+  },
+  "tfm-beef-tenderloin-main-course": {
+   "file": "tfm/meat-seafood/tfm-beef-tenderloin-main-course.jpg",
+   "category": "meat-seafood",
+   "source": "beef-tenderloin_-main-course.jpg",
+   "w": 1400,
+   "h": 788,
+   "aspect": 1.78,
+   "cutout": false,
+   "keywords": "beef tenderloin main course"
+  },
+  "tfm-beer": {
+   "file": "tfm/drinks/tfm-beer.jpg",
+   "category": "drinks",
+   "source": "beer.png",
+   "w": 1400,
+   "h": 788,
+   "aspect": 1.78,
+   "cutout": false,
+   "keywords": "beer"
+  },
+  "tfm-bicycle-thief-cocktail-24553-1": {
+   "file": "tfm/drinks/tfm-bicycle-thief-cocktail-24553-1.jpg",
+   "category": "drinks",
+   "source": "Bicycle_Thief_Cocktail__24553__1_.jpg",
+   "w": 1400,
+   "h": 788,
+   "aspect": 1.78,
+   "cutout": false,
+   "keywords": "bicycle thief cocktail"
+  },
+  "tfm-blitz-market-meal-kit-05-15-19-14854": {
+   "file": "tfm/dishes/tfm-blitz-market-meal-kit-05-15-19-14854.jpg",
+   "category": "dishes",
+   "source": "BLITZ_MARKET_MEAL_KIT_05_15_19_14854.jpg",
+   "w": 1400,
+   "h": 788,
+   "aspect": 1.78,
+   "cutout": false,
+   "keywords": "blitz market meal kit"
+  },
+  "tfm-blueberry-bbq-sauce": {
+   "file": "tfm/produce-floral/tfm-blueberry-bbq-sauce.jpg",
+   "category": "produce-floral",
+   "source": "blueberry-bbq-sauce.jpg",
+   "w": 1400,
+   "h": 788,
+   "aspect": 1.78,
+   "cutout": false,
+   "keywords": "blueberry bbq sauce"
+  },
+  "tfm-breakfast-9093-rfr": {
+   "file": "tfm/dishes/tfm-breakfast-9093-rfr.jpg",
+   "category": "dishes",
+   "source": "Breakfast_9093_rfr.jpg",
+   "w": 1400,
+   "h": 788,
+   "aspect": 1.78,
+   "cutout": false,
+   "keywords": "breakfast rfr"
+  },
+  "tfm-breakfast-9093-rfr-2": {
+   "file": "tfm/dishes/tfm-breakfast-9093-rfr-2.jpg",
+   "category": "dishes",
+   "source": "Breakfast_9093_rfr_2.jpg",
+   "w": 1400,
+   "h": 788,
+   "aspect": 1.78,
+   "cutout": false,
+   "keywords": "breakfast rfr"
+  },
+  "tfm-bulk-dept": {
+   "file": "tfm/stores/tfm-bulk-dept.jpg",
+   "category": "stores",
+   "source": "bulk-dept.png",
+   "w": 1400,
+   "h": 788,
+   "aspect": 1.78,
+   "cutout": false,
+   "keywords": "bulk dept"
+  },
+  "tfm-bulk-grinders": {
+   "file": "tfm/product/tfm-bulk-grinders.jpg",
+   "category": "product",
+   "source": "bulk-grinders.png",
+   "w": 1400,
+   "h": 788,
+   "aspect": 1.78,
+   "cutout": false,
+   "keywords": "bulk grinders"
+  },
+  "tfm-burger-building": {
+   "file": "tfm/stores/tfm-burger-building.jpg",
+   "category": "stores",
+   "source": "Burger-building.jpg",
+   "w": 1400,
+   "h": 788,
+   "aspect": 1.78,
+   "cutout": false,
+   "keywords": "burger building"
+  },
+  "tfm-burger-building-2": {
+   "file": "tfm/stores/tfm-burger-building-2.jpg",
+   "category": "stores",
+   "source": "Burger-building_2.jpg",
+   "w": 1400,
+   "h": 788,
+   "aspect": 1.78,
+   "cutout": false,
+   "keywords": "burger building"
+  },
+  "tfm-burgerhero": {
+   "file": "tfm/meat-seafood/tfm-burgerhero.jpg",
+   "category": "meat-seafood",
+   "source": "BurgerHero.jpg",
+   "w": 1400,
+   "h": 788,
+   "aspect": 1.78,
+   "cutout": false,
+   "keywords": "burgerhero"
+  },
+  "tfm-cakes-08-07-1917924": {
+   "file": "tfm/bakery-deli-sweets/tfm-cakes-08-07-1917924.jpg",
+   "category": "bakery-deli-sweets",
+   "source": "CAKES_08_07_1917924.jpg",
+   "w": 1400,
+   "h": 788,
+   "aspect": 1.78,
+   "cutout": false,
+   "keywords": "cakes"
+  },
+  "tfm-candy": {
+   "file": "tfm/bakery-deli-sweets/tfm-candy.jpg",
+   "category": "bakery-deli-sweets",
+   "source": "candy.png",
+   "w": 1400,
+   "h": 788,
+   "aspect": 1.78,
+   "cutout": false,
+   "keywords": "candy"
+  },
+  "tfm-carla-hall": {
+   "file": "tfm/people/tfm-carla-hall.jpg",
+   "category": "people",
+   "source": "carla-hall.jpg",
+   "w": 1400,
+   "h": 788,
+   "aspect": 1.78,
+   "cutout": false,
+   "keywords": "carla hall"
+  },
+  "tfm-carla-hall-end-alz-dinner-donation-delicious": {
+   "file": "tfm/people/tfm-carla-hall-end-alz-dinner-donation-delicious.jpg",
+   "category": "people",
+   "source": "Carla_Hall_End_ALZ_Dinner_Donation_Delicious.png",
+   "w": 1400,
+   "h": 788,
+   "aspect": 1.78,
+   "cutout": false,
+   "keywords": "carla hall end alz dinner donation delicious"
+  },
+  "tfm-carne-asada": {
+   "file": "tfm/meat-seafood/tfm-carne-asada.jpg",
+   "category": "meat-seafood",
+   "source": "Carne_Asada.jpg",
+   "w": 1400,
+   "h": 788,
+   "aspect": 1.78,
+   "cutout": false,
+   "keywords": "carne asada"
+  },
+  "tfm-carolina-reaper-burger-05-11-2312963-3": {
+   "file": "tfm/meat-seafood/tfm-carolina-reaper-burger-05-11-2312963-3.jpg",
+   "category": "meat-seafood",
+   "source": "CAROLINA_REAPER_BURGER_05_11_2312963-_3_.jpg",
+   "w": 1400,
+   "h": 788,
+   "aspect": 1.78,
+   "cutout": false,
+   "keywords": "carolina reaper burger"
+  },
+  "tfm-cherry-compote": {
+   "file": "tfm/dishes/tfm-cherry-compote.jpg",
+   "category": "dishes",
+   "source": "Cherry-Compote.jpg",
+   "w": 1400,
+   "h": 788,
+   "aspect": 1.78,
+   "cutout": false,
+   "keywords": "cherry compote"
+  },
+  "tfm-chicken-cherry-compote": {
+   "file": "tfm/meat-seafood/tfm-chicken-cherry-compote.jpg",
+   "category": "meat-seafood",
+   "source": "Chicken-Cherry-Compote.jpg",
+   "w": 1400,
+   "h": 788,
+   "aspect": 1.78,
+   "cutout": false,
+   "keywords": "chicken cherry compote"
+  },
+  "tfm-chicken-cherry-darker": {
+   "file": "tfm/meat-seafood/tfm-chicken-cherry-darker.jpg",
+   "category": "meat-seafood",
+   "source": "chicken-cherry-darker.jpg",
+   "w": 1400,
+   "h": 788,
+   "aspect": 1.78,
+   "cutout": false,
+   "keywords": "chicken cherry darker"
+  },
+  "tfm-chicken-dinner-to-go": {
+   "file": "tfm/meat-seafood/tfm-chicken-dinner-to-go.jpg",
+   "category": "meat-seafood",
+   "source": "chicken-dinner-to-go.jpg",
+   "w": 1400,
+   "h": 788,
+   "aspect": 1.78,
+   "cutout": false,
+   "keywords": "chicken dinner"
+  },
+  "tfm-chuck-and-chicken-on-the-grill": {
+   "file": "tfm/meat-seafood/tfm-chuck-and-chicken-on-the-grill.jpg",
+   "category": "meat-seafood",
+   "source": "chuck-and-chicken-on-the-grill.jpg",
+   "w": 1400,
+   "h": 788,
+   "aspect": 1.78,
+   "cutout": false,
+   "keywords": "chuck and chicken the grill"
+  },
+  "tfm-cofee-cup": {
+   "file": "tfm/drinks/tfm-cofee-cup.jpg",
+   "category": "drinks",
+   "source": "cofee_cup.jpg",
+   "w": 1400,
+   "h": 788,
+   "aspect": 1.78,
+   "cutout": false,
+   "keywords": "cofee cup"
+  },
+  "tfm-coffe-hero-update-1": {
+   "file": "tfm/drinks/tfm-coffe-hero-update-1.jpg",
+   "category": "drinks",
+   "source": "coffe-hero-update__1_.jpg",
+   "w": 1400,
+   "h": 788,
+   "aspect": 1.78,
+   "cutout": false,
+   "keywords": "coffe hero update"
+  },
+  "tfm-coffee-hero-option": {
+   "file": "tfm/drinks/tfm-coffee-hero-option.jpg",
+   "category": "drinks",
+   "source": "coffee-hero-option.jpg",
+   "w": 1400,
+   "h": 788,
+   "aspect": 1.78,
+   "cutout": false,
+   "keywords": "coffee hero option"
+  },
+  "tfm-coffee": {
+   "file": "tfm/drinks/tfm-coffee.jpg",
+   "category": "drinks",
+   "source": "coffee.png",
+   "w": 1400,
+   "h": 788,
+   "aspect": 1.78,
+   "cutout": false,
+   "keywords": "coffee"
+  },
+  "tfm-community-involvement": {
+   "file": "tfm/people/tfm-community-involvement.jpg",
+   "category": "people",
+   "source": "Community_Involvement.jpg",
+   "w": 1400,
+   "h": 788,
+   "aspect": 1.78,
+   "cutout": false,
+   "keywords": "community involvement"
+  },
+  "tfm-corporate-responsibility-responsible-sourcing-1": {
+   "file": "tfm/produce-floral/tfm-corporate-responsibility-responsible-sourcing-1.jpg",
+   "category": "produce-floral",
+   "source": "Corporate_Responsibility-Responsible_Sourcing-1.png",
+   "w": 1400,
+   "h": 788,
+   "aspect": 1.78,
+   "cutout": false,
+   "keywords": "corporate responsibility responsible sourcing"
+  },
+  "tfm-creole-chicken-drumsticks-ready-to-grill-hero": {
+   "file": "tfm/meat-seafood/tfm-creole-chicken-drumsticks-ready-to-grill-hero.jpg",
+   "category": "meat-seafood",
+   "source": "Creole-Chicken-Drumsticks-ready-to-grill-hero.jpg",
+   "w": 1400,
+   "h": 788,
+   "aspect": 1.78,
+   "cutout": false,
+   "keywords": "creole chicken drumsticks ready grill hero"
+  },
+  "tfm-crispy-chicken-sandwich": {
+   "file": "tfm/meat-seafood/tfm-crispy-chicken-sandwich.jpg",
+   "category": "meat-seafood",
+   "source": "crispy-chicken-sandwich.jpg",
+   "w": 1400,
+   "h": 788,
+   "aspect": 1.78,
+   "cutout": false,
+   "keywords": "crispy chicken sandwich"
+  },
+  "tfm-custom-gift-basket": {
+   "file": "tfm/product/tfm-custom-gift-basket.jpg",
+   "category": "product",
+   "source": "custom_gift-basket.jpg",
+   "w": 1400,
+   "h": 788,
+   "aspect": 1.78,
+   "cutout": false,
+   "keywords": "custom gift basket"
+  },
+  "tfm-cut-fruit": {
+   "file": "tfm/produce-floral/tfm-cut-fruit.jpg",
+   "category": "produce-floral",
+   "source": "cut-fruit.png",
+   "w": 1400,
+   "h": 788,
+   "aspect": 1.78,
+   "cutout": false,
+   "keywords": "cut fruit"
+  },
+  "tfm-darnkened-gr-banner": {
+   "file": "tfm/dishes/tfm-darnkened-gr-banner.jpg",
+   "category": "dishes",
+   "source": "Darnkened_GR_banner.png",
+   "w": 1400,
+   "h": 788,
+   "aspect": 1.78,
+   "cutout": false,
+   "keywords": "darnkened banner"
+  },
+  "tfm-deli-cranberry-salad-0248": {
+   "file": "tfm/produce-floral/tfm-deli-cranberry-salad-0248.jpg",
+   "category": "produce-floral",
+   "source": "Deli---Cranberry-Salad-0248.jpg",
+   "w": 1400,
+   "h": 788,
+   "aspect": 1.78,
+   "cutout": false,
+   "keywords": "deli cranberry salad"
+  },
+  "tfm-deli-buffalo-and-teriyaki-wings": {
+   "file": "tfm/meat-seafood/tfm-deli-buffalo-and-teriyaki-wings.jpg",
+   "category": "meat-seafood",
+   "source": "Deli-Buffalo-and-Teriyaki-Wings.jpg",
+   "w": 1400,
+   "h": 788,
+   "aspect": 1.78,
+   "cutout": false,
+   "keywords": "deli buffalo and teriyaki wings"
+  },
+  "tfm-deli-dept": {
+   "file": "tfm/stores/tfm-deli-dept.jpg",
+   "category": "stores",
+   "source": "deli-dept.png",
+   "w": 1400,
+   "h": 788,
+   "aspect": 1.78,
+   "cutout": false,
+   "keywords": "deli dept"
+  },
+  "tfm-deli-meat-cheese": {
+   "file": "tfm/meat-seafood/tfm-deli-meat-cheese.jpg",
+   "category": "meat-seafood",
+   "source": "deli-meat-cheese.png",
+   "w": 1400,
+   "h": 788,
+   "aspect": 1.78,
+   "cutout": false,
+   "keywords": "deli meat cheese"
+  },
+  "tfm-deli-soups": {
+   "file": "tfm/bakery-deli-sweets/tfm-deli-soups.jpg",
+   "category": "bakery-deli-sweets",
+   "source": "deli-soups.png",
+   "w": 1400,
+   "h": 788,
+   "aspect": 1.78,
+   "cutout": false,
+   "keywords": "deli soups"
+  },
+  "tfm-dept-produce-opt": {
+   "file": "tfm/stores/tfm-dept-produce-opt.jpg",
+   "category": "stores",
+   "source": "Dept-_produce_opt.jpg",
+   "w": 1400,
+   "h": 350,
+   "aspect": 4.0,
+   "cutout": false,
+   "keywords": "dept produce opt"
+  },
+  "tfm-dept-bulk": {
+   "file": "tfm/stores/tfm-dept-bulk.jpg",
+   "category": "stores",
+   "source": "Dept_Bulk.jpg",
+   "w": 1400,
+   "h": 509,
+   "aspect": 2.75,
+   "cutout": false,
+   "keywords": "dept bulk"
+  },
+  "tfm-dept-cheese": {
+   "file": "tfm/stores/tfm-dept-cheese.jpg",
+   "category": "stores",
+   "source": "Dept_Cheese.jpg",
+   "w": 1400,
+   "h": 791,
+   "aspect": 1.77,
+   "cutout": false,
+   "keywords": "dept cheese"
+  },
+  "tfm-dept-coffee": {
+   "file": "tfm/stores/tfm-dept-coffee.jpg",
+   "category": "stores",
+   "source": "Dept_Coffee.jpg",
+   "w": 1400,
+   "h": 788,
+   "aspect": 1.78,
+   "cutout": false,
+   "keywords": "dept coffee"
+  },
+  "tfm-dept-wine": {
+   "file": "tfm/stores/tfm-dept-wine.jpg",
+   "category": "stores",
+   "source": "Dept_Wine.png",
+   "w": 1400,
+   "h": 743,
+   "aspect": 1.88,
+   "cutout": false,
+   "keywords": "dept wine"
+  },
+  "tfm-depts-grocery-and-dairy-opt": {
+   "file": "tfm/stores/tfm-depts-grocery-and-dairy-opt.jpg",
+   "category": "stores",
+   "source": "Depts_-Grocery_and_Dairy-opt.jpg",
+   "w": 1400,
+   "h": 408,
+   "aspect": 3.43,
+   "cutout": false,
+   "keywords": "depts grocery and dairy opt"
+  },
+  "tfm-depts-candy-opt": {
+   "file": "tfm/stores/tfm-depts-candy-opt.jpg",
+   "category": "stores",
+   "source": "Depts_Candy_opt.jpg",
+   "w": 1400,
+   "h": 474,
+   "aspect": 2.95,
+   "cutout": false,
+   "keywords": "depts candy opt"
+  },
+  "tfm-dry-rub": {
+   "file": "tfm/meat-seafood/tfm-dry-rub.jpg",
+   "category": "meat-seafood",
+   "source": "dry-rub.jpg",
+   "w": 1400,
+   "h": 788,
+   "aspect": 1.78,
+   "cutout": false,
+   "keywords": "dry rub"
+  },
+  "tfm-e-commerce-site-app-1600x900": {
+   "file": "tfm/digital/tfm-e-commerce-site-app-1600x900.jpg",
+   "category": "digital",
+   "source": "e-commerce-site-app-1600x900.jpg",
+   "w": 1400,
+   "h": 788,
+   "aspect": 1.78,
+   "cutout": false,
+   "keywords": "commerce site app"
+  },
+  "tfm-easy-ez-grill-shrimp": {
+   "file": "tfm/meat-seafood/tfm-easy-ez-grill-shrimp.jpg",
+   "category": "meat-seafood",
+   "source": "EASY-EZ-GRILL-SHRIMP.jpg",
+   "w": 1400,
+   "h": 788,
+   "aspect": 1.78,
+   "cutout": false,
+   "keywords": "easy grill shrimp"
+  },
+  "tfm-eeuu-01": {
+   "file": "tfm/stores/tfm-eeuu-01.jpg",
+   "category": "stores",
+   "source": "EEUU_01.jpeg",
+   "w": 1400,
+   "h": 1050,
+   "aspect": 1.33,
+   "cutout": false,
+   "keywords": "eeuu"
+  },
+  "tfm-eeuu-02": {
+   "file": "tfm/stores/tfm-eeuu-02.jpg",
+   "category": "stores",
+   "source": "EEUU_02.jpeg",
+   "w": 1400,
+   "h": 934,
+   "aspect": 1.5,
+   "cutout": false,
+   "keywords": "eeuu"
+  },
+  "tfm-eeuu-03": {
+   "file": "tfm/stores/tfm-eeuu-03.jpg",
+   "category": "stores",
+   "source": "EEUU_03.jpeg",
+   "w": 1400,
+   "h": 934,
+   "aspect": 1.5,
+   "cutout": false,
+   "keywords": "eeuu"
+  },
+  "tfm-eeuu-04": {
+   "file": "tfm/stores/tfm-eeuu-04.jpg",
+   "category": "stores",
+   "source": "EEUU_04.jpeg",
+   "w": 1179,
+   "h": 786,
+   "aspect": 1.5,
+   "cutout": false,
+   "keywords": "eeuu"
+  },
+  "tfm-eeuu-05": {
+   "file": "tfm/stores/tfm-eeuu-05.jpg",
+   "category": "stores",
+   "source": "EEUU_05.jpeg",
+   "w": 1179,
+   "h": 786,
+   "aspect": 1.5,
+   "cutout": false,
+   "keywords": "eeuu"
+  },
+  "tfm-eeuu-06": {
+   "file": "tfm/stores/tfm-eeuu-06.jpg",
+   "category": "stores",
+   "source": "EEUU_06.jpeg",
+   "w": 1179,
+   "h": 786,
+   "aspect": 1.5,
+   "cutout": false,
+   "keywords": "eeuu"
+  },
+  "tfm-eeuu-07": {
+   "file": "tfm/product/tfm-eeuu-07.jpg",
+   "category": "product",
+   "source": "EEUU_07.png",
+   "w": 1400,
+   "h": 788,
+   "aspect": 1.78,
+   "cutout": false,
+   "keywords": "eeuu"
+  },
+  "tfm-eeuu-08": {
+   "file": "tfm/product/tfm-eeuu-08.jpg",
+   "category": "product",
+   "source": "EEUU_08.jpg",
+   "w": 1400,
+   "h": 933,
+   "aspect": 1.5,
+   "cutout": false,
+   "keywords": "eeuu"
+  },
+  "tfm-eeuu-09": {
+   "file": "tfm/product/tfm-eeuu-09.jpg",
+   "category": "product",
+   "source": "EEUU_09.jpeg",
+   "w": 1400,
+   "h": 788,
+   "aspect": 1.78,
+   "cutout": false,
+   "keywords": "eeuu"
+  },
+  "tfm-eeuu-10": {
+   "file": "tfm/product/tfm-eeuu-10.jpg",
+   "category": "product",
+   "source": "EEUU_10.jpeg",
+   "w": 480,
+   "h": 270,
+   "aspect": 1.78,
+   "cutout": false,
+   "keywords": "eeuu"
+  },
+  "tfm-eggs": {
+   "file": "tfm/dishes/tfm-eggs.jpg",
+   "category": "dishes",
+   "source": "Eggs-iStock-695954982.jpg",
+   "w": 1400,
+   "h": 788,
+   "aspect": 1.78,
+   "cutout": false,
+   "keywords": "eggs"
+  },
+  "tfm-employment-opportunities": {
+   "file": "tfm/people/tfm-employment-opportunities.jpg",
+   "category": "people",
+   "source": "employment_opportunities.jpg",
+   "w": 1400,
+   "h": 788,
+   "aspect": 1.78,
+   "cutout": false,
+   "keywords": "employment opportunities"
+  },
+  "tfm-excellence-value": {
+   "file": "tfm/people/tfm-excellence-value.jpg",
+   "category": "people",
+   "source": "excellence-value.jpg",
+   "w": 1400,
+   "h": 788,
+   "aspect": 1.78,
+   "cutout": false,
+   "keywords": "excellence value"
+  },
+  "tfm-exterior-store": {
+   "file": "tfm/stores/tfm-exterior-store.jpg",
+   "category": "stores",
+   "source": "exterior-store.png",
+   "w": 1400,
+   "h": 788,
+   "aspect": 1.78,
+   "cutout": false,
+   "keywords": "exterior store"
+  },
+  "tfm-filet-mignon": {
+   "file": "tfm/meat-seafood/tfm-filet-mignon.jpg",
+   "category": "meat-seafood",
+   "source": "Filet-Mignon-iStock-502490108.jpg",
+   "w": 1400,
+   "h": 788,
+   "aspect": 1.78,
+   "cutout": false,
+   "keywords": "filet mignon"
+  },
+  "tfm-filet-mignon-raw-tfm1140": {
+   "file": "tfm/meat-seafood/tfm-filet-mignon-raw-tfm1140.jpg",
+   "category": "meat-seafood",
+   "source": "Filet-Mignon-Raw-TFM1140.jpg",
+   "w": 1400,
+   "h": 788,
+   "aspect": 1.78,
+   "cutout": false,
+   "keywords": "filet mignon raw tfm"
+  },
+  "tfm-floral-dept": {
+   "file": "tfm/stores/tfm-floral-dept.jpg",
+   "category": "stores",
+   "source": "floral-dept.png",
+   "w": 1400,
+   "h": 788,
+   "aspect": 1.78,
+   "cutout": false,
+   "keywords": "floral dept"
+  },
+  "tfm-floral": {
+   "file": "tfm/cover/tfm-floral.jpg",
+   "category": "cover",
+   "source": "curated",
+   "w": 1400,
+   "h": 788,
+   "aspect": 1.78,
+   "cutout": false,
+   "keywords": "floral"
+  },
+  "tfm-fresh-ideas-overlay-hero": {
+   "file": "tfm/dishes/tfm-fresh-ideas-overlay-hero.jpg",
+   "category": "dishes",
+   "source": "fresh-ideas-overlay-hero.png",
+   "w": 1400,
+   "h": 788,
+   "aspect": 1.78,
+   "cutout": false,
+   "keywords": "fresh ideas overlay hero"
+  },
+  "tfm-fresh-market-10-24-175132-darker": {
+   "file": "tfm/dishes/tfm-fresh-market-10-24-175132-darker.jpg",
+   "category": "dishes",
+   "source": "Fresh_Market_10_24_175132-Darker.jpg",
+   "w": 1400,
+   "h": 788,
+   "aspect": 1.78,
+   "cutout": false,
+   "keywords": "fresh market darker"
+  },
+  "tfm-frozen-apps": {
+   "file": "tfm/dishes/tfm-frozen-apps.jpg",
+   "category": "dishes",
+   "source": "frozen-apps.jpg",
+   "w": 1400,
+   "h": 788,
+   "aspect": 1.78,
+   "cutout": false,
+   "keywords": "frozen apps"
+  },
+  "tfm-frozen-foods": {
+   "file": "tfm/stores/tfm-frozen-foods.jpg",
+   "category": "stores",
+   "source": "frozen-foods.png",
+   "w": 1400,
+   "h": 788,
+   "aspect": 1.78,
+   "cutout": false,
+   "keywords": "frozen foods"
+  },
+  "tfm-get-discovered": {
+   "file": "tfm/brand-misc/tfm-get-discovered.jpg",
+   "category": "brand-misc",
+   "source": "get-discovered.jpg",
+   "w": 1400,
+   "h": 788,
+   "aspect": 1.78,
+   "cutout": false,
+   "keywords": "get discovered"
+  },
+  "tfm-grand-opening-exterior": {
+   "file": "tfm/stores/tfm-grand-opening-exterior.jpg",
+   "category": "stores",
+   "source": "grand-opening-exterior.png",
+   "w": 1400,
+   "h": 788,
+   "aspect": 1.78,
+   "cutout": false,
+   "keywords": "grand opening exterior"
+  },
+  "tfm-grilled-avocado": {
+   "file": "tfm/produce-floral/tfm-grilled-avocado.jpg",
+   "category": "produce-floral",
+   "source": "grilled-avocado.jpg",
+   "w": 1400,
+   "h": 788,
+   "aspect": 1.78,
+   "cutout": false,
+   "keywords": "grilled avocado"
+  },
+  "tfm-grilled-peach-and-burrata-salad": {
+   "file": "tfm/produce-floral/tfm-grilled-peach-and-burrata-salad.jpg",
+   "category": "produce-floral",
+   "source": "Grilled-Peach-and-Burrata-Salad.jpg",
+   "w": 1400,
+   "h": 788,
+   "aspect": 1.78,
+   "cutout": false,
+   "keywords": "grilled peach and burrata salad"
+  },
+  "tfm-grilled-peach-and-corn-salsa2": {
+   "file": "tfm/produce-floral/tfm-grilled-peach-and-corn-salsa2.jpg",
+   "category": "produce-floral",
+   "source": "Grilled-peach-and-corn-salsa2.jpg",
+   "w": 1400,
+   "h": 788,
+   "aspect": 1.78,
+   "cutout": false,
+   "keywords": "grilled peach and corn salsa"
+  },
+  "tfm-grilled-romaine": {
+   "file": "tfm/produce-floral/tfm-grilled-romaine.jpg",
+   "category": "produce-floral",
+   "source": "Grilled-romaine.jpg",
+   "w": 1400,
+   "h": 788,
+   "aspect": 1.78,
+   "cutout": false,
+   "keywords": "grilled romaine"
+  },
+  "tfm-grilled-vidalia-onions": {
+   "file": "tfm/produce-floral/tfm-grilled-vidalia-onions.jpg",
+   "category": "produce-floral",
+   "source": "Grilled-Vidalia-Onions.jpg",
+   "w": 1400,
+   "h": 788,
+   "aspect": 1.78,
+   "cutout": false,
+   "keywords": "grilled vidalia onions"
+  },
+  "tfm-grilled-lamb-loin-salad-recipe": {
+   "file": "tfm/meat-seafood/tfm-grilled-lamb-loin-salad-recipe.jpg",
+   "category": "meat-seafood",
+   "source": "Grilled_Lamb_Loin_Salad_Recipe.png",
+   "w": 1400,
+   "h": 788,
+   "aspect": 1.78,
+   "cutout": false,
+   "keywords": "grilled lamb loin salad recipe"
+  },
+  "tfm-grilled-naan-pizza-05-01-1914076": {
+   "file": "tfm/dishes/tfm-grilled-naan-pizza-05-01-1914076.jpg",
+   "category": "dishes",
+   "source": "GRILLED_NAAN_PIZZA_05_01_1914076.jpg",
+   "w": 1400,
+   "h": 788,
+   "aspect": 1.78,
+   "cutout": false,
+   "keywords": "grilled naan pizza"
+  },
+  "tfm-grocery-drinks": {
+   "file": "tfm/drinks/tfm-grocery-drinks.jpg",
+   "category": "drinks",
+   "source": "grocery-drinks.png",
+   "w": 1400,
+   "h": 788,
+   "aspect": 1.78,
+   "cutout": false,
+   "keywords": "grocery drinks"
+  },
+  "tfm-grocery": {
+   "file": "tfm/stores/tfm-grocery.jpg",
+   "category": "stores",
+   "source": "grocery.png",
+   "w": 1400,
+   "h": 788,
+   "aspect": 1.78,
+   "cutout": false,
+   "keywords": "grocery"
+  },
+  "tfm-guacamole-case": {
+   "file": "tfm/product/tfm-guacamole-case.jpg",
+   "category": "product",
+   "source": "guacamole-case.png",
+   "w": 1400,
+   "h": 788,
+   "aspect": 1.78,
+   "cutout": false,
+   "keywords": "guacamole case"
+  },
+  "tfm-halloumi-watermellon-skewers-05-01-2027254-1": {
+   "file": "tfm/produce-floral/tfm-halloumi-watermellon-skewers-05-01-2027254-1.jpg",
+   "category": "produce-floral",
+   "source": "HALLOUMI_WATERMELLON_SKEWERS_05_01_2027254_1_.jpg",
+   "w": 1400,
+   "h": 788,
+   "aspect": 1.78,
+   "cutout": false,
+   "keywords": "halloumi watermellon skewers"
+  },
+  "tfm-hatch-chile-sliders": {
+   "file": "tfm/dishes/tfm-hatch-chile-sliders.jpg",
+   "category": "dishes",
+   "source": "hatch-chile-sliders.jpg",
+   "w": 1400,
+   "h": 788,
+   "aspect": 1.78,
+   "cutout": false,
+   "keywords": "hatch chile sliders"
+  },
+  "tfm-hospitality-value": {
+   "file": "tfm/people/tfm-hospitality-value.jpg",
+   "category": "people",
+   "source": "hospitality-value.jpg",
+   "w": 1400,
+   "h": 788,
+   "aspect": 1.78,
+   "cutout": false,
+   "keywords": "hospitality value"
+  },
+  "tfm-img": {
+   "file": "tfm/produce-floral/tfm-img.jpg",
+   "category": "produce-floral",
+   "source": "iStock-601030438.jpg",
+   "w": 1400,
+   "h": 788,
+   "aspect": 1.78,
+   "cutout": false,
+   "keywords": "img"
+  },
+  "tfm-jacobsen-salt-co-sea-salt-02-16-246699-1": {
+   "file": "tfm/product/tfm-jacobsen-salt-co-sea-salt-02-16-246699-1.jpg",
+   "category": "product",
+   "source": "JACOBSEN_SALT_CO_SEA_SALT_02_16_246699__1_.jpg",
+   "w": 1400,
+   "h": 788,
+   "aspect": 1.78,
+   "cutout": false,
+   "keywords": "jacobsen salt sea salt"
+  },
+  "tfm-job-050270-tfm12225": {
+   "file": "tfm/people/tfm-job-050270-tfm12225.jpg",
+   "category": "people",
+   "source": "Job_050270_TFM12225.jpg",
+   "w": 1400,
+   "h": 788,
+   "aspect": 1.78,
+   "cutout": false,
+   "keywords": "job tfm"
+  },
+  "tfm-july-2025-livestream-moms-night-in-06-18-2527707": {
+   "file": "tfm/people/tfm-july-2025-livestream-moms-night-in-06-18-2527707.jpg",
+   "category": "people",
+   "source": "JULY_2025_LIVESTREAM_MOMS_NIGHT_IN_06_18_2527707.jpg",
+   "w": 1400,
+   "h": 788,
+   "aspect": 1.78,
+   "cutout": false,
+   "keywords": "july livestream moms night"
+  },
+  "tfm-july-2025-livestream-private-label-06-18-2527694-2": {
+   "file": "tfm/product/tfm-july-2025-livestream-private-label-06-18-2527694-2.jpg",
+   "category": "product",
+   "source": "JULY_2025_LIVESTREAM_PRIVATE_LABEL_06_18_2527694-2.jpg",
+   "w": 1400,
+   "h": 788,
+   "aspect": 1.78,
+   "cutout": false,
+   "keywords": "july livestream private label"
+  },
+  "tfm-kabobs-03-30-2215764-1600x900": {
+   "file": "tfm/meat-seafood/tfm-kabobs-03-30-2215764-1600x900.jpg",
+   "category": "meat-seafood",
+   "source": "KABOBS_03_30_2215764-1600x900.jpg",
+   "w": 1400,
+   "h": 788,
+   "aspect": 1.78,
+   "cutout": false,
+   "keywords": "kabobs"
+  },
+  "tfm-lbm2-opt": {
+   "file": "tfm/meat-seafood/tfm-lbm2-opt.jpg",
+   "category": "meat-seafood",
+   "source": "LBM2_opt.jpg",
+   "w": 1400,
+   "h": 708,
+   "aspect": 1.98,
+   "cutout": false,
+   "keywords": "lbm opt"
+  },
+  "tfm-lemon-orzo-salad": {
+   "file": "tfm/produce-floral/tfm-lemon-orzo-salad.jpg",
+   "category": "produce-floral",
+   "source": "Lemon-Orzo-Salad.jpg",
+   "w": 1400,
+   "h": 788,
+   "aspect": 1.78,
+   "cutout": false,
+   "keywords": "lemon orzo salad"
+  },
+  "tfm-mac-and-cheese": {
+   "file": "tfm/bakery-deli-sweets/tfm-mac-and-cheese.jpg",
+   "category": "bakery-deli-sweets",
+   "source": "mac-and-cheese.jpg",
+   "w": 1400,
+   "h": 788,
+   "aspect": 1.78,
+   "cutout": false,
+   "keywords": "mac and cheese"
+  },
+  "tfm-mccarthy-ingrid-8243": {
+   "file": "tfm/people/tfm-mccarthy-ingrid-8243.jpg",
+   "category": "people",
+   "source": "McCarthy_Ingrid-_8243.jpg",
+   "w": 1400,
+   "h": 788,
+   "aspect": 1.78,
+   "cutout": false,
+   "keywords": "mccarthy ingrid"
+  },
+  "tfm-meat-dept": {
+   "file": "tfm/stores/tfm-meat-dept.jpg",
+   "category": "stores",
+   "source": "meat-dept.png",
+   "w": 1400,
+   "h": 788,
+   "aspect": 1.78,
+   "cutout": false,
+   "keywords": "meat dept"
+  },
+  "tfm-meat-opt": {
+   "file": "tfm/meat-seafood/tfm-meat-opt.jpg",
+   "category": "meat-seafood",
+   "source": "meat_opt.jpg",
+   "w": 1400,
+   "h": 568,
+   "aspect": 2.46,
+   "cutout": false,
+   "keywords": "meat opt"
+  },
+  "tfm-mexican-street-corn-05-01-2027186-1": {
+   "file": "tfm/produce-floral/tfm-mexican-street-corn-05-01-2027186-1.jpg",
+   "category": "produce-floral",
+   "source": "MEXICAN_STREET_CORN_05_01_2027186_1_.jpg",
+   "w": 1400,
+   "h": 788,
+   "aspect": 1.78,
+   "cutout": false,
+   "keywords": "mexican street corn"
+  },
+  "tfm-new-coffee-hero": {
+   "file": "tfm/drinks/tfm-new-coffee-hero.jpg",
+   "category": "drinks",
+   "source": "new-coffee-hero.jpg",
+   "w": 1400,
+   "h": 788,
+   "aspect": 1.78,
+   "cutout": false,
+   "keywords": "new coffee hero"
+  },
+  "tfm-new-york-strip-steak-tfm6929": {
+   "file": "tfm/meat-seafood/tfm-new-york-strip-steak-tfm6929.jpg",
+   "category": "meat-seafood",
+   "source": "New-York-Strip-Steak--TFM6929.jpg",
+   "w": 1400,
+   "h": 788,
+   "aspect": 1.78,
+   "cutout": false,
+   "keywords": "new york strip steak tfm"
+  },
+  "tfm-new-york-strip-steak-tfm6929-2": {
+   "file": "tfm/meat-seafood/tfm-new-york-strip-steak-tfm6929-2.jpg",
+   "category": "meat-seafood",
+   "source": "New-York-Strip-Steak--TFM6929_2.jpg",
+   "w": 1400,
+   "h": 788,
+   "aspect": 1.78,
+   "cutout": false,
+   "keywords": "new york strip steak tfm"
+  },
+  "tfm-newsweek-america-s-best-retailers-2025-logo": {
+   "file": "tfm/brand-misc/tfm-newsweek-america-s-best-retailers-2025-logo.jpg",
+   "category": "brand-misc",
+   "source": "Newsweek_America-s_Best_Retailers_2025_Logo.jpg",
+   "w": 1400,
+   "h": 515,
+   "aspect": 2.72,
+   "cutout": false,
+   "keywords": "newsweek america best retailers logo"
+  },
+  "tfm-ny-stip-cutting-on-the-floor": {
+   "file": "tfm/meat-seafood/tfm-ny-stip-cutting-on-the-floor.jpg",
+   "category": "meat-seafood",
+   "source": "ny-stip-cutting-on-the-floor.jpg",
+   "w": 1400,
+   "h": 788,
+   "aspect": 1.78,
+   "cutout": false,
+   "keywords": "stip cutting the floor"
+  },
+  "tfm-olive-bar": {
+   "file": "tfm/bakery-deli-sweets/tfm-olive-bar.jpg",
+   "category": "bakery-deli-sweets",
+   "source": "olive-bar.png",
+   "w": 1400,
+   "h": 788,
+   "aspect": 1.78,
+   "cutout": false,
+   "keywords": "olive bar"
+  },
+  "tfm-organic-fruits-and-vegetables-309-1": {
+   "file": "tfm/produce-floral/tfm-organic-fruits-and-vegetables-309-1.jpg",
+   "category": "produce-floral",
+   "source": "Organic-Fruits-and-Vegetables-309__1_.jpg",
+   "w": 1400,
+   "h": 788,
+   "aspect": 1.78,
+   "cutout": false,
+   "keywords": "organic fruits and vegetables"
+  },
+  "tfm-parm-regg": {
+   "file": "tfm/bakery-deli-sweets/tfm-parm-regg.jpg",
+   "category": "bakery-deli-sweets",
+   "source": "parm-regg.png",
+   "w": 1400,
+   "h": 788,
+   "aspect": 1.78,
+   "cutout": false,
+   "keywords": "parm regg"
+  },
+  "tfm-passion-value": {
+   "file": "tfm/people/tfm-passion-value.jpg",
+   "category": "people",
+   "source": "passion-value.jpg",
+   "w": 1400,
+   "h": 788,
+   "aspect": 1.78,
+   "cutout": false,
+   "keywords": "passion value"
+  },
+  "tfm-peach-prosciutto-burrata-salad-tfm0064": {
+   "file": "tfm/produce-floral/tfm-peach-prosciutto-burrata-salad-tfm0064.jpg",
+   "category": "produce-floral",
+   "source": "Peach-Prosciutto-Burrata-Salad-TFM0064.jpg",
+   "w": 1400,
+   "h": 788,
+   "aspect": 1.78,
+   "cutout": false,
+   "keywords": "peach prosciutto burrata salad tfm"
+  },
+  "tfm-pepperoni-hot-and-fresh-pizza-04-12-2410461-1": {
+   "file": "tfm/dishes/tfm-pepperoni-hot-and-fresh-pizza-04-12-2410461-1.jpg",
+   "category": "dishes",
+   "source": "PEPPERONI_HOT_AND_FRESH_PIZZA_04_12_2410461__1_.jpg",
+   "w": 1400,
+   "h": 788,
+   "aspect": 1.78,
+   "cutout": false,
+   "keywords": "pepperoni hot and fresh pizza"
+  },
+  "tfm-pepperoni-hot-and-fresh-pizza-04-12-2410468-1": {
+   "file": "tfm/dishes/tfm-pepperoni-hot-and-fresh-pizza-04-12-2410468-1.jpg",
+   "category": "dishes",
+   "source": "PEPPERONI_HOT_AND_FRESH_PIZZA_04_12_2410468__1_.jpg",
+   "w": 1400,
+   "h": 788,
+   "aspect": 1.78,
+   "cutout": false,
+   "keywords": "pepperoni hot and fresh pizza"
+  },
+  "tfm-pepperoni-hot-and-fresh-pizza-04-12-2410500-1": {
+   "file": "tfm/dishes/tfm-pepperoni-hot-and-fresh-pizza-04-12-2410500-1.jpg",
+   "category": "dishes",
+   "source": "PEPPERONI_HOT_AND_FRESH_PIZZA_04_12_2410500__1_.jpg",
+   "w": 1400,
+   "h": 788,
+   "aspect": 1.78,
+   "cutout": false,
+   "keywords": "pepperoni hot and fresh pizza"
+  },
+  "tfm-pepperoni-hot-and-fresh-pizza-04-12-2410725-1": {
+   "file": "tfm/dishes/tfm-pepperoni-hot-and-fresh-pizza-04-12-2410725-1.jpg",
+   "category": "dishes",
+   "source": "PEPPERONI_HOT_AND_FRESH_PIZZA_04_12_2410725__1_.jpg",
+   "w": 1400,
+   "h": 788,
+   "aspect": 1.78,
+   "cutout": false,
+   "keywords": "pepperoni hot and fresh pizza"
+  },
+  "tfm-pepperoni-hot-and-fresh-pizza-04-12-2410843-1": {
+   "file": "tfm/dishes/tfm-pepperoni-hot-and-fresh-pizza-04-12-2410843-1.jpg",
+   "category": "dishes",
+   "source": "PEPPERONI_HOT_AND_FRESH_PIZZA_04_12_2410843__1_.jpg",
+   "w": 1400,
+   "h": 788,
+   "aspect": 1.78,
+   "cutout": false,
+   "keywords": "pepperoni hot and fresh pizza"
+  },
+  "tfm-pepperoni-hot-and-fresh-pizza-04-12-2410852-1": {
+   "file": "tfm/dishes/tfm-pepperoni-hot-and-fresh-pizza-04-12-2410852-1.jpg",
+   "category": "dishes",
+   "source": "PEPPERONI_HOT_AND_FRESH_PIZZA_04_12_2410852__1_.jpg",
+   "w": 1400,
+   "h": 788,
+   "aspect": 1.78,
+   "cutout": false,
+   "keywords": "pepperoni hot and fresh pizza"
+  },
+  "tfm-phone-photo-crop-wlogo": {
+   "file": "tfm/digital/tfm-phone-photo-crop-wlogo.jpg",
+   "category": "digital",
+   "source": "Phone-Photo-crop-wlogo.jpg",
+   "w": 1400,
+   "h": 788,
+   "aspect": 1.78,
+   "cutout": false,
+   "keywords": "phone photo crop wlogo"
+  },
+  "tfm-pink-lady-cocktail": {
+   "file": "tfm/drinks/tfm-pink-lady-cocktail.jpg",
+   "category": "drinks",
+   "source": "pink-lady-cocktail.jpg",
+   "w": 1400,
+   "h": 788,
+   "aspect": 1.78,
+   "cutout": false,
+   "keywords": "pink lady cocktail"
+  },
+  "tfm-pizza-hero-darken": {
+   "file": "tfm/dishes/tfm-pizza-hero-darken.jpg",
+   "category": "dishes",
+   "source": "pizza-hero-darken.jpg",
+   "w": 1400,
+   "h": 788,
+   "aspect": 1.78,
+   "cutout": false,
+   "keywords": "pizza hero darken"
+  },
+  "tfm-pizza-with-overlay": {
+   "file": "tfm/dishes/tfm-pizza-with-overlay.jpg",
+   "category": "dishes",
+   "source": "pizza-with-overlay.jpg",
+   "w": 1400,
+   "h": 788,
+   "aspect": 1.78,
+   "cutout": false,
+   "keywords": "pizza with overlay"
+  },
+  "tfm-pizza-bundle-06-07-2413837-1": {
+   "file": "tfm/dishes/tfm-pizza-bundle-06-07-2413837-1.jpg",
+   "category": "dishes",
+   "source": "PIZZA_BUNDLE_06_07_2413837__1_.jpg",
+   "w": 1400,
+   "h": 788,
+   "aspect": 1.78,
+   "cutout": false,
+   "keywords": "pizza bundle"
+  },
+  "tfm-platters": {
+   "file": "tfm/dishes/tfm-platters.jpg",
+   "category": "dishes",
+   "source": "platters.png",
+   "w": 960,
+   "h": 540,
+   "aspect": 1.78,
+   "cutout": false,
+   "keywords": "platters"
+  },
+  "tfm-private-label": {
+   "file": "tfm/product/tfm-private-label.jpg",
+   "category": "product",
+   "source": "private_label.png",
+   "w": 1400,
+   "h": 788,
+   "aspect": 1.78,
+   "cutout": false,
+   "keywords": "private label"
+  },
+  "tfm-private-label-round-up-08-07-1917180-2": {
+   "file": "tfm/product/tfm-private-label-round-up-08-07-1917180-2.jpg",
+   "category": "product",
+   "source": "PRIVATE_LABEL_ROUND_UP_08_07_1917180_2.jpg",
+   "w": 1400,
+   "h": 788,
+   "aspect": 1.78,
+   "cutout": false,
+   "keywords": "private label round"
+  },
+  "tfm-produce-dept": {
+   "file": "tfm/stores/tfm-produce-dept.jpg",
+   "category": "stores",
+   "source": "produce-dept.png",
+   "w": 1400,
+   "h": 788,
+   "aspect": 1.78,
+   "cutout": false,
+   "keywords": "produce dept"
+  },
+  "tfm-product-recalls": {
+   "file": "tfm/produce-floral/tfm-product-recalls.jpg",
+   "category": "produce-floral",
+   "source": "product_recalls.jpg",
+   "w": 1400,
+   "h": 788,
+   "aspect": 1.78,
+   "cutout": false,
+   "keywords": "product recalls"
+  },
+  "tfm-raw-meat": {
+   "file": "tfm/meat-seafood/tfm-raw-meat.jpg",
+   "category": "meat-seafood",
+   "source": "raw-meat.jpg",
+   "w": 1400,
+   "h": 788,
+   "aspect": 1.78,
+   "cutout": false,
+   "keywords": "raw meat"
+  },
+  "tfm-recipes-opt": {
+   "file": "tfm/dishes/tfm-recipes-opt.jpg",
+   "category": "dishes",
+   "source": "recipes_opt.jpg",
+   "w": 1400,
+   "h": 788,
+   "aspect": 1.78,
+   "cutout": false,
+   "keywords": "recipes opt"
+  },
+  "tfm-registers": {
+   "file": "tfm/stores/tfm-registers.jpg",
+   "category": "stores",
+   "source": "registers.png",
+   "w": 1400,
+   "h": 788,
+   "aspect": 1.78,
+   "cutout": false,
+   "keywords": "registers"
+  },
+  "tfm-ribeye-with-coffee-rub": {
+   "file": "tfm/drinks/tfm-ribeye-with-coffee-rub.jpg",
+   "category": "drinks",
+   "source": "ribeye-with-coffee-rub.jpg",
+   "w": 1400,
+   "h": 788,
+   "aspect": 1.78,
+   "cutout": false,
+   "keywords": "ribeye with coffee rub"
+  },
+  "tfm-ribeye-and-veal-loin-chop-recipe-04-02-249664-edited-1": {
+   "file": "tfm/dishes/tfm-ribeye-and-veal-loin-chop-recipe-04-02-249664-edited-1.jpg",
+   "category": "dishes",
+   "source": "RIBEYE_AND_VEAL_LOIN_CHOP_RECIPE_04_02_249664_edited__1_.jpg",
+   "w": 1400,
+   "h": 788,
+   "aspect": 1.78,
+   "cutout": false,
+   "keywords": "ribeye and veal loin chop recipe edited"
+  },
+  "tfm-salmon-burger-sliders": {
+   "file": "tfm/meat-seafood/tfm-salmon-burger-sliders.jpg",
+   "category": "meat-seafood",
+   "source": "salmon-burger-sliders.jpg",
+   "w": 1400,
+   "h": 788,
+   "aspect": 1.78,
+   "cutout": false,
+   "keywords": "salmon burger sliders"
+  },
+  "tfm-schnitzel-lbm": {
+   "file": "tfm/dishes/tfm-schnitzel-lbm.jpg",
+   "category": "dishes",
+   "source": "schnitzel-lbm.jpg",
+   "w": 1400,
+   "h": 788,
+   "aspect": 1.78,
+   "cutout": false,
+   "keywords": "schnitzel lbm"
+  },
+  "tfm-seafood-dept": {
+   "file": "tfm/stores/tfm-seafood-dept.jpg",
+   "category": "stores",
+   "source": "seafood-dept.png",
+   "w": 1400,
+   "h": 788,
+   "aspect": 1.78,
+   "cutout": false,
+   "keywords": "seafood dept"
+  },
+  "tfm-seafood-skewer": {
+   "file": "tfm/meat-seafood/tfm-seafood-skewer.jpg",
+   "category": "meat-seafood",
+   "source": "seafood-skewer.jpg",
+   "w": 1400,
+   "h": 788,
+   "aspect": 1.78,
+   "cutout": false,
+   "keywords": "seafood skewer"
+  },
+  "tfm-seafood-opt": {
+   "file": "tfm/meat-seafood/tfm-seafood-opt.jpg",
+   "category": "meat-seafood",
+   "source": "seafood_opt.jpg",
+   "w": 1400,
+   "h": 459,
+   "aspect": 3.05,
+   "cutout": false,
+   "keywords": "seafood opt"
+  },
+  "tfm-skillet-jalapeno-dip": {
+   "file": "tfm/dishes/tfm-skillet-jalapeno-dip.jpg",
+   "category": "dishes",
+   "source": "skillet-jalapeno-dip.jpg",
+   "w": 1400,
+   "h": 788,
+   "aspect": 1.78,
+   "cutout": false,
+   "keywords": "skillet jalapeno dip"
+  },
+  "tfm-smokey-cheddar-mini-burgers-sliders-recipe": {
+   "file": "tfm/meat-seafood/tfm-smokey-cheddar-mini-burgers-sliders-recipe.jpg",
+   "category": "meat-seafood",
+   "source": "Smokey-Cheddar-Mini-Burgers-Sliders-Recipe.jpg",
+   "w": 1400,
+   "h": 788,
+   "aspect": 1.78,
+   "cutout": false,
+   "keywords": "smokey cheddar mini burgers sliders recipe"
+  },
+  "tfm-smoky-mozz": {
+   "file": "tfm/dishes/tfm-smoky-mozz.jpg",
+   "category": "dishes",
+   "source": "smoky-mozz.jpg",
+   "w": 1400,
+   "h": 788,
+   "aspect": 1.78,
+   "cutout": false,
+   "keywords": "smoky mozz"
+  },
+  "tfm-sparkling-paloma-cocktail-24599-1": {
+   "file": "tfm/drinks/tfm-sparkling-paloma-cocktail-24599-1.jpg",
+   "category": "drinks",
+   "source": "Sparkling_Paloma_Cocktail__24599__1_.jpg",
+   "w": 1400,
+   "h": 788,
+   "aspect": 1.78,
+   "cutout": false,
+   "keywords": "sparkling paloma cocktail"
+  },
+  "tfm-spicy-blackberry-sauce": {
+   "file": "tfm/produce-floral/tfm-spicy-blackberry-sauce.jpg",
+   "category": "produce-floral",
+   "source": "Spicy-Blackberry-Sauce.jpg",
+   "w": 1400,
+   "h": 788,
+   "aspect": 1.78,
+   "cutout": false,
+   "keywords": "spicy blackberry sauce"
+  },
+  "tfm-steakhero": {
+   "file": "tfm/meat-seafood/tfm-steakhero.jpg",
+   "category": "meat-seafood",
+   "source": "SteakHero.jpg",
+   "w": 1400,
+   "h": 788,
+   "aspect": 1.78,
+   "cutout": false,
+   "keywords": "steakhero"
+  },
+  "tfm-stonewall-kitchen-recipe-honey-bbq-ribs-04-23-1816755": {
+   "file": "tfm/meat-seafood/tfm-stonewall-kitchen-recipe-honey-bbq-ribs-04-23-1816755.jpg",
+   "category": "meat-seafood",
+   "source": "Stonewall-Kitchen-Recipe_HONEY_BBQ_RIBS_04_23_1816755.jpg",
+   "w": 1400,
+   "h": 788,
+   "aspect": 1.78,
+   "cutout": false,
+   "keywords": "stonewall kitchen recipe honey bbq ribs"
+  },
+  "tfm-stonewall-kitchen-recipe-portabello-portabella-mushroom-cap-04-23-1816772": {
+   "file": "tfm/dishes/tfm-stonewall-kitchen-recipe-portabello-portabella-mushroom-cap-04-23-1816772.jpg",
+   "category": "dishes",
+   "source": "Stonewall-Kitchen-Recipe_PORTABELLO_PORTABELLA-Mushroom-Cap_04_23_1816772.jpg",
+   "w": 1400,
+   "h": 788,
+   "aspect": 1.78,
+   "cutout": false,
+   "keywords": "stonewall kitchen recipe portabello portabella mushroom cap"
+  },
+  "tfm-store-104-team-member-009": {
+   "file": "tfm/stores/tfm-store-104-team-member-009.jpg",
+   "category": "stores",
+   "source": "Store-104-Team-Member_-009.jpg",
+   "w": 1400,
+   "h": 788,
+   "aspect": 1.78,
+   "cutout": false,
+   "keywords": "store team member"
+  },
+  "tfm-store-20-team-member-0252": {
+   "file": "tfm/stores/tfm-store-20-team-member-0252.jpg",
+   "category": "stores",
+   "source": "Store-20-Team-Member_0252.jpg",
+   "w": 1400,
+   "h": 788,
+   "aspect": 1.78,
+   "cutout": false,
+   "keywords": "store team member"
+  },
+  "tfm-store-employee-organic-produce-wet-wall-0973": {
+   "file": "tfm/stores/tfm-store-employee-organic-produce-wet-wall-0973.jpg",
+   "category": "stores",
+   "source": "Store-Employee-Organic-Produce-Wet-Wall-_0973.jpg",
+   "w": 1400,
+   "h": 788,
+   "aspect": 1.78,
+   "cutout": false,
+   "keywords": "store employee organic produce wet wall"
+  },
+  "tfm-store-entry": {
+   "file": "tfm/stores/tfm-store-entry.jpg",
+   "category": "stores",
+   "source": "store-entry.png",
+   "w": 1400,
+   "h": 788,
+   "aspect": 1.78,
+   "cutout": false,
+   "keywords": "store entry"
+  },
+  "tfm-store-front": {
+   "file": "tfm/stores/tfm-store-front.jpg",
+   "category": "stores",
+   "source": "store_front.jpg",
+   "w": 1400,
+   "h": 788,
+   "aspect": 1.78,
+   "cutout": false,
+   "keywords": "store front"
+  },
+  "tfm-summer-shandy-cocktail-24568-1": {
+   "file": "tfm/drinks/tfm-summer-shandy-cocktail-24568-1.jpg",
+   "category": "drinks",
+   "source": "Summer_Shandy_Cocktail__24568__1_.jpg",
+   "w": 1400,
+   "h": 788,
+   "aspect": 1.78,
+   "cutout": false,
+   "keywords": "summer shandy cocktail"
+  },
+  "tfm-sweet-chilies-marinated-chicken-breast-127": {
+   "file": "tfm/meat-seafood/tfm-sweet-chilies-marinated-chicken-breast-127.jpg",
+   "category": "meat-seafood",
+   "source": "Sweet-Chilies-Marinated-Chicken-Breast-_127.jpg",
+   "w": 1400,
+   "h": 788,
+   "aspect": 1.78,
+   "cutout": false,
+   "keywords": "sweet chilies marinated chicken breast"
+  },
+  "tfm-take-and-bake-brie-2732-v2-rfc": {
+   "file": "tfm/dishes/tfm-take-and-bake-brie-2732-v2-rfc.jpg",
+   "category": "dishes",
+   "source": "take-and-bake-brie_2732_V2_rfc.jpg",
+   "w": 1400,
+   "h": 788,
+   "aspect": 1.78,
+   "cutout": false,
+   "keywords": "take and bake brie rfc"
+  },
+  "tfm-teamwork-value": {
+   "file": "tfm/people/tfm-teamwork-value.jpg",
+   "category": "people",
+   "source": "teamwork-value.jpg",
+   "w": 1400,
+   "h": 788,
+   "aspect": 1.78,
+   "cutout": false,
+   "keywords": "teamwork value"
+  },
+  "tfm-tester-resized": {
+   "file": "tfm/dishes/tfm-tester-resized.jpg",
+   "category": "dishes",
+   "source": "tester-resized.png",
+   "w": 1400,
+   "h": 1368,
+   "aspect": 1.02,
+   "cutout": false,
+   "keywords": "tester resized"
+  },
+  "tfm-testimonials": {
+   "file": "tfm/brand-misc/tfm-testimonials.jpg",
+   "category": "brand-misc",
+   "source": "testimonials.jpg",
+   "w": 1400,
+   "h": 788,
+   "aspect": 1.78,
+   "cutout": false,
+   "keywords": "testimonials"
+  },
+  "tfm-testimonials-terry": {
+   "file": "tfm/brand-misc/tfm-testimonials-terry.jpg",
+   "category": "brand-misc",
+   "source": "testimonials_terry.jpg",
+   "w": 1400,
+   "h": 788,
+   "aspect": 1.78,
+   "cutout": false,
+   "keywords": "testimonials terry"
+  },
+  "tfm-testimonialslynch": {
+   "file": "tfm/brand-misc/tfm-testimonialslynch.jpg",
+   "category": "brand-misc",
+   "source": "testimonialslynch.jpg",
+   "w": 1400,
+   "h": 788,
+   "aspect": 1.78,
+   "cutout": false,
+   "keywords": "testimonialslynch"
+  },
+  "tfm-texas-caviar": {
+   "file": "tfm/dishes/tfm-texas-caviar.jpg",
+   "category": "dishes",
+   "source": "texas-caviar.jpg",
+   "w": 1400,
+   "h": 788,
+   "aspect": 1.78,
+   "cutout": false,
+   "keywords": "texas caviar"
+  },
+  "tfm-tfm-app-3x": {
+   "file": "tfm/digital/tfm-tfm-app-3x.jpg",
+   "category": "digital",
+   "source": "TFM-App-3x.png",
+   "w": 1400,
+   "h": 788,
+   "aspect": 1.78,
+   "cutout": false,
+   "keywords": "tfm app"
+  },
+  "tfm-tfm-diverse-employees": {
+   "file": "tfm/people/tfm-tfm-diverse-employees.jpg",
+   "category": "people",
+   "source": "tfm-diverse-employees.jpg",
+   "w": 1400,
+   "h": 788,
+   "aspect": 1.78,
+   "cutout": false,
+   "keywords": "tfm diverse employees"
+  },
+  "tfm-tfm-2020-storephoto-0492": {
+   "file": "tfm/stores/tfm-tfm-2020-storephoto-0492.jpg",
+   "category": "stores",
+   "source": "TFM_2020_StorePhoto_0492.jpg",
+   "w": 1400,
+   "h": 788,
+   "aspect": 1.78,
+   "cutout": false,
+   "keywords": "tfm storephoto"
+  },
+  "tfm-tfm-clementine-old-fashioned-coffee-recipe-06-12-2527414-1": {
+   "file": "tfm/drinks/tfm-tfm-clementine-old-fashioned-coffee-recipe-06-12-2527414-1.jpg",
+   "category": "drinks",
+   "source": "TFM_CLEMENTINE_OLD_FASHIONED_COFFEE_RECIPE_06_12_2527414__1_.jpg",
+   "w": 1400,
+   "h": 788,
+   "aspect": 1.78,
+   "cutout": false,
+   "keywords": "tfm clementine old fashioned coffee recipe"
+  },
+  "tfm-tfm-cold-brew-coffee-recipe-06-12-2527441-1": {
+   "file": "tfm/drinks/tfm-tfm-cold-brew-coffee-recipe-06-12-2527441-1.jpg",
+   "category": "drinks",
+   "source": "TFM_COLD_BREW_COFFEE_RECIPE_06_12_2527441__1_.jpg",
+   "w": 1400,
+   "h": 788,
+   "aspect": 1.78,
+   "cutout": false,
+   "keywords": "tfm cold brew coffee recipe"
+  },
+  "tfm-tfm-dubai-coffee-recipe-06-12-2527446-1": {
+   "file": "tfm/drinks/tfm-tfm-dubai-coffee-recipe-06-12-2527446-1.jpg",
+   "category": "drinks",
+   "source": "TFM_DUBAI_COFFEE_RECIPE_06_12_2527446__1_.jpg",
+   "w": 1400,
+   "h": 788,
+   "aspect": 1.78,
+   "cutout": false,
+   "keywords": "tfm dubai coffee recipe"
+  },
+  "tfm-the-fresh-pick-hero": {
+   "file": "tfm/produce-floral/tfm-the-fresh-pick-hero.jpg",
+   "category": "produce-floral",
+   "source": "the-fresh-pick-hero.jpg",
+   "w": 1114,
+   "h": 626,
+   "aspect": 1.78,
+   "cutout": false,
+   "keywords": "the fresh pick hero"
+  },
+  "tfm-the-fresh-market-lakewood-ranch036-1": {
+   "file": "tfm/produce-floral/tfm-the-fresh-market-lakewood-ranch036-1.jpg",
+   "category": "produce-floral",
+   "source": "the_fresh_market_lakewood_ranch036__1_.png",
+   "w": 1400,
+   "h": 788,
+   "aspect": 1.78,
+   "cutout": false,
+   "keywords": "the fresh market lakewood ranch"
+  },
+  "tfm-the-fresh-market-store-231-columbia-sc-108": {
+   "file": "tfm/stores/tfm-the-fresh-market-store-231-columbia-sc-108.jpg",
+   "category": "stores",
+   "source": "The_Fresh_Market_store_-231__Columbia_SC-108.jpg",
+   "w": 1400,
+   "h": 788,
+   "aspect": 1.78,
+   "cutout": false,
+   "keywords": "the fresh market store columbia"
+  },
+  "tfm-tropical-fruit-vegetable-medley-luau-bowls": {
+   "file": "tfm/produce-floral/tfm-tropical-fruit-vegetable-medley-luau-bowls.jpg",
+   "category": "produce-floral",
+   "source": "Tropical-Fruit-_-Vegetable-Medley-Luau-Bowls.jpg",
+   "w": 1400,
+   "h": 788,
+   "aspect": 1.78,
+   "cutout": false,
+   "keywords": "tropical fruit vegetable medley luau bowls"
+  },
+  "tfm-tropical-high-colada-24589-1": {
+   "file": "tfm/drinks/tfm-tropical-high-colada-24589-1.jpg",
+   "category": "drinks",
+   "source": "Tropical_High_Colada__24589__1_.jpg",
+   "w": 1400,
+   "h": 788,
+   "aspect": 1.78,
+   "cutout": false,
+   "keywords": "tropical high colada"
+  },
+  "tfm-usda-prime-bone-in-ribeye-steak-03-08-1814234": {
+   "file": "tfm/meat-seafood/tfm-usda-prime-bone-in-ribeye-steak-03-08-1814234.jpg",
+   "category": "meat-seafood",
+   "source": "USDA-Prime-Bone-in-Ribeye-Steak_03_08_1814234.jpg",
+   "w": 1400,
+   "h": 788,
+   "aspect": 1.78,
+   "cutout": false,
+   "keywords": "usda prime bone ribeye steak"
+  },
+  "tfm-usda-prime-ribeye": {
+   "file": "tfm/meat-seafood/tfm-usda-prime-ribeye.jpg",
+   "category": "meat-seafood",
+   "source": "USDA-Prime-Ribeye.jpg",
+   "w": 1400,
+   "h": 788,
+   "aspect": 1.78,
+   "cutout": false,
+   "keywords": "usda prime ribeye"
+  },
+  "tfm-veggie-kabobs": {
+   "file": "tfm/meat-seafood/tfm-veggie-kabobs.jpg",
+   "category": "meat-seafood",
+   "source": "veggie-kabobs.jpg",
+   "w": 1400,
+   "h": 788,
+   "aspect": 1.78,
+   "cutout": false,
+   "keywords": "veggie kabobs"
+  },
+  "tfm-wagyu-ny-strip-primal": {
+   "file": "tfm/meat-seafood/tfm-wagyu-ny-strip-primal.jpg",
+   "category": "meat-seafood",
+   "source": "wagyu-ny-strip-primal.jpg",
+   "w": 1400,
+   "h": 788,
+   "aspect": 1.78,
+   "cutout": false,
+   "keywords": "wagyu strip primal"
+  },
+  "tfm-walkaround-case": {
+   "file": "tfm/stores/tfm-walkaround-case.jpg",
+   "category": "stores",
+   "source": "walkaround-case.png",
+   "w": 1400,
+   "h": 788,
+   "aspect": 1.78,
+   "cutout": false,
+   "keywords": "walkaround case"
+  },
+  "tfm-web-265-aventura-square-opening-1": {
+   "file": "tfm/stores/tfm-web-265-aventura-square-opening-1.jpg",
+   "category": "stores",
+   "source": "WEB_265-Aventura-Square-Opening__1_.jpg",
+   "w": 1400,
+   "h": 788,
+   "aspect": 1.78,
+   "cutout": false,
+   "keywords": "web aventura square opening"
+  },
+  "tfm-web-0001-tfm-chocolate-peanut-butter-cups": {
+   "file": "tfm/bakery-deli-sweets/tfm-web-0001-tfm-chocolate-peanut-butter-cups.jpg",
+   "category": "bakery-deli-sweets",
+   "source": "Web__0001_TFM Chocolate Peanut Butter Cups.jpeg",
+   "w": 1400,
+   "h": 788,
+   "aspect": 1.78,
+   "cutout": false,
+   "keywords": "web tfm chocolate peanut butter cups"
+  },
+  "tfm-web-0006-garofalo-pasta": {
+   "file": "tfm/dishes/tfm-web-0006-garofalo-pasta.jpg",
+   "category": "dishes",
+   "source": "Web__0006_GaroFalo Pasta.jpeg",
+   "w": 1400,
+   "h": 788,
+   "aspect": 1.78,
+   "cutout": false,
+   "keywords": "web garofalo pasta"
+  },
+  "tfm-web-0006-pure-green": {
+   "file": "tfm/drinks/tfm-web-0006-pure-green.jpg",
+   "category": "drinks",
+   "source": "Web__0006_Pure green.jpeg",
+   "w": 1400,
+   "h": 788,
+   "aspect": 1.78,
+   "cutout": false,
+   "keywords": "web pure green"
+  },
+  "tfm-web-arribata": {
+   "file": "tfm/dishes/tfm-web-arribata.jpg",
+   "category": "dishes",
+   "source": "WEB_Arribata.jpg",
+   "w": 1400,
+   "h": 788,
+   "aspect": 1.78,
+   "cutout": false,
+   "keywords": "web arribata"
+  },
+  "tfm-web-atlantic-salmon-fillet-with-green-asparagus-tips": {
+   "file": "tfm/meat-seafood/tfm-web-atlantic-salmon-fillet-with-green-asparagus-tips.jpg",
+   "category": "meat-seafood",
+   "source": "Web_Atlantic Salmon Fillet with Green Asparagus Tips.jpeg",
+   "w": 1400,
+   "h": 788,
+   "aspect": 1.78,
+   "cutout": false,
+   "keywords": "web atlantic salmon fillet with green asparagus tips"
+  },
+  "tfm-web-blank": {
+   "file": "tfm/brand-misc/tfm-web-blank.jpg",
+   "category": "brand-misc",
+   "source": "WEB_blank.jpg",
+   "w": 1400,
+   "h": 788,
+   "aspect": 1.78,
+   "cutout": false,
+   "keywords": "web blank"
+  },
+  "tfm-web-boulder-canyon": {
+   "file": "tfm/product/tfm-web-boulder-canyon.jpg",
+   "category": "product",
+   "source": "WEB_Boulder-Canyon.jpeg",
+   "w": 1400,
+   "h": 788,
+   "aspect": 1.78,
+   "cutout": false,
+   "keywords": "web boulder canyon"
+  },
+  "tfm-web-carla-hall-hero-take-2": {
+   "file": "tfm/people/tfm-web-carla-hall-hero-take-2.jpg",
+   "category": "people",
+   "source": "WEB_Carla-Hall-Hero-Take-2.jpg",
+   "w": 1400,
+   "h": 788,
+   "aspect": 1.78,
+   "cutout": false,
+   "keywords": "web carla hall hero take"
+  },
+  "tfm-web-carla-hall-intro": {
+   "file": "tfm/people/tfm-web-carla-hall-intro.jpg",
+   "category": "people",
+   "source": "WEB_Carla-Hall-Intro.jpg",
+   "w": 1400,
+   "h": 788,
+   "aspect": 1.78,
+   "cutout": false,
+   "keywords": "web carla hall intro"
+  },
+  "tfm-web-carla-hall-pound-cakes": {
+   "file": "tfm/people/tfm-web-carla-hall-pound-cakes.jpg",
+   "category": "people",
+   "source": "WEB_Carla-Hall-Pound-Cakes.jpg",
+   "w": 1400,
+   "h": 788,
+   "aspect": 1.78,
+   "cutout": false,
+   "keywords": "web carla hall pound cakes"
+  },
+  "tfm-web-carla-hall-tart": {
+   "file": "tfm/people/tfm-web-carla-hall-tart.jpg",
+   "category": "people",
+   "source": "WEB_carla-hall-tart.jpg",
+   "w": 1400,
+   "h": 788,
+   "aspect": 1.78,
+   "cutout": false,
+   "keywords": "web carla hall tart"
+  },
+  "tfm-web-chicken-wings": {
+   "file": "tfm/meat-seafood/tfm-web-chicken-wings.jpg",
+   "category": "meat-seafood",
+   "source": "Web_chicken_wings.jpeg",
+   "w": 1400,
+   "h": 788,
+   "aspect": 1.78,
+   "cutout": false,
+   "keywords": "web chicken wings"
+  },
+  "tfm-web-chips-and-dips": {
+   "file": "tfm/dishes/tfm-web-chips-and-dips.jpg",
+   "category": "dishes",
+   "source": "WEB_chips-and-dips.jpg",
+   "w": 1400,
+   "h": 788,
+   "aspect": 1.78,
+   "cutout": false,
+   "keywords": "web chips and dips"
+  },
+  "tfm-web-collard-greens": {
+   "file": "tfm/dishes/tfm-web-collard-greens.jpg",
+   "category": "dishes",
+   "source": "WEB_Collard-Greens.jpg",
+   "w": 1400,
+   "h": 788,
+   "aspect": 1.78,
+   "cutout": false,
+   "keywords": "web collard greens"
+  },
+  "tfm-web-cucumber-salad": {
+   "file": "tfm/produce-floral/tfm-web-cucumber-salad.jpg",
+   "category": "produce-floral",
+   "source": "WEB_Cucumber-Salad.jpg",
+   "w": 1400,
+   "h": 788,
+   "aspect": 1.78,
+   "cutout": false,
+   "keywords": "web cucumber salad"
+  },
+  "tfm-web-curbside-wout-mask-1": {
+   "file": "tfm/people/tfm-web-curbside-wout-mask-1.jpg",
+   "category": "people",
+   "source": "WEB_Curbside_wout-Mask__1_.jpg",
+   "w": 1400,
+   "h": 788,
+   "aspect": 1.78,
+   "cutout": false,
+   "keywords": "web curbside wout mask"
+  },
+  "tfm-web-deluxe-chicken-caesar-salad": {
+   "file": "tfm/meat-seafood/tfm-web-deluxe-chicken-caesar-salad.jpg",
+   "category": "meat-seafood",
+   "source": "WEB_Deluxe_Chicken_Caesar_Salad.jpeg",
+   "w": 1400,
+   "h": 788,
+   "aspect": 1.78,
+   "cutout": false,
+   "keywords": "web deluxe chicken caesar salad"
+  },
+  "tfm-web-dillycucumbersalad": {
+   "file": "tfm/produce-floral/tfm-web-dillycucumbersalad.jpg",
+   "category": "produce-floral",
+   "source": "WEB_DillyCucumberSalad.jpg",
+   "w": 1400,
+   "h": 788,
+   "aspect": 1.78,
+   "cutout": false,
+   "keywords": "web dillycucumbersalad"
+  },
+  "tfm-web-domestic-swiss-slow-roasted-turkey-or-ham": {
+   "file": "tfm/meat-seafood/tfm-web-domestic-swiss-slow-roasted-turkey-or-ham.jpg",
+   "category": "meat-seafood",
+   "source": "WEB_Domestic Swiss, Slow Roasted Turkey or Ham .jpeg",
+   "w": 1400,
+   "h": 788,
+   "aspect": 1.78,
+   "cutout": false,
+   "keywords": "web domestic swiss slow roasted turkey ham"
+  },
+  "tfm-web-elevated-nachos": {
+   "file": "tfm/dishes/tfm-web-elevated-nachos.jpg",
+   "category": "dishes",
+   "source": "WEB_Elevated-Nachos.jpg",
+   "w": 1400,
+   "h": 788,
+   "aspect": 1.78,
+   "cutout": false,
+   "keywords": "web elevated nachos"
+  },
+  "tfm-web-french-75": {
+   "file": "tfm/drinks/tfm-web-french-75.jpg",
+   "category": "drinks",
+   "source": "WEB_french-75.jpg",
+   "w": 1400,
+   "h": 788,
+   "aspect": 1.78,
+   "cutout": false,
+   "keywords": "web french"
+  },
+  "tfm-web-fruit-veggie-chips": {
+   "file": "tfm/produce-floral/tfm-web-fruit-veggie-chips.jpg",
+   "category": "produce-floral",
+   "source": "WEB_Fruit-&-Veggie-Chips.jpeg",
+   "w": 1400,
+   "h": 788,
+   "aspect": 1.78,
+   "cutout": false,
+   "keywords": "web fruit veggie chips"
+  },
+  "tfm-web-gourmet-cookies": {
+   "file": "tfm/bakery-deli-sweets/tfm-web-gourmet-cookies.jpg",
+   "category": "bakery-deli-sweets",
+   "source": "Web_GOURMET_COOKIES.jpeg",
+   "w": 1400,
+   "h": 788,
+   "aspect": 1.78,
+   "cutout": false,
+   "keywords": "web gourmet cookies"
+  },
+  "tfm-web-gourmetcookies-variety-8ct-2": {
+   "file": "tfm/bakery-deli-sweets/tfm-web-gourmetcookies-variety-8ct-2.jpg",
+   "category": "bakery-deli-sweets",
+   "source": "WEB_GourmetCookies-Variety-8ct_2.jpg",
+   "w": 1400,
+   "h": 788,
+   "aspect": 1.78,
+   "cutout": false,
+   "keywords": "web gourmetcookies variety"
+  },
+  "tfm-web-green-and-red-grapes": {
+   "file": "tfm/produce-floral/tfm-web-green-and-red-grapes.jpg",
+   "category": "produce-floral",
+   "source": "WEB_green-and-red-grapes.jpeg",
+   "w": 1400,
+   "h": 788,
+   "aspect": 1.78,
+   "cutout": false,
+   "keywords": "web green and red grapes"
+  },
+  "tfm-web-guacamole": {
+   "file": "tfm/dishes/tfm-web-guacamole.jpg",
+   "category": "dishes",
+   "source": "WEB_Guacamole.jpg",
+   "w": 1400,
+   "h": 788,
+   "aspect": 1.78,
+   "cutout": false,
+   "keywords": "web guacamole"
+  },
+  "tfm-web-healthy-bread-avocado-toast": {
+   "file": "tfm/produce-floral/tfm-web-healthy-bread-avocado-toast.jpg",
+   "category": "produce-floral",
+   "source": "WEB_Healthy-Bread-Avocado-Toast.jpg",
+   "w": 1400,
+   "h": 788,
+   "aspect": 1.78,
+   "cutout": false,
+   "keywords": "web healthy bread avocado toast"
+  },
+  "tfm-web-healthy-bread-berry-and-lemon-mascarpone-toast": {
+   "file": "tfm/produce-floral/tfm-web-healthy-bread-berry-and-lemon-mascarpone-toast.jpg",
+   "category": "produce-floral",
+   "source": "WEB_healthy-bread-Berry-and-Lemon-Mascarpone-Toast.jpg",
+   "w": 1400,
+   "h": 788,
+   "aspect": 1.78,
+   "cutout": false,
+   "keywords": "web healthy bread berry and lemon mascarpone toast"
+  },
+  "tfm-web-healthy-bread-pb-jelly": {
+   "file": "tfm/bakery-deli-sweets/tfm-web-healthy-bread-pb-jelly.jpg",
+   "category": "bakery-deli-sweets",
+   "source": "WEB_Healthy-Bread-PB-_-Jelly.jpg",
+   "w": 1400,
+   "h": 788,
+   "aspect": 1.78,
+   "cutout": false,
+   "keywords": "web healthy bread jelly"
+  },
+  "tfm-web-healthy-bread-ruben": {
+   "file": "tfm/bakery-deli-sweets/tfm-web-healthy-bread-ruben.jpg",
+   "category": "bakery-deli-sweets",
+   "source": "WEB_Healthy-Bread-Ruben.jpg",
+   "w": 1400,
+   "h": 788,
+   "aspect": 1.78,
+   "cutout": false,
+   "keywords": "web healthy bread ruben"
+  },
+  "tfm-web-healthy-bread-savory-french-toast": {
+   "file": "tfm/bakery-deli-sweets/tfm-web-healthy-bread-savory-french-toast.jpg",
+   "category": "bakery-deli-sweets",
+   "source": "WEB_Healthy-Bread-Savory-French-Toast.jpg",
+   "w": 1400,
+   "h": 788,
+   "aspect": 1.78,
+   "cutout": false,
+   "keywords": "web healthy bread savory french toast"
+  },
+  "tfm-web-hendersonville-opening": {
+   "file": "tfm/stores/tfm-web-hendersonville-opening.jpg",
+   "category": "stores",
+   "source": "WEB_Hendersonville-Opening.jpg",
+   "w": 1400,
+   "h": 788,
+   "aspect": 1.78,
+   "cutout": false,
+   "keywords": "web hendersonville opening"
+  },
+  "tfm-web-honeycrisp-apples2": {
+   "file": "tfm/produce-floral/tfm-web-honeycrisp-apples2.jpg",
+   "category": "produce-floral",
+   "source": "Web_Honeycrisp_Apples2.jpeg",
+   "w": 1400,
+   "h": 788,
+   "aspect": 1.78,
+   "cutout": false,
+   "keywords": "web honeycrisp apples"
+  },
+  "tfm-web-images-premium-choice-ea-new-york-strip-758": {
+   "file": "tfm/meat-seafood/tfm-web-images-premium-choice-ea-new-york-strip-758.jpg",
+   "category": "meat-seafood",
+   "source": "Web_Images_Premium Choice Ea New York Strip _758.jpeg",
+   "w": 1400,
+   "h": 788,
+   "aspect": 1.78,
+   "cutout": false,
+   "keywords": "web images premium choice new york strip"
+  },
+  "tfm-web-la-panzanella-mini-croccantini": {
+   "file": "tfm/product/tfm-web-la-panzanella-mini-croccantini.jpg",
+   "category": "product",
+   "source": "Web_LA_PANZANELLA_MINI_CROCCANTINI.jpeg",
+   "w": 1400,
+   "h": 788,
+   "aspect": 1.78,
+   "cutout": false,
+   "keywords": "web panzanella mini croccantini"
+  },
+  "tfm-web-lobster-tails": {
+   "file": "tfm/meat-seafood/tfm-web-lobster-tails.jpg",
+   "category": "meat-seafood",
+   "source": "WEB_Lobster-Tails.jpeg",
+   "w": 1400,
+   "h": 788,
+   "aspect": 1.78,
+   "cutout": false,
+   "keywords": "web lobster tails"
+  },
+  "tfm-web-market-style-bacon-574": {
+   "file": "tfm/meat-seafood/tfm-web-market-style-bacon-574.jpg",
+   "category": "meat-seafood",
+   "source": "Web_Market Style Bacon_574.jpeg",
+   "w": 1400,
+   "h": 788,
+   "aspect": 1.78,
+   "cutout": false,
+   "keywords": "web market style bacon"
+  },
+  "tfm-web-meditteranean-pita-1-7": {
+   "file": "tfm/dishes/tfm-web-meditteranean-pita-1-7.jpg",
+   "category": "dishes",
+   "source": "WEB_Meditteranean-pita-1.7.jpg",
+   "w": 1400,
+   "h": 788,
+   "aspect": 1.78,
+   "cutout": false,
+   "keywords": "web meditteranean pita"
+  },
+  "tfm-web-mmk-main-image": {
+   "file": "tfm/product/tfm-web-mmk-main-image.jpg",
+   "category": "product",
+   "source": "WEB_MMK-main--image.jpg",
+   "w": 1400,
+   "h": 788,
+   "aspect": 1.78,
+   "cutout": false,
+   "keywords": "web mmk main image"
+  },
+  "tfm-web-organic-strawberries-fresh-market-08-23-169575": {
+   "file": "tfm/produce-floral/tfm-web-organic-strawberries-fresh-market-08-23-169575.jpg",
+   "category": "produce-floral",
+   "source": "WEB_Organic Strawberries Fresh_Market_08_23_169575.jpeg",
+   "w": 1400,
+   "h": 788,
+   "aspect": 1.78,
+   "cutout": false,
+   "keywords": "web organic strawberries fresh market"
+  },
+  "tfm-web-organic-banner": {
+   "file": "tfm/produce-floral/tfm-web-organic-banner.jpg",
+   "category": "produce-floral",
+   "source": "WEB_Organic-Banner.jpg",
+   "w": 1400,
+   "h": 306,
+   "aspect": 4.58,
+   "cutout": false,
+   "keywords": "web organic banner"
+  },
+  "tfm-web-organic-produce-club": {
+   "file": "tfm/produce-floral/tfm-web-organic-produce-club.jpg",
+   "category": "produce-floral",
+   "source": "WEB_Organic-Produce-Club.jpg",
+   "w": 1400,
+   "h": 788,
+   "aspect": 1.78,
+   "cutout": false,
+   "keywords": "web organic produce club"
+  },
+  "tfm-web-organic-web-banner": {
+   "file": "tfm/produce-floral/tfm-web-organic-web-banner.jpg",
+   "category": "produce-floral",
+   "source": "WEB_Organic-Web-Banner.jpg",
+   "w": 1400,
+   "h": 788,
+   "aspect": 1.78,
+   "cutout": false,
+   "keywords": "web organic web banner"
+  },
+  "tfm-web-organic-strawberries": {
+   "file": "tfm/produce-floral/tfm-web-organic-strawberries.jpg",
+   "category": "produce-floral",
+   "source": "WEB_Organic_Strawberries.jpeg",
+   "w": 1400,
+   "h": 788,
+   "aspect": 1.78,
+   "cutout": false,
+   "keywords": "web organic strawberries"
+  },
+  "tfm-web-panini-club": {
+   "file": "tfm/dishes/tfm-web-panini-club.jpg",
+   "category": "dishes",
+   "source": "Web_Panini-Club.jpg",
+   "w": 1400,
+   "h": 788,
+   "aspect": 1.78,
+   "cutout": false,
+   "keywords": "web panini club"
+  },
+  "tfm-web-parmesean-rissoto": {
+   "file": "tfm/bakery-deli-sweets/tfm-web-parmesean-rissoto.jpg",
+   "category": "bakery-deli-sweets",
+   "source": "WEB_Parmesean-Rissoto.jpg",
+   "w": 1400,
+   "h": 788,
+   "aspect": 1.78,
+   "cutout": false,
+   "keywords": "web parmesean rissoto"
+  },
+  "tfm-web-pilaf-2": {
+   "file": "tfm/dishes/tfm-web-pilaf-2.jpg",
+   "category": "dishes",
+   "source": "web_pilaf-2.jpg",
+   "w": 1400,
+   "h": 788,
+   "aspect": 1.78,
+   "cutout": false,
+   "keywords": "web pilaf"
+  },
+  "tfm-web-pimento-arincini": {
+   "file": "tfm/dishes/tfm-web-pimento-arincini.jpg",
+   "category": "dishes",
+   "source": "WEB_Pimento-Arincini.jpg",
+   "w": 1400,
+   "h": 788,
+   "aspect": 1.78,
+   "cutout": false,
+   "keywords": "web pimento arincini"
+  },
+  "tfm-web-pineapple-kabobs": {
+   "file": "tfm/meat-seafood/tfm-web-pineapple-kabobs.jpg",
+   "category": "meat-seafood",
+   "source": "WEB_Pineapple-Kabobs.jpg",
+   "w": 1400,
+   "h": 788,
+   "aspect": 1.78,
+   "cutout": false,
+   "keywords": "web pineapple kabobs"
+  },
+  "tfm-web-queso-without-branding": {
+   "file": "tfm/dishes/tfm-web-queso-without-branding.jpg",
+   "category": "dishes",
+   "source": "WEB_Queso-without-branding.jpg",
+   "w": 1400,
+   "h": 788,
+   "aspect": 1.78,
+   "cutout": false,
+   "keywords": "web queso without branding"
+  },
+  "tfm-web-rainier-cherries2": {
+   "file": "tfm/produce-floral/tfm-web-rainier-cherries2.jpg",
+   "category": "produce-floral",
+   "source": "Web_Rainier Cherries2.jpeg",
+   "w": 1400,
+   "h": 788,
+   "aspect": 1.78,
+   "cutout": false,
+   "keywords": "web rainier cherries"
+  },
+  "tfm-web-recess-mood": {
+   "file": "tfm/drinks/tfm-web-recess-mood.jpg",
+   "category": "drinks",
+   "source": "Web_RECESS_MOOD.jpeg",
+   "w": 1400,
+   "h": 788,
+   "aspect": 1.78,
+   "cutout": false,
+   "keywords": "web recess mood"
+  },
+  "tfm-web-rustic-bread-club": {
+   "file": "tfm/bakery-deli-sweets/tfm-web-rustic-bread-club.jpg",
+   "category": "bakery-deli-sweets",
+   "source": "Web_Rustic-Bread-Club.jpg",
+   "w": 1400,
+   "h": 788,
+   "aspect": 1.78,
+   "cutout": false,
+   "keywords": "web rustic bread club"
+  },
+  "tfm-web-salad-nicoise-1": {
+   "file": "tfm/produce-floral/tfm-web-salad-nicoise-1.jpg",
+   "category": "produce-floral",
+   "source": "WEB_Salad-Nicoise__1_.jpg",
+   "w": 1400,
+   "h": 788,
+   "aspect": 1.78,
+   "cutout": false,
+   "keywords": "web salad nicoise"
+  },
+  "tfm-web-smartsweets": {
+   "file": "tfm/bakery-deli-sweets/tfm-web-smartsweets.jpg",
+   "category": "bakery-deli-sweets",
+   "source": "Web_SMARTSWEETS.jpeg",
+   "w": 1400,
+   "h": 788,
+   "aspect": 1.78,
+   "cutout": false,
+   "keywords": "web smartsweets"
+  },
+  "tfm-web-steak-pinwheels": {
+   "file": "tfm/meat-seafood/tfm-web-steak-pinwheels.jpg",
+   "category": "meat-seafood",
+   "source": "WEB_Steak-Pinwheels.jpg",
+   "w": 1400,
+   "h": 788,
+   "aspect": 1.78,
+   "cutout": false,
+   "keywords": "web steak pinwheels"
+  },
+  "tfm-web-stir-fry": {
+   "file": "tfm/dishes/tfm-web-stir-fry.jpg",
+   "category": "dishes",
+   "source": "WEB_Stir-fry.jpg",
+   "w": 1400,
+   "h": 788,
+   "aspect": 1.78,
+   "cutout": false,
+   "keywords": "web stir fry"
+  },
+  "tfm-web-sumo-citrus-old-fashioned": {
+   "file": "tfm/produce-floral/tfm-web-sumo-citrus-old-fashioned.jpg",
+   "category": "produce-floral",
+   "source": "WEB_Sumo-Citrus-Old-Fashioned.jpg",
+   "w": 1400,
+   "h": 788,
+   "aspect": 1.78,
+   "cutout": false,
+   "keywords": "web sumo citrus old fashioned"
+  },
+  "tfm-web-super-bread-1": {
+   "file": "tfm/bakery-deli-sweets/tfm-web-super-bread-1.jpg",
+   "category": "bakery-deli-sweets",
+   "source": "WEB_Super-Bread__1_.jpg",
+   "w": 787,
+   "h": 1400,
+   "aspect": 0.56,
+   "cutout": false,
+   "keywords": "web super bread"
+  },
+  "tfm-web-superbread-title-card-w-symbol": {
+   "file": "tfm/bakery-deli-sweets/tfm-web-superbread-title-card-w-symbol.jpg",
+   "category": "bakery-deli-sweets",
+   "source": "WEB_Superbread-Title-Card-w-symbol.jpg",
+   "w": 1400,
+   "h": 788,
+   "aspect": 1.78,
+   "cutout": false,
+   "keywords": "web superbread title card symbol"
+  },
+  "tfm-web-tacos": {
+   "file": "tfm/dishes/tfm-web-tacos.jpg",
+   "category": "dishes",
+   "source": "WEB_Tacos.jpg",
+   "w": 1400,
+   "h": 788,
+   "aspect": 1.78,
+   "cutout": false,
+   "keywords": "web tacos"
+  },
+  "tfm-web-tfm-avocado-bread-and-rolls": {
+   "file": "tfm/produce-floral/tfm-web-tfm-avocado-bread-and-rolls.jpg",
+   "category": "produce-floral",
+   "source": "Web_TFM Avocado Bread and Rolls .jpeg",
+   "w": 1400,
+   "h": 788,
+   "aspect": 1.78,
+   "cutout": false,
+   "keywords": "web tfm avocado bread and rolls"
+  },
+  "tfm-web-tfm-juice-darker": {
+   "file": "tfm/drinks/tfm-web-tfm-juice-darker.jpg",
+   "category": "drinks",
+   "source": "WEB_TFM-Juice-darker.jpg",
+   "w": 1400,
+   "h": 788,
+   "aspect": 1.78,
+   "cutout": false,
+   "keywords": "web tfm juice darker"
+  },
+  "tfm-weekly-specials-hero": {
+   "file": "tfm/stores/tfm-weekly-specials-hero.jpg",
+   "category": "stores",
+   "source": "weekly-specials-hero.jpg",
+   "w": 1400,
+   "h": 788,
+   "aspect": 1.78,
+   "cutout": false,
+   "keywords": "weekly specials hero"
+  },
+  "tfm-weekly-specials": {
+   "file": "tfm/produce-floral/tfm-weekly-specials.jpg",
+   "category": "produce-floral",
+   "source": "weekly_specials.jpg",
+   "w": 1400,
+   "h": 788,
+   "aspect": 1.78,
+   "cutout": false,
+   "keywords": "weekly specials"
+  },
+  "tfm-wine-hero": {
+   "file": "tfm/drinks/tfm-wine-hero.jpg",
+   "category": "drinks",
+   "source": "wine-hero.jpg",
+   "w": 1400,
+   "h": 788,
+   "aspect": 1.78,
+   "cutout": false,
+   "keywords": "wine hero"
+  },
+  "tfm-wine": {
+   "file": "tfm/drinks/tfm-wine.jpg",
+   "category": "drinks",
+   "source": "wine.png",
+   "w": 1400,
+   "h": 788,
+   "aspect": 1.78,
+   "cutout": false,
+   "keywords": "wine"
+  },
+  "tfm-yukon-gold-mashed-potatoesjob-050189-tfm7003": {
+   "file": "tfm/dishes/tfm-yukon-gold-mashed-potatoesjob-050189-tfm7003.jpg",
+   "category": "dishes",
+   "source": "Yukon-gold-mashed-potatoesJob-_-050189--TFM7003.jpg",
+   "w": 1400,
+   "h": 788,
+   "aspect": 1.78,
+   "cutout": false,
+   "keywords": "yukon gold mashed potatoesjob tfm"
+  },
+  "tfm-product-bachans-original": {
+   "file": "tfm/product/tfm-product-bachans-original.jpg",
+   "category": "product",
+   "source": "Product/Bachans_Original.jpg",
+   "w": 1400,
+   "h": 788,
+   "aspect": 1.78,
+   "cutout": false,
+   "keywords": "product bachans original"
+  },
+  "tfm-product-cabi-soy": {
+   "file": "tfm/product/tfm-product-cabi-soy.jpg",
+   "category": "product",
+   "source": "Product/Cabi-Soy.jpg",
+   "w": 1400,
+   "h": 788,
+   "aspect": 1.78,
+   "cutout": false,
+   "keywords": "product cabi soy"
+  },
+  "tfm-product-le-saunier-de-camargue-fleur-de-sel": {
+   "file": "tfm/product/tfm-product-le-saunier-de-camargue-fleur-de-sel.jpg",
+   "category": "product",
+   "source": "Product/Le_Saunier_De_Camargue_Fleur_De_Sel.jpg",
+   "w": 1400,
+   "h": 788,
+   "aspect": 1.78,
+   "cutout": false,
+   "keywords": "product saunier camargue fleur sel"
+  },
+  "tfm-product-pizza-in-box-16in-cheese": {
+   "file": "tfm/bakery-deli-sweets/tfm-product-pizza-in-box-16in-cheese.jpg",
+   "category": "bakery-deli-sweets",
+   "source": "Product/PIZZA-in-Box-16in_Cheese.jpg",
+   "w": 1400,
+   "h": 933,
+   "aspect": 1.5,
+   "cutout": false,
+   "keywords": "product pizza box cheese"
+  },
+  "tfm-product-pizza-in-box-16in-ensalada": {
+   "file": "tfm/produce-floral/tfm-product-pizza-in-box-16in-ensalada.jpg",
+   "category": "produce-floral",
+   "source": "Product/PIZZA-in-Box-16in_Ensalada.jpg",
+   "w": 1400,
+   "h": 933,
+   "aspect": 1.5,
+   "cutout": false,
+   "keywords": "product pizza box ensalada"
+  },
+  "tfm-product-pizza-in-box-16in-hothoneypepperoni": {
+   "file": "tfm/dishes/tfm-product-pizza-in-box-16in-hothoneypepperoni.jpg",
+   "category": "dishes",
+   "source": "Product/PIZZA-in-Box-16in_HotHoneyPepperoni.jpg",
+   "w": 1400,
+   "h": 933,
+   "aspect": 1.5,
+   "cutout": false,
+   "keywords": "product pizza box hothoneypepperoni"
+  },
+  "tfm-product-pizza-in-box-16in-margherita": {
+   "file": "tfm/dishes/tfm-product-pizza-in-box-16in-margherita.jpg",
+   "category": "dishes",
+   "source": "Product/PIZZA-in-Box-16in_Margherita.jpg",
+   "w": 1400,
+   "h": 933,
+   "aspect": 1.5,
+   "cutout": false,
+   "keywords": "product pizza box margherita"
+  },
+  "tfm-product-pizza-in-box-16in-pepefromage": {
+   "file": "tfm/dishes/tfm-product-pizza-in-box-16in-pepefromage.jpg",
+   "category": "dishes",
+   "source": "Product/PIZZA-in-Box-16in_PepeFromage.jpg",
+   "w": 1400,
+   "h": 933,
+   "aspect": 1.5,
+   "cutout": false,
+   "keywords": "product pizza box pepefromage"
+  },
+  "tfm-product-pizza-in-box-16in-pepperoni": {
+   "file": "tfm/dishes/tfm-product-pizza-in-box-16in-pepperoni.jpg",
+   "category": "dishes",
+   "source": "Product/PIZZA-in-Box-16in_Pepperoni.jpg",
+   "w": 1400,
+   "h": 933,
+   "aspect": 1.5,
+   "cutout": false,
+   "keywords": "product pizza box pepperoni"
+  },
+  "tfm-product-tfm-spice-rub-marinade": {
+   "file": "tfm/product/tfm-product-tfm-spice-rub-marinade.jpg",
+   "category": "product",
+   "source": "Product/TFM-Spice-Rub-_-Marinade.jpg",
+   "w": 1400,
+   "h": 788,
+   "aspect": 1.78,
+   "cutout": false,
+   "keywords": "product tfm spice rub marinade"
+  },
+  "tfm-product-tfm-thai-coconut-chicken-market-meal": {
+   "file": "tfm/meat-seafood/tfm-product-tfm-thai-coconut-chicken-market-meal.jpg",
+   "category": "meat-seafood",
+   "source": "Product/TFM-THAI-COCONUT-CHICKEN-MARKET-MEAL.jpg",
+   "w": 1400,
+   "h": 788,
+   "aspect": 1.78,
+   "cutout": false,
+   "keywords": "product tfm thai coconut chicken market meal"
+  },
+  "tfm-product-tfm-chocolate-collection": {
+   "file": "tfm/bakery-deli-sweets/tfm-product-tfm-chocolate-collection.jpg",
+   "category": "bakery-deli-sweets",
+   "source": "Product/TFM_CHOCOLATE_COLLECTION.jpg",
+   "w": 1400,
+   "h": 788,
+   "aspect": 1.78,
+   "cutout": false,
+   "keywords": "product tfm chocolate collection"
+  },
+  "tfm-product-the-fresh-market-coffee": {
+   "file": "tfm/drinks/tfm-product-the-fresh-market-coffee.jpg",
+   "category": "drinks",
+   "source": "Product/the-fresh-market-coffee.jpg",
+   "w": 1400,
+   "h": 788,
+   "aspect": 1.78,
+   "cutout": false,
+   "keywords": "product the fresh market coffee"
+  },
+  "tfm-product-the-fresh-market-pasta-sauces": {
+   "file": "tfm/dishes/tfm-product-the-fresh-market-pasta-sauces.jpg",
+   "category": "dishes",
+   "source": "Product/the-fresh-market-pasta-sauces.jpg",
+   "w": 1400,
+   "h": 788,
+   "aspect": 1.78,
+   "cutout": false,
+   "keywords": "product the fresh market pasta sauces"
+  },
+  "tfm-product-the-fresh-market-tea-cookies": {
+   "file": "tfm/bakery-deli-sweets/tfm-product-the-fresh-market-tea-cookies.jpg",
+   "category": "bakery-deli-sweets",
+   "source": "Product/the-fresh-market-tea-cookies.jpg",
+   "w": 1400,
+   "h": 788,
+   "aspect": 1.78,
+   "cutout": false,
+   "keywords": "product the fresh market tea cookies"
+  },
+  "tfm-product-the-fresh-market-tortilla-chips": {
+   "file": "tfm/product/tfm-product-the-fresh-market-tortilla-chips.jpg",
+   "category": "product",
+   "source": "Product/the-fresh-market-tortilla-chips.jpg",
+   "w": 1400,
+   "h": 788,
+   "aspect": 1.78,
+   "cutout": false,
+   "keywords": "product the fresh market tortilla chips"
+  },
+  "tfm-product-the-fresh-market-crispy-cookies-05-15-2526432": {
+   "file": "tfm/bakery-deli-sweets/tfm-product-the-fresh-market-crispy-cookies-05-15-2526432.jpg",
+   "category": "bakery-deli-sweets",
+   "source": "Product/THE_FRESH_MARKET_CRISPY_COOKIES_05_15_2526432.jpg",
+   "w": 1400,
+   "h": 788,
+   "aspect": 1.78,
+   "cutout": false,
+   "keywords": "product the fresh market crispy cookies"
+  },
+  "tfm-product-the-fresh-market-flatbreads-05-12-2526228": {
+   "file": "tfm/bakery-deli-sweets/tfm-product-the-fresh-market-flatbreads-05-12-2526228.jpg",
+   "category": "bakery-deli-sweets",
+   "source": "Product/THE_FRESH_MARKET_FLATBREADS_05_12_2526228.jpg",
+   "w": 1400,
+   "h": 788,
+   "aspect": 1.78,
+   "cutout": false,
+   "keywords": "product the fresh market flatbreads"
+  },
+  "tfm-product-true-made-foods-bbq-sauces": {
+   "file": "tfm/dishes/tfm-product-true-made-foods-bbq-sauces.jpg",
+   "category": "dishes",
+   "source": "Product/True_Made_Foods_BBQ_Sauces.jpg",
+   "w": 1400,
+   "h": 788,
+   "aspect": 1.78,
+   "cutout": false,
+   "keywords": "product true made foods bbq sauces"
+  },
+  "tfm-product-web-acrobat-pinot-gris": {
+   "file": "tfm/drinks/tfm-product-web-acrobat-pinot-gris.jpg",
+   "category": "drinks",
+   "source": "Product/WEB_Acrobat-Pinot-Gris.jpg",
+   "w": 1400,
+   "h": 788,
+   "aspect": 1.78,
+   "cutout": false,
+   "keywords": "product web acrobat pinot gris"
+  },
+  "tfm-product-web-aji-amarillo-chicken": {
+   "file": "tfm/meat-seafood/tfm-product-web-aji-amarillo-chicken.jpg",
+   "category": "meat-seafood",
+   "source": "Product/WEB_Aji_Amarillo_Chicken.jpg",
+   "w": 1400,
+   "h": 788,
+   "aspect": 1.78,
+   "cutout": false,
+   "keywords": "product web aji amarillo chicken"
+  },
+  "tfm-product-web-black-garlic-chicken-rice-bowl": {
+   "file": "tfm/meat-seafood/tfm-product-web-black-garlic-chicken-rice-bowl.jpg",
+   "category": "meat-seafood",
+   "source": "Product/WEB_Black-Garlic-Chicken-Rice-Bowl.jpg",
+   "w": 1400,
+   "h": 788,
+   "aspect": 1.78,
+   "cutout": false,
+   "keywords": "product web black garlic chicken rice bowl"
+  },
+  "tfm-product-web-bourbon-peppercorn-steak": {
+   "file": "tfm/meat-seafood/tfm-product-web-bourbon-peppercorn-steak.jpg",
+   "category": "meat-seafood",
+   "source": "Product/WEB_Bourbon-Peppercorn-Steak.jpg",
+   "w": 1400,
+   "h": 788,
+   "aspect": 1.78,
+   "cutout": false,
+   "keywords": "product web bourbon peppercorn steak"
+  },
+  "tfm-product-web-carla-hall-sunday-chicken-bbq-1": {
+   "file": "tfm/people/tfm-product-web-carla-hall-sunday-chicken-bbq-1.jpg",
+   "category": "people",
+   "source": "Product/WEB_Carla-Hall--Sunday-Chicken-BBQ__1_.jpg",
+   "w": 1400,
+   "h": 788,
+   "aspect": 1.78,
+   "cutout": false,
+   "keywords": "product web carla hall sunday chicken bbq"
+  },
+  "tfm-product-web-carla-hall-brown-butter-mushroom-chicken-1": {
+   "file": "tfm/people/tfm-product-web-carla-hall-brown-butter-mushroom-chicken-1.jpg",
+   "category": "people",
+   "source": "Product/WEB_Carla-Hall-Brown-Butter_Mushroom-Chicken__1_.jpg",
+   "w": 1400,
+   "h": 788,
+   "aspect": 1.78,
+   "cutout": false,
+   "keywords": "product web carla hall brown butter mushroom chicken"
+  },
+  "tfm-product-web-carla-hall-smoky-harrisa-salmon-mmk-1": {
+   "file": "tfm/people/tfm-product-web-carla-hall-smoky-harrisa-salmon-mmk-1.jpg",
+   "category": "people",
+   "source": "Product/WEB_Carla-Hall-Smoky-Harrisa-Salmon-MMK__1_.jpg",
+   "w": 1400,
+   "h": 788,
+   "aspect": 1.78,
+   "cutout": false,
+   "keywords": "product web carla hall smoky harrisa salmon mmk"
+  },
+  "tfm-product-web-chicken-alfredo": {
+   "file": "tfm/meat-seafood/tfm-product-web-chicken-alfredo.jpg",
+   "category": "meat-seafood",
+   "source": "Product/WEB_Chicken-Alfredo-.jpg",
+   "w": 1400,
+   "h": 788,
+   "aspect": 1.78,
+   "cutout": false,
+   "keywords": "product web chicken alfredo"
+  },
+  "tfm-product-web-chicken-marsala": {
+   "file": "tfm/meat-seafood/tfm-product-web-chicken-marsala.jpg",
+   "category": "meat-seafood",
+   "source": "Product/WEB_Chicken-Marsala.jpg",
+   "w": 1400,
+   "h": 788,
+   "aspect": 1.78,
+   "cutout": false,
+   "keywords": "product web chicken marsala"
+  },
+  "tfm-product-web-chicken-parm": {
+   "file": "tfm/meat-seafood/tfm-product-web-chicken-parm.jpg",
+   "category": "meat-seafood",
+   "source": "Product/WEB_Chicken-Parm.jpg",
+   "w": 1400,
+   "h": 788,
+   "aspect": 1.78,
+   "cutout": false,
+   "keywords": "product web chicken parm"
+  },
+  "tfm-product-web-chicken-piccata": {
+   "file": "tfm/meat-seafood/tfm-product-web-chicken-piccata.jpg",
+   "category": "meat-seafood",
+   "source": "Product/WEB_Chicken-Piccata.jpg",
+   "w": 1400,
+   "h": 788,
+   "aspect": 1.78,
+   "cutout": false,
+   "keywords": "product web chicken piccata"
+  },
+  "tfm-product-web-chobani-greek-yogurt": {
+   "file": "tfm/product/tfm-product-web-chobani-greek-yogurt.jpg",
+   "category": "product",
+   "source": "Product/WEB_Chobani-Greek-Yogurt.jpeg",
+   "w": 1400,
+   "h": 788,
+   "aspect": 1.78,
+   "cutout": false,
+   "keywords": "product web chobani greek yogurt"
+  },
+  "tfm-product-web-creamy-gorgonzola": {
+   "file": "tfm/product/tfm-product-web-creamy-gorgonzola.jpg",
+   "category": "product",
+   "source": "Product/WEB_Creamy-Gorgonzola.jpg",
+   "w": 1400,
+   "h": 788,
+   "aspect": 1.78,
+   "cutout": false,
+   "keywords": "product web creamy gorgonzola"
+  },
+  "tfm-product-web-fess-parker-chardonnay": {
+   "file": "tfm/drinks/tfm-product-web-fess-parker-chardonnay.jpg",
+   "category": "drinks",
+   "source": "Product/WEB_Fess-Parker-Chardonnay.jpg",
+   "w": 1400,
+   "h": 788,
+   "aspect": 1.78,
+   "cutout": false,
+   "keywords": "product web fess parker chardonnay"
+  },
+  "tfm-product-web-francis-coppola-claret": {
+   "file": "tfm/drinks/tfm-product-web-francis-coppola-claret.jpg",
+   "category": "drinks",
+   "source": "Product/WEB_Francis-Coppola-Claret.jpg",
+   "w": 1400,
+   "h": 788,
+   "aspect": 1.78,
+   "cutout": false,
+   "keywords": "product web francis coppola claret"
+  },
+  "tfm-product-web-ginger-glazed-salmon": {
+   "file": "tfm/meat-seafood/tfm-product-web-ginger-glazed-salmon.jpg",
+   "category": "meat-seafood",
+   "source": "Product/WEB_Ginger-Glazed-Salmon.jpg",
+   "w": 1400,
+   "h": 788,
+   "aspect": 1.78,
+   "cutout": false,
+   "keywords": "product web ginger glazed salmon"
+  },
+  "tfm-product-web-graeters-local": {
+   "file": "tfm/product/tfm-product-web-graeters-local.jpg",
+   "category": "product",
+   "source": "Product/WEB_Graeters_Local.png",
+   "w": 1400,
+   "h": 788,
+   "aspect": 1.78,
+   "cutout": false,
+   "keywords": "product web graeters local"
+  },
+  "tfm-product-web-honey-and-jam": {
+   "file": "tfm/product/tfm-product-web-honey-and-jam.jpg",
+   "category": "product",
+   "source": "Product/WEB_Honey and Jam.jpeg",
+   "w": 1400,
+   "h": 788,
+   "aspect": 1.78,
+   "cutout": false,
+   "keywords": "product web honey and jam"
+  },
+  "tfm-product-web-korean-beef-stir-fry": {
+   "file": "tfm/meat-seafood/tfm-product-web-korean-beef-stir-fry.jpg",
+   "category": "meat-seafood",
+   "source": "Product/WEB_Korean-Beef-Stir-Fry.jpg",
+   "w": 1400,
+   "h": 788,
+   "aspect": 1.78,
+   "cutout": false,
+   "keywords": "product web korean beef stir fry"
+  },
+  "tfm-product-web-lemon-garlic-chicken-with-penne-asparagus": {
+   "file": "tfm/meat-seafood/tfm-product-web-lemon-garlic-chicken-with-penne-asparagus.jpg",
+   "category": "meat-seafood",
+   "source": "Product/WEB_Lemon-Garlic-Chicken-With-Penne-_-Asparagus.jpg",
+   "w": 1400,
+   "h": 788,
+   "aspect": 1.78,
+   "cutout": false,
+   "keywords": "product web lemon garlic chicken with penne asparagus"
+  },
+  "tfm-product-web-madeira-steak": {
+   "file": "tfm/meat-seafood/tfm-product-web-madeira-steak.jpg",
+   "category": "meat-seafood",
+   "source": "Product/WEB_Madeira-Steak.jpg",
+   "w": 1400,
+   "h": 788,
+   "aspect": 1.78,
+   "cutout": false,
+   "keywords": "product web madeira steak"
+  },
+  "tfm-product-web-organico-bello-pasta-sauce": {
+   "file": "tfm/produce-floral/tfm-product-web-organico-bello-pasta-sauce.jpg",
+   "category": "produce-floral",
+   "source": "Product/WEB_Organico Bello Pasta Sauce.jpeg",
+   "w": 1400,
+   "h": 788,
+   "aspect": 1.78,
+   "cutout": false,
+   "keywords": "product web organico bello pasta sauce"
+  },
+  "tfm-product-web-peace-coffee-organic": {
+   "file": "tfm/produce-floral/tfm-product-web-peace-coffee-organic.jpg",
+   "category": "produce-floral",
+   "source": "Product/WEB_Peace Coffee Organic.jpeg",
+   "w": 1400,
+   "h": 788,
+   "aspect": 1.78,
+   "cutout": false,
+   "keywords": "product web peace coffee organic"
+  },
+  "tfm-product-web-rodney-strong-cabernet-sauvignon": {
+   "file": "tfm/drinks/tfm-product-web-rodney-strong-cabernet-sauvignon.jpg",
+   "category": "drinks",
+   "source": "Product/WEB_Rodney-Strong-Cabernet-Sauvignon.jpg",
+   "w": 1400,
+   "h": 788,
+   "aspect": 1.78,
+   "cutout": false,
+   "keywords": "product web rodney strong cabernet sauvignon"
+  },
+  "tfm-product-web-ruffino-cabernet": {
+   "file": "tfm/drinks/tfm-product-web-ruffino-cabernet.jpg",
+   "category": "drinks",
+   "source": "Product/WEB_Ruffino-cabernet.jpg",
+   "w": 1400,
+   "h": 788,
+   "aspect": 1.78,
+   "cutout": false,
+   "keywords": "product web ruffino cabernet"
+  },
+  "tfm-product-web-shrimp-chauga": {
+   "file": "tfm/meat-seafood/tfm-product-web-shrimp-chauga.jpg",
+   "category": "meat-seafood",
+   "source": "Product/WEB_Shrimp-Chauga.jpg",
+   "w": 1400,
+   "h": 788,
+   "aspect": 1.78,
+   "cutout": false,
+   "keywords": "product web shrimp chauga"
+  },
+  "tfm-product-web-silk-and-spice-blend": {
+   "file": "tfm/drinks/tfm-product-web-silk-and-spice-blend.jpg",
+   "category": "drinks",
+   "source": "Product/WEB_Silk-and-Spice-Blend.jpg",
+   "w": 1400,
+   "h": 788,
+   "aspect": 1.78,
+   "cutout": false,
+   "keywords": "product web silk and spice blend"
+  },
+  "tfm-product-web-tasteful-selection-one-bite-potatoes": {
+   "file": "tfm/product/tfm-product-web-tasteful-selection-one-bite-potatoes.jpg",
+   "category": "product",
+   "source": "Product/WEB_Tasteful-Selection-One-Bite-Potatoes.jpeg",
+   "w": 1400,
+   "h": 788,
+   "aspect": 1.78,
+   "cutout": false,
+   "keywords": "product web tasteful selection one bite potatoes"
+  },
+  "tfm-product-web-template-clineancient-vines-zinfandel": {
+   "file": "tfm/dishes/tfm-product-web-template-clineancient-vines-zinfandel.jpg",
+   "category": "dishes",
+   "source": "Product/WEB_Template_ClineAncient-Vines-Zinfandel.jpg",
+   "w": 1400,
+   "h": 788,
+   "aspect": 1.78,
+   "cutout": false,
+   "keywords": "product web template clineancient vines zinfandel"
+  },
+  "tfm-product-web-teriyaki-chicken-stir-fry": {
+   "file": "tfm/meat-seafood/tfm-product-web-teriyaki-chicken-stir-fry.jpg",
+   "category": "meat-seafood",
+   "source": "Product/WEB_Teriyaki-Chicken-Stir-Fry.jpg",
+   "w": 1400,
+   "h": 788,
+   "aspect": 1.78,
+   "cutout": false,
+   "keywords": "product web teriyaki chicken stir fry"
+  },
+  "tfm-product-web-thai-coconut-chicken-bowl": {
+   "file": "tfm/meat-seafood/tfm-product-web-thai-coconut-chicken-bowl.jpg",
+   "category": "meat-seafood",
+   "source": "Product/WEB_thai-coconut-chicken-bowl.jpg",
+   "w": 1400,
+   "h": 788,
+   "aspect": 1.78,
+   "cutout": false,
+   "keywords": "product web thai coconut chicken bowl"
+  },
+  "tfm-product-web-the-fresh-market-soups": {
+   "file": "tfm/bakery-deli-sweets/tfm-product-web-the-fresh-market-soups.jpg",
+   "category": "bakery-deli-sweets",
+   "source": "Product/WEB_The Fresh Market Soups.jpeg",
+   "w": 1400,
+   "h": 788,
+   "aspect": 1.78,
+   "cutout": false,
+   "keywords": "product web the fresh market soups"
+  },
+  "tfm-product-web-whitehaven-sauvignon-blanc": {
+   "file": "tfm/drinks/tfm-product-web-whitehaven-sauvignon-blanc.jpg",
+   "category": "drinks",
+   "source": "Product/WEB_WhiteHaven-Sauvignon-Blanc.jpg",
+   "w": 1400,
+   "h": 788,
+   "aspect": 1.78,
+   "cutout": false,
+   "keywords": "product web whitehaven sauvignon blanc"
+  },
+  "tfm-magazines-2024-04-april": {
+   "file": "tfm/magazines/tfm-magazines-2024-04-april.jpg",
+   "category": "magazines",
+   "source": "Magazines/2024_04_April.jpg",
+   "w": 1400,
+   "h": 788,
+   "aspect": 1.78,
+   "cutout": false,
+   "keywords": "magazines april"
+  },
+  "tfm-magazines-2024-05-may": {
+   "file": "tfm/magazines/tfm-magazines-2024-05-may.jpg",
+   "category": "magazines",
+   "source": "Magazines/2024_05_May.jpg",
+   "w": 1400,
+   "h": 788,
+   "aspect": 1.78,
+   "cutout": false,
+   "keywords": "magazines may"
+  },
+  "tfm-magazines-2024-06-june": {
+   "file": "tfm/magazines/tfm-magazines-2024-06-june.jpg",
+   "category": "magazines",
+   "source": "Magazines/2024_06_June.jpg",
+   "w": 1400,
+   "h": 788,
+   "aspect": 1.78,
+   "cutout": false,
+   "keywords": "magazines june"
+  },
+  "tfm-magazines-2024-07-july": {
+   "file": "tfm/magazines/tfm-magazines-2024-07-july.jpg",
+   "category": "magazines",
+   "source": "Magazines/2024_07_July.jpg",
+   "w": 1400,
+   "h": 788,
+   "aspect": 1.78,
+   "cutout": false,
+   "keywords": "magazines july"
+  },
+  "tfm-magazines-2024-08-august": {
+   "file": "tfm/magazines/tfm-magazines-2024-08-august.jpg",
+   "category": "magazines",
+   "source": "Magazines/2024_08_August.jpg",
+   "w": 1400,
+   "h": 788,
+   "aspect": 1.78,
+   "cutout": false,
+   "keywords": "magazines august"
+  },
+  "tfm-magazines-2024-09-september": {
+   "file": "tfm/magazines/tfm-magazines-2024-09-september.jpg",
+   "category": "magazines",
+   "source": "Magazines/2024_09_September.jpg",
+   "w": 1400,
+   "h": 788,
+   "aspect": 1.78,
+   "cutout": false,
+   "keywords": "magazines september"
+  },
+  "tfm-magazines-2024-10-october": {
+   "file": "tfm/magazines/tfm-magazines-2024-10-october.jpg",
+   "category": "magazines",
+   "source": "Magazines/2024_10_October.jpg",
+   "w": 1400,
+   "h": 788,
+   "aspect": 1.78,
+   "cutout": false,
+   "keywords": "magazines october"
+  },
+  "tfm-magazines-2024-11-november": {
+   "file": "tfm/magazines/tfm-magazines-2024-11-november.jpg",
+   "category": "magazines",
+   "source": "Magazines/2024_11_November.jpg",
+   "w": 1400,
+   "h": 788,
+   "aspect": 1.78,
+   "cutout": false,
+   "keywords": "magazines november"
+  },
+  "tfm-magazines-2024-12-december": {
+   "file": "tfm/magazines/tfm-magazines-2024-12-december.jpg",
+   "category": "magazines",
+   "source": "Magazines/2024_12_December.jpg",
+   "w": 1400,
+   "h": 788,
+   "aspect": 1.78,
+   "cutout": false,
+   "keywords": "magazines december"
+  },
+  "tfm-magazines-2025-01-january": {
+   "file": "tfm/magazines/tfm-magazines-2025-01-january.jpg",
+   "category": "magazines",
+   "source": "Magazines/2025_01_January.jpg",
+   "w": 1400,
+   "h": 788,
+   "aspect": 1.78,
+   "cutout": false,
+   "keywords": "magazines january"
+  },
+  "tfm-magazines-2025-02-february": {
+   "file": "tfm/magazines/tfm-magazines-2025-02-february.jpg",
+   "category": "magazines",
+   "source": "Magazines/2025_02_February.jpg",
+   "w": 1400,
+   "h": 788,
+   "aspect": 1.78,
+   "cutout": false,
+   "keywords": "magazines february"
+  },
+  "tfm-magazines-2025-03-march": {
+   "file": "tfm/magazines/tfm-magazines-2025-03-march.jpg",
+   "category": "magazines",
+   "source": "Magazines/2025_03_March.jpg",
+   "w": 1400,
+   "h": 788,
+   "aspect": 1.78,
+   "cutout": false,
+   "keywords": "magazines march"
+  },
+  "tfm-magazines-2025-04-april": {
+   "file": "tfm/magazines/tfm-magazines-2025-04-april.jpg",
+   "category": "magazines",
+   "source": "Magazines/2025_04_April.jpg",
+   "w": 1400,
+   "h": 788,
+   "aspect": 1.78,
+   "cutout": false,
+   "keywords": "magazines april"
+  },
+  "tfm-magazines-2025-05-may": {
+   "file": "tfm/magazines/tfm-magazines-2025-05-may.jpg",
+   "category": "magazines",
+   "source": "Magazines/2025_05_May.jpg",
+   "w": 1400,
+   "h": 788,
+   "aspect": 1.78,
+   "cutout": false,
+   "keywords": "magazines may"
+  },
+  "tfm-magazines-2025-06-june": {
+   "file": "tfm/magazines/tfm-magazines-2025-06-june.jpg",
+   "category": "magazines",
+   "source": "Magazines/2025_06_June.jpg",
+   "w": 1400,
+   "h": 788,
+   "aspect": 1.78,
+   "cutout": false,
+   "keywords": "magazines june"
+  },
+  "tfm-magazines-2025-07-july": {
+   "file": "tfm/magazines/tfm-magazines-2025-07-july.jpg",
+   "category": "magazines",
+   "source": "Magazines/2025_07_July.jpg",
+   "w": 1400,
+   "h": 788,
+   "aspect": 1.78,
+   "cutout": false,
+   "keywords": "magazines july"
+  },
+  "tfm-magazines-2025-08-august-1": {
+   "file": "tfm/magazines/tfm-magazines-2025-08-august-1.jpg",
+   "category": "magazines",
+   "source": "Magazines/2025_08_August__1_.jpg",
+   "w": 1400,
+   "h": 788,
+   "aspect": 1.78,
+   "cutout": false,
+   "keywords": "magazines august"
+  },
+  "tfm-magazines-2-1": {
+   "file": "tfm/magazines/tfm-magazines-2-1.jpg",
+   "category": "magazines",
+   "source": "Magazines/2__1_.jpg",
+   "w": 1400,
+   "h": 788,
+   "aspect": 1.78,
+   "cutout": false,
+   "keywords": "magazines"
+  },
+  "tfm-magazines-june-magazine-archive-cover": {
+   "file": "tfm/magazines/tfm-magazines-june-magazine-archive-cover.jpg",
+   "category": "magazines",
+   "source": "Magazines/June_Magazine_Archive_Cover.png",
+   "w": 1068,
+   "h": 600,
+   "aspect": 1.78,
+   "cutout": false,
+   "keywords": "magazines june magazine archive cover"
+  },
+  "tfm-magazines-may-magazine-cover": {
+   "file": "tfm/magazines/tfm-magazines-may-magazine-cover.jpg",
+   "category": "magazines",
+   "source": "Magazines/May_Magazine_Cover.png",
+   "w": 1068,
+   "h": 600,
+   "aspect": 1.78,
+   "cutout": false,
+   "keywords": "magazines may magazine cover"
+  },
+  "tfm-magazines-web-april-cover-1": {
+   "file": "tfm/magazines/tfm-magazines-web-april-cover-1.jpg",
+   "category": "magazines",
+   "source": "Magazines/WEB_April-Cover__1_.jpg",
+   "w": 1400,
+   "h": 788,
+   "aspect": 1.78,
+   "cutout": false,
+   "keywords": "magazines web april cover"
+  },
+  "tfm-magazines-web-december-2025-magazine-1": {
+   "file": "tfm/magazines/tfm-magazines-web-december-2025-magazine-1.jpg",
+   "category": "magazines",
+   "source": "Magazines/WEB_December-2025-Magazine__1_.jpg",
+   "w": 1400,
+   "h": 788,
+   "aspect": 1.78,
+   "cutout": false,
+   "keywords": "magazines web december magazine"
+  },
+  "tfm-magazines-web-february-cover-1": {
+   "file": "tfm/magazines/tfm-magazines-web-february-cover-1.jpg",
+   "category": "magazines",
+   "source": "Magazines/WEB_February-Cover__1_.jpg",
+   "w": 1400,
+   "h": 788,
+   "aspect": 1.78,
+   "cutout": false,
+   "keywords": "magazines web february cover"
+  },
+  "tfm-magazines-web-january-cover-1": {
+   "file": "tfm/magazines/tfm-magazines-web-january-cover-1.jpg",
+   "category": "magazines",
+   "source": "Magazines/WEB_January-Cover__1_.jpg",
+   "w": 1400,
+   "h": 788,
+   "aspect": 1.78,
+   "cutout": false,
+   "keywords": "magazines web january cover"
+  },
+  "tfm-magazines-web-march-cover-1": {
+   "file": "tfm/magazines/tfm-magazines-web-march-cover-1.jpg",
+   "category": "magazines",
+   "source": "Magazines/WEB_March-Cover__1_.jpg",
+   "w": 1400,
+   "h": 788,
+   "aspect": 1.78,
+   "cutout": false,
+   "keywords": "magazines web march cover"
+  },
+  "tfm-magazines-web-november-2025-1": {
+   "file": "tfm/magazines/tfm-magazines-web-november-2025-1.jpg",
+   "category": "magazines",
+   "source": "Magazines/WEB_November-2025__1_.jpg",
+   "w": 1400,
+   "h": 788,
+   "aspect": 1.78,
+   "cutout": false,
+   "keywords": "magazines web november"
+  },
+  "tfm-magazines-web-october-2025-magazine-cover-1": {
+   "file": "tfm/magazines/tfm-magazines-web-october-2025-magazine-cover-1.jpg",
+   "category": "magazines",
+   "source": "Magazines/WEB_October-2025-Magazine-Cover__1_.jpg",
+   "w": 1400,
+   "h": 788,
+   "aspect": 1.78,
+   "cutout": false,
+   "keywords": "magazines web october magazine cover"
+  },
+  "tfm-produce": {
+   "file": "tfm/cover/tfm-produce.jpg",
+   "category": "cover",
+   "source": "curated",
+   "w": 1400,
+   "h": 350,
+   "aspect": 4.0,
+   "cutout": false,
+   "keywords": "produce"
+  },
+  "tfm-tienda-exterior": {
+   "file": "tfm/cover/tfm-tienda-exterior.jpg",
+   "category": "cover",
+   "source": "curated",
+   "w": 1400,
+   "h": 788,
+   "aspect": 1.78,
+   "cutout": false,
+   "keywords": "tienda exterior"
+  },
+  "tfm-colaborador-produce": {
+   "file": "tfm/cover/tfm-colaborador-produce.jpg",
+   "category": "cover",
+   "source": "curated",
+   "w": 1400,
+   "h": 788,
+   "aspect": 1.78,
+   "cutout": false,
+   "keywords": "colaborador produce"
+  }
+ }
+}

@@ -1,0 +1,6 @@
+{
+  "name": "cencosud-deck",
+  "version": "1.7.1",
+  "description": "Skill que arma decks .pptx con el template corporativo Cencosud 2026: sello por idioma, paleta, grilla y assets fijos; variantes por bandera (TFM, Jumbo, Prezunic…). Incluye el kit de assets.",
+  "author": { "name": "Cencosud UX - White Label" }
+}
