@@ -1,4 +1,4 @@
-# cencosud-deck-plugin
+# cencosud-slide-deck (plugin cencosud-deck)
 
 Plugin de Claude (Cowork / Claude Code) para armar presentaciones PowerPoint con el template corporativo Cencosud 2026.
 Incluye el skill `cencosud-deck` y el kit de assets (master, íconos, fotos, assets por bandera, fuentes Montserrat) en `plugins/cencosud-deck/kit/`.
@@ -8,7 +8,7 @@ Incluye el skill `cencosud-deck` y el kit de assets (master, íconos, fotos, ass
 En Claude Code:
 
 ```
-/plugin marketplace add <ORG_O_USUARIO>/cencosud-deck-plugin
+/plugin marketplace add rubenrojas-cencosud/cencosud-slide-deck
 /plugin install cencosud-deck@cencosud-deck-marketplace
 ```
 
